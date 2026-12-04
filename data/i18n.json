@@ -416,7 +416,9 @@
         "subject-electrical-engineering-electronics": "Электротехника и электроника",
         "subject-informatika": "Информатика",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Масса и центровка многодвигательного воздушного судна",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Воздушное судно и его системы",
+        "subject-marketingovaya-deyatelnost": "Маркетинговая деятельность"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.",
@@ -547,7 +549,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "New Year",
+        "Вариант оформления": "Theme variant",
+        "Серый Петербург": "Grey Saint Petersburg",
+        "Белые ночи": "White Nights",
+        "Дождливый гранит": "Rainy Granite",
+        "Огни на Неве": "Lights on the Neva",
+        "Новогодняя 1": "New Year 1",
+        "Новогодняя 2": "New Year 2",
+        "Новогодняя 3": "New Year 3",
+        "Новогодняя 4": "New Year 4",
+        "Новогодняя 5": "New Year 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Emergency and Rescue Training",
@@ -590,7 +603,9 @@
         "subject-electrical-engineering-electronics": "Electrical Engineering and Electronics",
         "subject-informatika": "Informatics",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Multi-Engine Aircraft Weight and Balance",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aircraft and Its Systems",
+        "subject-marketingovaya-deyatelnost": "Marketing Activities"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— a hobby project made to make studying easier. Don’t take it too seriously. Send me a DM if something goes wrong. Constructive feedback is welcome.",
@@ -721,7 +736,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Újév",
+        "Вариант оформления": "Témaváltozat",
+        "Серый Петербург": "Szürke Szentpétervár",
+        "Белые ночи": "Fehér éjszakák",
+        "Дождливый гранит": "Esős gránit",
+        "Огни на Неве": "Fények a Néván",
+        "Новогодняя 1": "Újév 1",
+        "Новогодняя 2": "Újév 2",
+        "Новогодняя 3": "Újév 3",
+        "Новогодняя 4": "Újév 4",
+        "Новогодняя 5": "Újév 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Vészhelyzeti és mentési képzés",
@@ -764,7 +790,9 @@
         "subject-electrical-engineering-electronics": "Elektrotechnika és elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Többmotoros repülőgép tömege és súlyponthelyzete",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Légi jármű és rendszerei",
+        "subject-marketingovaya-deyatelnost": "Marketingtevékenység"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— hobbiprojekt a könnyebb tanulásért. Ne vedd túl komolyan. Ha gond van, írj privátban. Az építő kritika szívesen látott.",
@@ -895,7 +923,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Πρωτοχρονιά",
+        "Вариант оформления": "Παραλλαγή θέματος",
+        "Серый Петербург": "Γκρίζα Αγία Πετρούπολη",
+        "Белые ночи": "Λευκές νύχτες",
+        "Дождливый гранит": "Βροχερός γρανίτης",
+        "Огни на Неве": "Φώτα στον Νέβα",
+        "Новогодняя 1": "Πρωτοχρονιά 1",
+        "Новогодняя 2": "Πρωτοχρονιά 2",
+        "Новогодняя 3": "Πρωτοχρονιά 3",
+        "Новогодняя 4": "Πρωτοχρονιά 4",
+        "Новогодняя 5": "Πρωτοχρονιά 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Εκπαίδευση έκτακτης ανάγκης και διάσωσης",
@@ -938,7 +977,9 @@
         "subject-electrical-engineering-electronics": "Ηλεκτροτεχνία και ηλεκτρονική",
         "subject-informatika": "Πληροφορική",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Βάρος και ζυγοστάθμιση πολυκινητήριου αεροσκάφους",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Αεροσκάφος και τα συστήματά του",
+        "subject-marketingovaya-deyatelnost": "Δραστηριότητες μάρκετινγκ"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— ερασιτεχνικό έργο για να γίνει η μελέτη πιο εύκολη. Μην το παίρνεις πολύ στα σοβαρά. Στείλε μου προσωπικό μήνυμα για προβλήματα. Η εποικοδομητική κριτική είναι ευπρόσδεκτη.",
@@ -1069,7 +1110,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Nytår",
+        "Вариант оформления": "Temavariant",
+        "Серый Петербург": "Grå Sankt Petersborg",
+        "Белые ночи": "Hvide nætter",
+        "Дождливый гранит": "Regnfuld granit",
+        "Огни на Неве": "Lysene ved Neva",
+        "Новогодняя 1": "Nytår 1",
+        "Новогодняя 2": "Nytår 2",
+        "Новогодняя 3": "Nytår 3",
+        "Новогодняя 4": "Nytår 4",
+        "Новогодняя 5": "Nytår 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Uddannelse i nødsituationer og redning",
@@ -1112,7 +1164,9 @@
         "subject-electrical-engineering-electronics": "Elektroteknik og elektronik",
         "subject-informatika": "Informatik",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Vægt og balance for flermotoret fly",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Luftfartøjet og dets systemer",
+        "subject-marketingovaya-deyatelnost": "Markedsføringsaktiviteter"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— et hobbyprojekt, der skal gøre det lettere at studere. Tag det ikke alt for alvorligt. Skriv privat til mig, hvis der er problemer. Konstruktiv kritik er velkommen.",
@@ -1243,7 +1297,18 @@
         "Кабина Ми-8": "Cabina Mi-8",
         "Сегодня воскресенье — занятий нет.": "Hoy es domingo: no hay clases.",
         "Расписание на текущую неделю ещё не загружено.": "Aún no está el horario de esta semana.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Comprobado con el original: no volver a avisar"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Comprobado con el original: no volver a avisar",
+        "Новогодняя": "Año Nuevo",
+        "Вариант оформления": "Variante del tema",
+        "Серый Петербург": "San Petersburgo gris",
+        "Белые ночи": "Noches blancas",
+        "Дождливый гранит": "Granito lluvioso",
+        "Огни на Неве": "Luces del Nevá",
+        "Новогодняя 1": "Año Nuevo 1",
+        "Новогодняя 2": "Año Nuevo 2",
+        "Новогодняя 3": "Año Nuevo 3",
+        "Новогодняя 4": "Año Nuevo 4",
+        "Новогодняя 5": "Año Nuevo 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Formación en emergencias y rescate",
@@ -1286,7 +1351,9 @@
         "subject-electrical-engineering-electronics": "Ingeniería eléctrica y electrónica",
         "subject-informatika": "Informática",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Peso y centrado de aeronaves multimotor",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aeronave y sus sistemas",
+        "subject-marketingovaya-deyatelnost": "Actividades de mercadotecnia"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— un proyecto personal para facilitar los estudios. No te lo tomes demasiado en serio. Si hay algún problema, escríbeme por privado. Se agradecen las críticas constructivas.",
@@ -1417,7 +1484,18 @@
         "Кабина Ми-8": "Cabina Mi-8",
         "Сегодня воскресенье — занятий нет.": "Oggi è domenica, niente lezioni.",
         "Расписание на текущую неделю ещё не загружено.": "L’orario della settimana corrente non è ancora disponibile.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Verificato sull’originale — non avvisare più"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Verificato sull’originale — non avvisare più",
+        "Новогодняя": "Capodanno",
+        "Вариант оформления": "Variante del tema",
+        "Серый Петербург": "San Pietroburgo grigia",
+        "Белые ночи": "Notti bianche",
+        "Дождливый гранит": "Granito piovoso",
+        "Огни на Неве": "Luci sulla Neva",
+        "Новогодняя 1": "Capodanno 1",
+        "Новогодняя 2": "Capodanno 2",
+        "Новогодняя 3": "Capodanno 3",
+        "Новогодняя 4": "Capodanno 4",
+        "Новогодняя 5": "Capodanno 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Formazione per le emergenze e il soccorso",
@@ -1460,7 +1538,9 @@
         "subject-electrical-engineering-electronics": "Elettrotecnica ed elettronica",
         "subject-informatika": "Informatica",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Massa e centraggio degli aeromobili plurimotore",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aeromobile e i suoi sistemi",
+        "subject-marketingovaya-deyatelnost": "Attività di marketing"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— un progetto amatoriale per rendere più comodo lo studio. Non prenderlo troppo sul serio. Scrivimi in privato per qualsiasi problema. Le critiche costruttive sono benvenute.",
@@ -1591,7 +1671,18 @@
         "Кабина Ми-8": "Mi-8 조종실",
         "Сегодня воскресенье — занятий нет.": "오늘은 일요일이라 수업이 없습니다.",
         "Расписание на текущую неделю ещё не загружено.": "이번 주 시간표가 아직 없습니다.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "원본 확인 — 다시 경고하지 않음"
+        "Проверено по оригиналу, не предупреждать об этой записи": "원본 확인 — 다시 경고하지 않음",
+        "Новогодняя": "새해",
+        "Вариант оформления": "주제 변형",
+        "Серый Петербург": "회색 싼크뜨뻬쩨르부르그",
+        "Белые ночи": "백야",
+        "Дождливый гранит": "비 내리는 화강암",
+        "Огни на Неве": "네바강의 불빛",
+        "Новогодняя 1": "새해 1",
+        "Новогодняя 2": "새해 2",
+        "Новогодняя 3": "새해 3",
+        "Новогодняя 4": "새해 4",
+        "Новогодняя 5": "새해 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "비상사고 대처 및 구조 훈련",
@@ -1634,7 +1725,9 @@
         "subject-electrical-engineering-electronics": "전기공학과 전자공학",
         "subject-informatika": "정보학",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "다발동력 비행기의 무게와 무게중심",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "항공기와 그 계통",
+        "subject-marketingovaya-deyatelnost": "판매선전활동"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— 학습을 편리하게 하려고 만든 개인 취미 계획입니다. 너무 심각하게 받아들이지 마시오. 문제가 있으면 개인통보를 보내시오. 건설적인 비판은 환영합니다.",
@@ -1765,7 +1858,18 @@
         "Кабина Ми-8": "Mi-8 조종석",
         "Сегодня воскресенье — занятий нет.": "오늘은 일요일이라 수업이 없습니다.",
         "Расписание на текущую неделю ещё не загружено.": "이번 주 시간표가 아직 없습니다.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "원본 확인 — 다시 경고하지 않음"
+        "Проверено по оригиналу, не предупреждать об этой записи": "원본 확인 — 다시 경고하지 않음",
+        "Новогодняя": "새해",
+        "Вариант оформления": "테마 변형",
+        "Серый Петербург": "회색 상트페테르부르크",
+        "Белые ночи": "백야",
+        "Дождливый гранит": "비 내리는 화강암",
+        "Огни на Неве": "네바강의 불빛",
+        "Новогодняя 1": "새해 1",
+        "Новогодняя 2": "새해 2",
+        "Новогодняя 3": "새해 3",
+        "Новогодняя 4": "새해 4",
+        "Новогодняя 5": "새해 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "비상 대응 및 구조 훈련",
@@ -1808,7 +1912,9 @@
         "subject-electrical-engineering-electronics": "전기공학 및 전자공학",
         "subject-informatika": "정보학",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "다발 엔진 항공기의 중량 및 무게중심",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "항공기와 그 시스템",
+        "subject-marketingovaya-deyatelnost": "마케팅 활동"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— 공부를 좀 더 편하게 하려고 만든 취미 프로젝트입니다. 너무 진지하게 받아들이지 마세요. 문제가 있으면 개인 메시지를 보내 주세요. 건설적인 비판을 환영합니다.",
@@ -1939,7 +2045,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Jaungada",
+        "Вариант оформления": "Tēmas variants",
+        "Серый Петербург": "Pelēkā Sanktpēterburga",
+        "Белые ночи": "Baltās naktis",
+        "Дождливый гранит": "Lietains granīts",
+        "Огни на Неве": "Gaismas virs Ņevas",
+        "Новогодняя 1": "Jaungada 1",
+        "Новогодняя 2": "Jaungada 2",
+        "Новогодняя 3": "Jaungada 3",
+        "Новогодняя 4": "Jaungada 4",
+        "Новогодняя 5": "Jaungada 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Apmācība ārkārtas situācijām un glābšanai",
@@ -1982,7 +2099,9 @@
         "subject-electrical-engineering-electronics": "Elektrotehnika un elektronika",
         "subject-informatika": "Informātika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Daudzdzinēju gaisa kuģa masa un centrējums",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Gaisa kuģis un tā sistēmas",
+        "subject-marketingovaya-deyatelnost": "Mārketinga darbība"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— hobija projekts, lai mācības būtu ērtākas. Neuztver to pārāk nopietni. Par problēmām raksti man privāti. Konstruktīva kritika ir gaidīta.",
@@ -2113,7 +2232,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Naujieji metai",
+        "Вариант оформления": "Temos variantas",
+        "Серый Петербург": "Pilkasis Sankt Peterburgas",
+        "Белые ночи": "Baltosios naktys",
+        "Дождливый гранит": "Lietingas granitas",
+        "Огни на Неве": "Nevos žiburiai",
+        "Новогодняя 1": "Naujieji metai 1",
+        "Новогодняя 2": "Naujieji metai 2",
+        "Новогодняя 3": "Naujieji metai 3",
+        "Новогодняя 4": "Naujieji metai 4",
+        "Новогодняя 5": "Naujieji metai 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Mokymas elgtis ekstremaliosiose situacijose ir gelbėjimo darbai",
@@ -2156,7 +2286,9 @@
         "subject-electrical-engineering-electronics": "Elektrotechnika ir elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Daugiavariklio orlaivio masė ir centravimas",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Orlaivis ir jo sistemos",
+        "subject-marketingovaya-deyatelnost": "Rinkodaros veikla"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— mėgėjiškas projektas, kad mokytis būtų patogiau. Nežiūrėk į jį pernelyg rimtai. Apie problemas parašyk man privačiai. Konstruktyvi kritika laukiama.",
@@ -2287,7 +2419,18 @@
         "Кабина Ми-8": "Mi-8-Kabine",
         "Сегодня воскресенье — занятий нет.": "Heute ist Sonntag, kein Unterricht.",
         "Расписание на текущую неделю ещё не загружено.": "Der Stundenplan für die aktuelle Woche fehlt noch.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Anhand des Originals bestätigt — nicht erneut melden"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Anhand des Originals bestätigt — nicht erneut melden",
+        "Новогодняя": "Neujahr",
+        "Вариант оформления": "Designvariante",
+        "Серый Петербург": "Graues Sankt Petersburg",
+        "Белые ночи": "Weiße Nächte",
+        "Дождливый гранит": "Regnerischer Granit",
+        "Огни на Неве": "Lichter an der Newa",
+        "Новогодняя 1": "Neujahr 1",
+        "Новогодняя 2": "Neujahr 2",
+        "Новогодняя 3": "Neujahr 3",
+        "Новогодняя 4": "Neujahr 4",
+        "Новогодняя 5": "Neujahr 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Notfall- und Rettungsausbildung",
@@ -2330,7 +2473,9 @@
         "subject-electrical-engineering-electronics": "Elektrotechnik und Elektronik",
         "subject-informatika": "Informatik",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masse und Schwerpunktlage mehrmotoriger Luftfahrzeuge",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Luftfahrzeug und seine Systeme",
+        "subject-marketingovaya-deyatelnost": "Marketingaktivitäten"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— ein Hobbyprojekt, das das Lernen erleichtern soll. Nimm es nicht zu ernst. Bei Problemen schreib mir privat. Sachliche Kritik ist willkommen.",
@@ -2461,7 +2606,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Nyttår",
+        "Вариант оформления": "Temavariant",
+        "Серый Петербург": "Grå St. Petersburg",
+        "Белые ночи": "Hvite netter",
+        "Дождливый гранит": "Regnfull granitt",
+        "Огни на Неве": "Lysene ved Neva",
+        "Новогодняя 1": "Nyttår 1",
+        "Новогодняя 2": "Nyttår 2",
+        "Новогодняя 3": "Nyttår 3",
+        "Новогодняя 4": "Nyttår 4",
+        "Новогодняя 5": "Nyttår 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Opplæring i nødsituasjoner og redning",
@@ -2504,7 +2660,9 @@
         "subject-electrical-engineering-electronics": "Elektroteknikk og elektronikk",
         "subject-informatika": "Informatikk",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Vekt og balanse for flermotors fly",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Luftfartøyet og dets systemer",
+        "subject-marketingovaya-deyatelnost": "Markedsføringsaktiviteter"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— et hobbyprosjekt laget for å gjøre studiene enklere. Ikke ta det for alvorlig. Send meg en privat melding hvis noe er galt. Konstruktiv kritikk er velkommen.",
@@ -2635,7 +2793,18 @@
         "Кабина Ми-8": "Kabina Mi-8",
         "Сегодня воскресенье — занятий нет.": "Dziś niedziela — nie ma zajęć.",
         "Расписание на текущую неделю ещё не загружено.": "Plan na bieżący tydzień nie został jeszcze dodany.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Sprawdzono z oryginałem — nie ostrzegaj ponownie"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Sprawdzono z oryginałem — nie ostrzegaj ponownie",
+        "Новогодняя": "Noworoczna",
+        "Вариант оформления": "Wariant motywu",
+        "Серый Петербург": "Szary Petersburg",
+        "Белые ночи": "Białe noce",
+        "Дождливый гранит": "Deszczowy granit",
+        "Огни на Неве": "Światła nad Newą",
+        "Новогодняя 1": "Noworoczna 1",
+        "Новогодняя 2": "Noworoczna 2",
+        "Новогодняя 3": "Noworoczna 3",
+        "Новогодняя 4": "Noworoczna 4",
+        "Новогодняя 5": "Noworoczna 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Szkolenie ratownicze i awaryjne",
@@ -2678,7 +2847,9 @@
         "subject-electrical-engineering-electronics": "Elektrotechnika i elektronika",
         "subject-informatika": "Informatyka",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masa i wyważenie samolotu wielosilnikowego",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Statek powietrzny i jego systemy",
+        "subject-marketingovaya-deyatelnost": "Działalność marketingowa"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— hobbystyczny projekt ułatwiający naukę. Nie traktuj go zbyt poważnie. O problemach pisz do mnie prywatnie. Konstruktywna krytyka mile widziana.",
@@ -2809,7 +2980,18 @@
         "Кабина Ми-8": "Cabina Mi-8",
         "Сегодня воскресенье — занятий нет.": "Hoje é domingo: não há aulas.",
         "Расписание на текущую неделю ещё не загружено.": "O horário desta semana ainda não foi publicado.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Confirmado no original — não avisar novamente"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Confirmado no original — não avisar novamente",
+        "Новогодняя": "Ano Novo",
+        "Вариант оформления": "Variante do tema",
+        "Серый Петербург": "São Petersburgo cinzenta",
+        "Белые ночи": "Noites brancas",
+        "Дождливый гранит": "Granito chuvoso",
+        "Огни на Неве": "Luzes no Neva",
+        "Новогодняя 1": "Ano Novo 1",
+        "Новогодняя 2": "Ano Novo 2",
+        "Новогодняя 3": "Ano Novo 3",
+        "Новогодняя 4": "Ano Novo 4",
+        "Новогодняя 5": "Ano Novo 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Formação em emergências e salvamento",
@@ -2852,7 +3034,9 @@
         "subject-electrical-engineering-electronics": "Engenharia eletrotécnica e eletrónica",
         "subject-informatika": "Informática",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Peso e centragem de aeronaves multimotoras",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aeronave e os seus sistemas",
+        "subject-marketingovaya-deyatelnost": "Atividades de marketing"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— um projeto amador feito para facilitar os estudos. Não o leves demasiado a sério. Se houver problemas, manda-me mensagem privada. Críticas construtivas são bem-vindas.",
@@ -2983,7 +3167,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "tenpo sike sin",
+        "Вариант оформления": "nasin kule ante",
+        "Серый Петербург": "ma tomo Pita pi kule pimeja",
+        "Белые ночи": "tenpo pimeja walo",
+        "Дождливый гранит": "kiwen pi telo sewi",
+        "Огни на Неве": "suno lili lon telo Neva",
+        "Новогодняя 1": "tenpo sike sin 1",
+        "Новогодняя 2": "tenpo sike sin 2",
+        "Новогодняя 3": "tenpo sike sin 3",
+        "Новогодняя 4": "tenpo sike sin 4",
+        "Новогодняя 5": "tenpo sike sin 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "sona pi tenpo ike en pona e jan (emergency rescue)",
@@ -3026,7 +3221,9 @@
         "subject-electrical-engineering-electronics": "sona pi wawa seli en ilo lili (electronics)",
         "subject-informatika": "sona pi ilo nanpa",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "suli en awen pi tomo tawa kon pi ilo tawa mute",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "ilo tawa kon en ilo ona",
+        "subject-marketingovaya-deyatelnost": "pali pi esun sona"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— ni li pali musi tan ni: kama sona li kama pona. o pilin suli ala! pakala la o toki tawa mi. toki pona pi pona sin li pona.",
@@ -3157,7 +3354,18 @@
         "Кабина Ми-8": "Mi-8-ohjaamo",
         "Сегодня воскресенье — занятий нет.": "Tänään on sunnuntai, ei tunteja.",
         "Расписание на текущую неделю ещё не загружено.": "Tämän viikon lukujärjestystä ei ole ladattu.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Tarkistettu alkuperäisestä — älä varoita enää"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Tarkistettu alkuperäisestä — älä varoita enää",
+        "Новогодняя": "Uusi vuosi",
+        "Вариант оформления": "Teeman muunnelma",
+        "Серый Петербург": "Harmaa Pietari",
+        "Белые ночи": "Valkeat yöt",
+        "Дождливый гранит": "Sateinen graniitti",
+        "Огни на Неве": "Nevan valot",
+        "Новогодняя 1": "Uusi vuosi 1",
+        "Новогодняя 2": "Uusi vuosi 2",
+        "Новогодняя 3": "Uusi vuosi 3",
+        "Новогодняя 4": "Uusi vuosi 4",
+        "Новогодняя 5": "Uusi vuosi 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Hätätilanne- ja pelastuskoulutus",
@@ -3200,7 +3408,9 @@
         "subject-electrical-engineering-electronics": "Sähkötekniikka ja elektroniikka",
         "subject-informatika": "Tietojenkäsittely",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Monimoottorisen ilma-aluksen massa ja painopiste",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Ilma-alus ja sen järjestelmät",
+        "subject-marketingovaya-deyatelnost": "Markkinointitoiminta"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— harrastusprojekti, jonka tarkoitus on helpottaa opiskelua. Älä ota sitä liian vakavasti. Ilmoita ongelmista yksityisviestillä. Rakentava palaute on tervetullutta.",
@@ -3331,7 +3541,18 @@
         "Кабина Ми-8": "Cabine Mi-8",
         "Сегодня воскресенье — занятий нет.": "C’est dimanche, pas de cours.",
         "Расписание на текущую неделю ещё не загружено.": "L’emploi du temps de la semaine en cours n’est pas disponible.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Vérifié sur l’original — ne plus signaler"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Vérifié sur l’original — ne plus signaler",
+        "Новогодняя": "Nouvel An",
+        "Вариант оформления": "Variante du thème",
+        "Серый Петербург": "Saint-Pétersbourg gris",
+        "Белые ночи": "Nuits blanches",
+        "Дождливый гранит": "Granit pluvieux",
+        "Огни на Неве": "Lumières sur la Néva",
+        "Новогодняя 1": "Nouvel An 1",
+        "Новогодняя 2": "Nouvel An 2",
+        "Новогодняя 3": "Nouvel An 3",
+        "Новогодняя 4": "Nouvel An 4",
+        "Новогодняя 5": "Nouvel An 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Formation aux situations d'urgence et au sauvetage",
@@ -3374,7 +3595,9 @@
         "subject-electrical-engineering-electronics": "Électrotechnique et électronique",
         "subject-informatika": "Informatique",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masse et centrage des aéronefs multimoteurs",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aéronef et ses systèmes",
+        "subject-marketingovaya-deyatelnost": "Activités de marketing"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— un projet amateur pour faciliter les études. Ne le prends pas trop au sérieux. Signale-moi les problèmes en message privé. Les critiques constructives sont bienvenues.",
@@ -3505,7 +3728,18 @@
         "Кабина Ми-8": "Kabina Mi-8",
         "Сегодня воскресенье — занятий нет.": "Dnes je neděle — není výuka.",
         "Расписание на текущую неделю ещё не загружено.": "Rozvrh na tento týden zatím není nahraný.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Ověřeno s originálem — znovu neupozorňovat"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Ověřeno s originálem — znovu neupozorňovat",
+        "Новогодняя": "Novoroční",
+        "Вариант оформления": "Varianta motivu",
+        "Серый Петербург": "Šedý Petrohrad",
+        "Белые ночи": "Bílé noci",
+        "Дождливый гранит": "Deštivá žula",
+        "Огни на Неве": "Světla na Něvě",
+        "Новогодняя 1": "Novoroční 1",
+        "Новогодняя 2": "Novoroční 2",
+        "Новогодняя 3": "Novoroční 3",
+        "Новогодняя 4": "Novoroční 4",
+        "Новогодняя 5": "Novoroční 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Výcvik pro mimořádné situace a záchranu",
@@ -3548,7 +3782,9 @@
         "subject-electrical-engineering-electronics": "Elektrotechnika a elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Hmotnost a vyvážení vícemotorového letadla",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Letadlo a jeho systémy",
+        "subject-marketingovaya-deyatelnost": "Marketingová činnost"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— amatérský projekt, který má usnadnit studium. Neber ho příliš vážně. O problémech mi napiš soukromě. Konstruktivní kritika je vítána.",
@@ -3679,7 +3915,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Novjara",
+        "Вариант оформления": "Tema varianto",
+        "Серый Петербург": "Griza Sankt-Peterburgo",
+        "Белые ночи": "Blankaj noktoj",
+        "Дождливый гранит": "Pluva granito",
+        "Огни на Неве": "Lumoj ĉe Neva",
+        "Новогодняя 1": "Novjara 1",
+        "Новогодняя 2": "Novjara 2",
+        "Новогодняя 3": "Novjara 3",
+        "Новогодняя 4": "Novjara 4",
+        "Новогодняя 5": "Novjara 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Trejnado pri krizoj kaj savado",
@@ -3722,7 +3969,9 @@
         "subject-electrical-engineering-electronics": "Elektrotekniko kaj elektroniko",
         "subject-informatika": "Informatiko",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Maso kaj pezocentro de plurmotoraj aviadiloj",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aviadilo kaj ĝiaj sistemoj",
+        "subject-marketingovaya-deyatelnost": "Merkataj agadoj"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— amatora projekto por faciligi la lernadon. Ne prenu ĝin tro serioze. Pri problemoj skribu al mi private. Konstrua kritiko bonvenas.",
@@ -3853,7 +4102,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Uusaasta",
+        "Вариант оформления": "Teema variant",
+        "Серый Петербург": "Hall Peterburi",
+        "Белые ночи": "Valged ööd",
+        "Дождливый гранит": "Vihmane graniit",
+        "Огни на Неве": "Neeva tuled",
+        "Новогодняя 1": "Uusaasta 1",
+        "Новогодняя 2": "Uusaasta 2",
+        "Новогодняя 3": "Uusaasta 3",
+        "Новогодняя 4": "Uusaasta 4",
+        "Новогодняя 5": "Uusaasta 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Hädaolukordade ja päästeõpe",
@@ -3896,7 +4156,9 @@
         "subject-electrical-engineering-electronics": "Elektrotehnika ja elektroonika",
         "subject-informatika": "Informaatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Mitmemootorilise õhusõiduki mass ja raskuskese",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Õhusõiduk ja selle süsteemid",
+        "subject-marketingovaya-deyatelnost": "Turundustegevus"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— hobi korras tehtud projekt õppimise hõlbustamiseks. Ära võta seda liiga tõsiselt. Probleemidest kirjuta mulle privaatselt. Konstruktiivne kriitika on teretulnud.",
@@ -4027,7 +4289,18 @@
         "Кабина Ми-8": "Mi-8操縦室",
         "Сегодня воскресенье — занятий нет.": "今日は日曜日です。授業はありません。",
         "Расписание на текущую неделю ещё не загружено.": "今週の時間割はまだ登録されていません。",
-        "Проверено по оригиналу, не предупреждать об этой записи": "原本確認済み — 再警告しない"
+        "Проверено по оригиналу, не предупреждать об этой записи": "原本確認済み — 再警告しない",
+        "Новогодняя": "お正月",
+        "Вариант оформления": "テーマのバリエーション",
+        "Серый Петербург": "灰色のサンクトペテルブルク",
+        "Белые ночи": "白夜",
+        "Дождливый гранит": "雨の花崗岩",
+        "Огни на Неве": "ネヴァ川の灯り",
+        "Новогодняя 1": "お正月 1",
+        "Новогодняя 2": "お正月 2",
+        "Новогодняя 3": "お正月 3",
+        "Новогодняя 4": "お正月 4",
+        "Новогодняя 5": "お正月 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "緊急時対応・救難訓練",
@@ -4070,7 +4343,9 @@
         "subject-electrical-engineering-electronics": "電気工学と電子工学",
         "subject-informatika": "情報科学",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "多発機の重量と重心位置",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "航空機とそのシステム",
+        "subject-marketingovaya-deyatelnost": "マーケティング活動"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— 勉強を少し便利にするための個人制作プロジェクトです。あまり真剣に受け止めないでください。問題があればDMをどうぞ。建設的な意見を歓迎します。",
@@ -4231,7 +4506,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Novogodišnja",
+        "Вариант оформления": "Variant temy",
+        "Серый Петербург": "Sivy Sankt-Peterburg",
+        "Белые ночи": "Běle noči",
+        "Дождливый гранит": "Doždževy granit",
+        "Огни на Неве": "Světla nad Nevoju",
+        "Новогодняя 1": "Novogodišnja 1",
+        "Новогодняя 2": "Novogodišnja 2",
+        "Новогодняя 3": "Novogodišnja 3",
+        "Новогодняя 4": "Novogodišnja 4",
+        "Новогодняя 5": "Novogodišnja 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Priprava k avarijnemu spasenju",
@@ -4274,7 +4560,9 @@
         "subject-electrical-engineering-electronics": "Elektrotehnika i elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masa i centracija mnogomotornego lětadla",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Lětadlo i jego sistemy",
+        "subject-marketingovaya-deyatelnost": "Marketingova dějateljnost"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— amatorsky projekt, ktory čini učenje legšim. Ne beri jego prěveč seriozno. O problemach piši mi privatno. Konstruktivna kritika jest vitana.",
@@ -4405,7 +4693,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Annus Novus",
+        "Вариант оформления": "Varietas thematis",
+        "Серый Петербург": "Petropolis cinerea",
+        "Белые ночи": "Noctes albae",
+        "Дождливый гранит": "Granitum pluvium",
+        "Огни на Неве": "Lumina ad Nevam",
+        "Новогодняя 1": "Annus Novus 1",
+        "Новогодняя 2": "Annus Novus 2",
+        "Новогодняя 3": "Annus Novus 3",
+        "Новогодняя 4": "Annus Novus 4",
+        "Новогодняя 5": "Annus Novus 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Institutio ad casus subitos et salutem",
@@ -4448,7 +4747,9 @@
         "subject-electrical-engineering-electronics": "Electrotechnica et electronica",
         "subject-informatika": "Informatica",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Massa et aequilibratio aeronavis plurimotoriae",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aeronavis et systemata eius",
+        "subject-marketingovaya-deyatelnost": "Opera mercatoria"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— opus otiosum ad studia facilius agenda. Noli nimis serio accipere. De erroribus mihi privatim scribe. Critica utilis grata est.",
@@ -4579,7 +4880,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "New Year",
+        "Вариант оформления": "Theme variant",
+        "Серый Петербург": "Grey Saint Petersburg",
+        "Белые ночи": "White Nights",
+        "Дождливый гранит": "Rainy Granite",
+        "Огни на Неве": "Lights on the Neva",
+        "Новогодняя 1": "New Year 1",
+        "Новогодняя 2": "New Year 2",
+        "Новогодняя 3": "New Year 3",
+        "Новогодняя 4": "New Year 4",
+        "Новогодняя 5": "New Year 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Аюултай байдалда абарха бэлэдхэл",
@@ -4622,7 +4934,9 @@
         "subject-electrical-engineering-electronics": "Электротехника ба электроника",
         "subject-informatika": "Информатика",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Олон хүдэлгүүртэй агаарай онгосын масса ба тэнсүүр",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Агаарта ниидэдэг онгосо ба тэрэнэй системэнүүд",
+        "subject-marketingovaya-deyatelnost": "Маркетингын ажал"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— һуралсалые амар болгохо гэжэ хэһэн һонирхолой түсэл. Хэтэ ехээрэ бү аба. Алдуу байбал, намда хубидаа бэшээрэй. Бүтээлшэ шүүмжэлэл һайн.",
@@ -4753,7 +5067,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Новогод",
+        "Вариант оформления": "Вар темы",
+        "Серый Петербург": "Серопитер",
+        "Белые ночи": "Белонoчи",
+        "Дождливый гранит": "Дождегран",
+        "Огни на Неве": "Невоогни",
+        "Новогодняя 1": "Новогод 1",
+        "Новогодняя 2": "Новогод 2",
+        "Новогодняя 3": "Новогод 3",
+        "Новогодняя 4": "Новогод 4",
+        "Новогодняя 5": "Новогод 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Авари-спаспро",
@@ -4796,7 +5121,9 @@
         "subject-electrical-engineering-electronics": "Электропро",
         "subject-informatika": "Инфопро",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Многодвиг-масцентра",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Воздсуд и его системы",
+        "subject-marketingovaya-deyatelnost": "Торгдел"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— Самодельно для удобучёбы. Несерьёз. Есть косяк — личкописьмо. Доброкрит привет.",
@@ -4927,7 +5254,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "DIS chu'",
+        "Вариант оформления": "ngoQ Sar",
+        "Серый Петербург": "Sankt Peterburg DoqHa'",
+        "Белые ночи": "ram wov",
+        "Дождливый гранит": "nagh Qav",
+        "Огни на Неве": "Neva wovmoHwI'",
+        "Новогодняя 1": "DIS chu' 1",
+        "Новогодняя 2": "DIS chu' 2",
+        "Новогодняя 3": "DIS chu' 3",
+        "Новогодняя 4": "DIS chu' 4",
+        "Новогодняя 5": "DIS chu' 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Qugh qaStaHvIS toDmeH ghoj",
@@ -4970,7 +5308,9 @@
         "subject-electrical-engineering-electronics": "'ul janmey QeD",
         "subject-informatika": "De'wI' QeD",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "jonta'mey law' ghajbogh muD Duj 'ughghach je ngaDghach",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "muD Duj patmey",
+        "subject-marketingovaya-deyatelnost": "ngevmeH Qu’"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— ghojmeH Qu'vaD nabHom neH. tlhoy yISaHbe'. Qagh DaSamchugh jIHvaD yIjatlh! mu'mey QaQ vIparHa'.",
@@ -5130,7 +5470,18 @@
         "Кабина Ми-8": "Mi-8-kabin",
         "Сегодня воскресенье — занятий нет.": "Det är söndag, inga lektioner.",
         "Расписание на текущую неделю ещё не загружено.": "Schemat för denna vecka har inte lagts upp ännu.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Kontrollerat mot originalet — varna inte igen"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Kontrollerat mot originalet — varna inte igen",
+        "Новогодняя": "Nyår",
+        "Вариант оформления": "Temavariant",
+        "Серый Петербург": "Grå Sankt Petersburg",
+        "Белые ночи": "Vita nätter",
+        "Дождливый гранит": "Regnig granit",
+        "Огни на Неве": "Ljusen över Neva",
+        "Новогодняя 1": "Nyår 1",
+        "Новогодняя 2": "Nyår 2",
+        "Новогодняя 3": "Nyår 3",
+        "Новогодняя 4": "Nyår 4",
+        "Новогодняя 5": "Nyår 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Utbildning i nödsituationer och räddning",
@@ -5173,7 +5524,9 @@
         "subject-electrical-engineering-electronics": "Elektroteknik och elektronik",
         "subject-informatika": "Informatik",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Massa och tyngdpunktsläge för flermotorigt flygplan",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Luftfartyg och dess system",
+        "subject-marketingovaya-deyatelnost": "Marknadsföringsverksamhet"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— ett hobbyprojekt som gör studierna lite enklare. Ta det inte alltför allvarligt. Skriv privat till mig om något strular. Konstruktiv kritik välkomnas.",
@@ -5304,7 +5657,18 @@
         "Кабина Ми-8": "Кабина Ми-8",
         "Сегодня воскресенье — занятий нет.": "Днес е неделя — няма занятия.",
         "Расписание на текущую неделю ещё не загружено.": "Разписанието за тази седмица още не е качено.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Проверено по оригинала — без ново предупреждение"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Проверено по оригинала — без ново предупреждение",
+        "Новогодняя": "Новогодишна",
+        "Вариант оформления": "Вариант на темата",
+        "Серый Петербург": "Сив Санкт Петербург",
+        "Белые ночи": "Бели нощи",
+        "Дождливый гранит": "Дъждовен гранит",
+        "Огни на Неве": "Светлините на Нева",
+        "Новогодняя 1": "Новогодишна 1",
+        "Новогодняя 2": "Новогодишна 2",
+        "Новогодняя 3": "Новогодишна 3",
+        "Новогодняя 4": "Новогодишна 4",
+        "Новогодняя 5": "Новогодишна 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Аварийно-спасителна подготовка",
@@ -5347,7 +5711,9 @@
         "subject-electrical-engineering-electronics": "Електротехника и електроника",
         "subject-informatika": "Информатика",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Маса и центровка на многодвигателен самолет",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Въздухоплавателно средство и неговите системи",
+        "subject-marketingovaya-deyatelnost": "Маркетингова дейност"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— любителски проект за по-удобно учене. Не го приемай твърде сериозно. При проблеми ми пиши на лично. Конструктивната критика е добре дошла.",
@@ -5478,7 +5844,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Blwyddyn Newydd",
+        "Вариант оформления": "Amrywiad thema",
+        "Серый Петербург": "St Petersburg lwyd",
+        "Белые ночи": "Nosweithiau gwyn",
+        "Дождливый гранит": "Gwenithfaen glawog",
+        "Огни на Неве": "Goleuadau ar yr Neva",
+        "Новогодняя 1": "Blwyddyn Newydd 1",
+        "Новогодняя 2": "Blwyddyn Newydd 2",
+        "Новогодняя 3": "Blwyddyn Newydd 3",
+        "Новогодняя 4": "Blwyddyn Newydd 4",
+        "Новогодняя 5": "Blwyddyn Newydd 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Hyfforddiant argyfwng ac achub",
@@ -5521,7 +5898,9 @@
         "subject-electrical-engineering-electronics": "Peirianneg drydanol ac electroneg",
         "subject-informatika": "Cyfrifiadureg",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Pwysau a chydbwysedd awyren aml-injan",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Yr awyren a’i systemau",
+        "subject-marketingovaya-deyatelnost": "Gweithgareddau marchnata"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— prosiect gwirfoddol i wneud astudio’n haws. Paid â’i gymryd yn rhy ddifrifol. Anfon neges breifat os oes problem. Croesewir beirniadaeth adeiladol.",
@@ -5652,7 +6031,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Athbhliain",
+        "Вариант оформления": "Leagan den téama",
+        "Серый Петербург": "Cathair Pheadair liath",
+        "Белые ночи": "Oícheanta bána",
+        "Дождливый гранит": "Eibhear fliuch",
+        "Огни на Неве": "Soilse ar an Neva",
+        "Новогодняя 1": "Athbhliain 1",
+        "Новогодняя 2": "Athbhliain 2",
+        "Новогодняя 3": "Athbhliain 3",
+        "Новогодняя 4": "Athbhliain 4",
+        "Новогодняя 5": "Athbhliain 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Oiliúint éigeandála agus tarrthála",
@@ -5695,7 +6085,9 @@
         "subject-electrical-engineering-electronics": "Innealtóireacht leictreach agus leictreonaic",
         "subject-informatika": "Ríomheolaíocht",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Meáchan agus cothromú aerárthaigh il-inneall",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aerárthach agus a chórais",
+        "subject-marketingovaya-deyatelnost": "Gníomhaíochtaí margaíochta"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— tionscadal caitheamh aimsire chun an staidéar a dhéanamh níos éasca. Ná glac ródháiríre leis. Seol teachtaireacht phríobháideach chugam faoi fhadhbanna. Fáilte roimh cháineadh cuiditheach.",
@@ -5826,7 +6218,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Áramót",
+        "Вариант оформления": "Þemaafbrigði",
+        "Серый Петербург": "Grá Sankti Pétursborg",
+        "Белые ночи": "Hvítar nætur",
+        "Дождливый гранит": "Regnvætt granít",
+        "Огни на Неве": "Ljósin á Nevu",
+        "Новогодняя 1": "Áramót 1",
+        "Новогодняя 2": "Áramót 2",
+        "Новогодняя 3": "Áramót 3",
+        "Новогодняя 4": "Áramót 4",
+        "Новогодняя 5": "Áramót 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Neyðar- og björgunarþjálfun",
@@ -5869,7 +6272,9 @@
         "subject-electrical-engineering-electronics": "Rafmagnsverkfræði og rafeindatækni",
         "subject-informatika": "Upplýsingafræði",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Þyngd og jafnvægi fjölhreyfla flugvélar",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Loftfar og kerfi þess",
+        "subject-marketingovaya-deyatelnost": "Markaðsstarfsemi"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— áhugaverkefni til að auðvelda námið. Ekki taka því of alvarlega. Sendu mér einkaskilaboð ef eitthvað fer úrskeiðis. Málefnaleg gagnrýni er velkomin.",
@@ -6000,7 +6405,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Новогодишна",
+        "Вариант оформления": "Варијанта на тема",
+        "Серый Петербург": "Сив Санкт Петербург",
+        "Белые ночи": "Бели ноќи",
+        "Дождливый гранит": "Дождлив гранит",
+        "Огни на Неве": "Светла на Нева",
+        "Новогодняя 1": "Новогодишна 1",
+        "Новогодняя 2": "Новогодишна 2",
+        "Новогодняя 3": "Новогодишна 3",
+        "Новогодняя 4": "Новогодишна 4",
+        "Новогодняя 5": "Новогодишна 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Обука за итни случаи и спасување",
@@ -6043,7 +6459,9 @@
         "subject-electrical-engineering-electronics": "Електротехника и електроника",
         "subject-informatika": "Информатика",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Маса и центрирање на повеќемоторен авион",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Воздухоплов и неговите системи",
+        "subject-marketingovaya-deyatelnost": "Маркетинг активности"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— аматерски проект за полесно учење. Не сфаќај го премногу сериозно. Ако има проблеми, пиши ми приватно. Конструктивната критика е добредојдена.",
@@ -6174,7 +6592,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Sena l-Ġdida",
+        "Вариант оформления": "Varjant tat-tema",
+        "Серый Петербург": "San Pietruburgu griż",
+        "Белые ночи": "Iljieli bojod",
+        "Дождливый гранит": "Granit bix-xita",
+        "Огни на Неве": "Dwal fuq in-Neva",
+        "Новогодняя 1": "Sena l-Ġdida 1",
+        "Новогодняя 2": "Sena l-Ġdida 2",
+        "Новогодняя 3": "Sena l-Ġdida 3",
+        "Новогодняя 4": "Sena l-Ġdida 4",
+        "Новогодняя 5": "Sena l-Ġdida 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Taħriġ f'emerġenzi u salvataġġ",
@@ -6217,7 +6646,9 @@
         "subject-electrical-engineering-electronics": "Inġinerija elettrika u elettronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Piż u bilanċ ta' ajruplan b'ħafna magni",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Inġenju tal-ajru u s-sistemi tiegħu",
+        "subject-marketingovaya-deyatelnost": "Attivitajiet ta’ kummerċjalizzazzjoni"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— proġett ta’ passatemp biex l-istudju jsir aktar faċli. Tiħdux bis-serjetà żżejjed. Iktibli privat jekk ikun hemm problema. Il-kritika kostruttiva hi milqugħa.",
@@ -6348,7 +6779,18 @@
         "Кабина Ми-8": "Mi-8-cockpit",
         "Сегодня воскресенье — занятий нет.": "Het is zondag, geen lessen.",
         "Расписание на текущую неделю ещё не загружено.": "Het rooster voor deze week is nog niet beschikbaar.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Gecontroleerd met origineel — niet opnieuw melden"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Gecontroleerd met origineel — niet opnieuw melden",
+        "Новогодняя": "Nieuwjaar",
+        "Вариант оформления": "Themavariant",
+        "Серый Петербург": "Grijs Sint-Petersburg",
+        "Белые ночи": "Witte nachten",
+        "Дождливый гранит": "Regenachtig graniet",
+        "Огни на Неве": "Lichten aan de Neva",
+        "Новогодняя 1": "Nieuwjaar 1",
+        "Новогодняя 2": "Nieuwjaar 2",
+        "Новогодняя 3": "Nieuwjaar 3",
+        "Новогодняя 4": "Nieuwjaar 4",
+        "Новогодняя 5": "Nieuwjaar 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Nood- en reddingstraining",
@@ -6391,7 +6833,9 @@
         "subject-electrical-engineering-electronics": "Elektrotechniek en elektronica",
         "subject-informatika": "Informatica",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Massa en zwaartepunt van meermotorige vliegtuigen",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Luchtvaartuig en zijn systemen",
+        "subject-marketingovaya-deyatelnost": "Marketingactiviteiten"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— een hobbyproject om studeren makkelijker te maken. Neem het niet te serieus. Stuur me een privébericht bij problemen. Opbouwende kritiek is welkom.",
@@ -6522,7 +6966,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Anul Nou",
+        "Вариант оформления": "Variantă de temă",
+        "Серый Петербург": "Sankt Petersburg gri",
+        "Белые ночи": "Nopți albe",
+        "Дождливый гранит": "Granit ploios",
+        "Огни на Неве": "Lumini pe Neva",
+        "Новогодняя 1": "Anul Nou 1",
+        "Новогодняя 2": "Anul Nou 2",
+        "Новогодняя 3": "Anul Nou 3",
+        "Новогодняя 4": "Anul Nou 4",
+        "Новогодняя 5": "Anul Nou 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Pregătire pentru situații de urgență și salvare",
@@ -6565,7 +7020,9 @@
         "subject-electrical-engineering-electronics": "Electrotehnică și electronică",
         "subject-informatika": "Informatică",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masă și centrare la aeronavele multimotor",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Aeronava și sistemele sale",
+        "subject-marketingovaya-deyatelnost": "Activități de marketing"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— un proiect de pasiune făcut pentru a ușura studiul. Nu îl lua prea în serios. Scrie-mi în privat dacă apar probleme. Critica constructivă este binevenită.",
@@ -6696,7 +7153,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Novoročná",
+        "Вариант оформления": "Variant témy",
+        "Серый Петербург": "Sivý Petrohrad",
+        "Белые ночи": "Biele noci",
+        "Дождливый гранит": "Daždivá žula",
+        "Огни на Неве": "Svetlá na Neve",
+        "Новогодняя 1": "Novoročná 1",
+        "Новогодняя 2": "Novoročná 2",
+        "Новогодняя 3": "Novoročná 3",
+        "Новогодняя 4": "Novoročná 4",
+        "Новогодняя 5": "Novoročná 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Núdzový a záchranársky výcvik",
@@ -6739,7 +7207,9 @@
         "subject-electrical-engineering-electronics": "Elektrotechnika a elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Hmotnosť a vyváženie viacmotorového lietadla",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Lietadlo a jeho systémy",
+        "subject-marketingovaya-deyatelnost": "Marketingové činnosti"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— amatérsky projekt vytvorený pre jednoduchšie štúdium. Neber ho príliš vážne. Ak sa vyskytne problém, napíš mi súkromne. Konštruktívna kritika je vítaná.",
@@ -6870,7 +7340,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Novoletna",
+        "Вариант оформления": "Različica teme",
+        "Серый Петербург": "Sivi Sankt Peterburg",
+        "Белые ночи": "Bele noči",
+        "Дождливый гранит": "Deževen granit",
+        "Огни на Неве": "Luči na Nevi",
+        "Новогодняя 1": "Novoletna 1",
+        "Новогодняя 2": "Novoletna 2",
+        "Новогодняя 3": "Novoletna 3",
+        "Новогодняя 4": "Novoletna 4",
+        "Новогодняя 5": "Novoletna 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Usposabljanje za nujne primere in reševanje",
@@ -6913,7 +7394,9 @@
         "subject-electrical-engineering-electronics": "Elektrotehnika in elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masa in težišče večmotornega letala",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Zrakoplov in njegovi sistemi",
+        "subject-marketingovaya-deyatelnost": "Trženjske dejavnosti"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— ljubiteljski projekt za lažje učenje. Ne jemlji ga preveč resno. Ob težavah mi piši zasebno. Konstruktivna kritika je dobrodošla.",
@@ -7044,7 +7527,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Bliadhna Ùr",
+        "Вариант оформления": "Caochladh cuspair",
+        "Серый Петербург": "St Petersburg liath",
+        "Белые ночи": "Oidhcheannan geala",
+        "Дождливый гранит": "Clach-ghràin fhliuch",
+        "Огни на Неве": "Solais air an Neva",
+        "Новогодняя 1": "Bliadhna Ùr 1",
+        "Новогодняя 2": "Bliadhna Ùr 2",
+        "Новогодняя 3": "Bliadhna Ùr 3",
+        "Новогодняя 4": "Bliadhna Ùr 4",
+        "Новогодняя 5": "Bliadhna Ùr 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Trèanadh èiginn is teasairginn",
@@ -7087,7 +7581,9 @@
         "subject-electrical-engineering-electronics": "Innleadaireachd dealain agus eileagtronaigs",
         "subject-informatika": "Informatics",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Cuideam agus cothromachadh plèana ioma-einnsein",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Itealan agus na siostaman aige",
+        "subject-marketingovaya-deyatelnost": "Gnìomhan margaidheachd"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— pròiseact cur-seachad gus ionnsachadh a dhèanamh nas fhasa. Na gabh ro dha-rìribh e. Cuir teachdaireachd phrìobhaideach thugam mu dhuilgheadasan. Tha càineadh cuideachail fàilte.",
@@ -7218,7 +7714,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Nova godina",
+        "Вариант оформления": "Varijanta teme",
+        "Серый Петербург": "Sivi Sankt Peterburg",
+        "Белые ночи": "Bijele noći",
+        "Дождливый гранит": "Kišni granit",
+        "Огни на Неве": "Svjetla na Nevi",
+        "Новогодняя 1": "Nova godina 1",
+        "Новогодняя 2": "Nova godina 2",
+        "Новогодняя 3": "Nova godina 3",
+        "Новогодняя 4": "Nova godina 4",
+        "Новогодняя 5": "Nova godina 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Obuka za izvanredne situacije i spašavanje",
@@ -7261,7 +7768,9 @@
         "subject-electrical-engineering-electronics": "Elektrotehnika i elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masa i centriranje višemotornog zrakoplova",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Zrakoplov i njegovi sustavi",
+        "subject-marketingovaya-deyatelnost": "Marketinške aktivnosti"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— amaterski projekt za lakše učenje. Nemoj ga shvaćati preozbiljno. Ako ima problema, javi mi se privatno. Konstruktivna kritika je dobrodošla.",
@@ -7392,7 +7901,18 @@
         "Кабина Ми-8": "Mi-8 cockpit",
         "Сегодня воскресенье — занятий нет.": "No classes today: it is Sunday.",
         "Расписание на текущую неделю ещё не загружено.": "The timetable for the current week has not been uploaded yet.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Checked against original — don’t warn about this entry",
+        "Новогодняя": "Nova godina",
+        "Вариант оформления": "Varijanta teme",
+        "Серый Петербург": "Sivi Sankt Peterburg",
+        "Белые ночи": "Bijele noći",
+        "Дождливый гранит": "Kišni granit",
+        "Огни на Неве": "Svjetla na Nevi",
+        "Новогодняя 1": "Nova godina 1",
+        "Новогодняя 2": "Nova godina 2",
+        "Новогодняя 3": "Nova godina 3",
+        "Новогодняя 4": "Nova godina 4",
+        "Новогодняя 5": "Nova godina 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Obuka za vanredne situacije i spašavanje",
@@ -7435,7 +7955,9 @@
         "subject-electrical-engineering-electronics": "Elektrotehnika i elektronika",
         "subject-informatika": "Informatika",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Masa i centriranje višemotornog aviona",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Vazduhoplov i njegovi sistemi",
+        "subject-marketingovaya-deyatelnost": "Marketinške aktivnosti"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— amaterski projekat za lakše učenje. Ne shvataj ga previše ozbiljno. Ako nešto ne valja, piši mi privatno. Konstruktivna kritika je dobrodošla.",
@@ -7566,11 +8088,22 @@
         "Совместная пара": "Совмѣстное занятіе",
         "Сегодня воскресенье — занятий нет.": "Сегодня воскресенье — занятій нѣтъ.",
         "Расписание на текущую неделю ещё не загружено.": "Расписаніе на текущую недѣлю ещё не загружено.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Провѣрено по подлиннику — не предупреждать вновь"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Провѣрено по подлиннику — не предупреждать вновь",
+        "Новогодняя": "Новогодняя",
+        "Вариант оформления": "Варіантъ оформленія",
+        "Серый Петербург": "Сѣрый Петербургъ",
+        "Белые ночи": "Бѣлыя ночи",
+        "Дождливый гранит": "Дождливый гранитъ",
+        "Огни на Неве": "Огни на Невѣ",
+        "Новогодняя 1": "Новогодняя 1",
+        "Новогодняя 2": "Новогодняя 2",
+        "Новогодняя 3": "Новогодняя 3",
+        "Новогодняя 4": "Новогодняя 4",
+        "Новогодняя 5": "Новогодняя 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Аварийно-спасательная подготовка",
-        "subject-aircraft-emergency-equipment": "Аварийно-спасательное оборудованіе воздушного судна",
+        "subject-aircraft-emergency-equipment": "Аварійно-спасательное оборудованіе аэроплана",
         "subject-aviation-security": "Авіаціонная безопасность",
         "subject-aerodynamics-flight-dynamics": "Аэродинамика и динамика полёта",
         "subject-life-safety": "Безопасность жизнедеятельности",
@@ -7578,38 +8111,40 @@
         "subject-air-navigation": "Воздушная навигація",
         "subject-aviation-law": "Воздушное право",
         "subject-russian-aviation-law": "Воздушное право Российской Федераціи",
-        "subject-cessna-172s-engine": "Двигатель самолёта Cessna-172S",
+        "subject-cessna-172s-engine": "Двигатель аэроплана Cessna-172S",
         "subject-engineering-drawing": "Инженерная графика",
         "subject-foreign-language": "Иностранный языкъ",
         "subject-professional-foreign-language": "Иностранный языкъ въ профессіональной дѣятельности",
-        "subject-multiengine-aircraft-operation": "Лётная эксплуатація многодвигательного воздушного судна",
-        "subject-aircraft-performance": "Лётно-техническіе характеристики воздушныхъ судовъ",
+        "subject-multiengine-aircraft-operation": "Эксплуатація многомоторнаго аэроплана",
+        "subject-aircraft-performance": "Лётно-техническія характеристики аэроплановъ",
         "subject-mathematics": "Математика",
         "subject-metrology-standardization-certification": "Метрологія, стандартизація и сертификація",
-        "subject-multiengine-aircraft-systems": "Многодвигательный самолётъ и его системы",
+        "subject-multiengine-aircraft-systems": "Многомоторный аэропланъ и его устройство",
         "subject-unmanned-aircraft-systems": "Общий курсъ беспилотныхъ авіаціонныхъ системъ",
-        "subject-singleengine-aircraft-systems": "Однодвигательный самолётъ и его системы",
+        "subject-singleengine-aircraft-systems": "Одномоторный аэропланъ и его устройство",
         "subject-economics-fundamentals": "Основы экономики",
         "subject-occupational-safety": "Охрана труда",
         "subject-aviation-human-factors": "Подготовка авіаціонного персонала въ области человеческого фактора",
         "subject-instrument-flight-rules": "Правила полётовъ по приборамъ",
         "subject-professional-legal-support": "Правовое обеспеченіе профессіональной дѣятельности",
-        "subject-multiengine-practical-aerodynamics": "Практическая аэродинамика многодвигательного воздушного судна",
+        "subject-multiengine-practical-aerodynamics": "Практическая аэродинамика многомоторнаго аэроплана",
         "subject-aircraft-instruments": "Приборное оборудованіе воздушныхъ судовъ",
-        "subject-multiengine-aircraft-instruments": "Приборное оборудованіе многодвигательного воздушного судна",
-        "subject-singleengine-aircraft-instruments": "Приборное оборудованіе однодвигательного воздушного судна",
+        "subject-multiengine-aircraft-instruments": "Приборы многомоторнаго аэроплана",
+        "subject-singleengine-aircraft-instruments": "Приборы одномоторнаго аэроплана",
         "subject-aircraft-radio-equipment": "Радіотехническое оборудованіе воздушныхъ судовъ",
-        "subject-multiengine-aircraft-radio": "Радіотехническое оборудованіе многодвигательного воздушного судна",
+        "subject-multiengine-aircraft-radio": "Радіотехническое оборудованіе многомоторнаго аэроплана",
         "subject-industry-resources": "Ресурсы отрасли",
         "subject-aircraft-powerplants": "Силовые установки воздушныхъ судовъ",
-        "subject-multiengine-aircraft-powerplants": "Силовые установки многодвигательного воздушного судна",
+        "subject-multiengine-aircraft-powerplants": "Силовыя установки многомоторнаго аэроплана",
         "subject-technical-mechanics": "Техническая механика",
         "subject-air-traffic-control": "Управленіе воздушнымъ движеніемъ",
         "subject-physical-training": "Физическая подготовка",
         "subject-electrical-engineering-electronics": "Электротехника и электроника",
         "subject-informatika": "Информатика",
-        "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Масса и центровка многодвигательного воздушного судна",
-        "subject-srpbz": "СРПБЗъ"
+        "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "Вѣсъ и центровка многомоторнаго аэроплана",
+        "subject-srpbz": "СРПБЗъ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Аэропланъ и его устройство",
+        "subject-marketingovaya-deyatelnost": "Торгово-сбытовая дѣятельность"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— любительскій проектъ, содѣланный ради удобства учёбы. Не принимай его близко къ сердцу. О неисправностяхъ пиши въ личныя сообщенія. Разумная критика приветствуется.",
@@ -7740,7 +8275,18 @@
         "Совместная пара": "Общее оученіе",
         "Сегодня воскресенье — занятий нет.": "Днесь недѣля, и нѣсть оученій.",
         "Расписание на текущую неделю ещё не загружено.": "Нынѣшняя седмица въ лѣтописи не обрѣтеся.",
-        "Проверено по оригиналу, не предупреждать об этой записи": "Съ первописаніемъ свѣрено, болѣе не вопрошати"
+        "Проверено по оригиналу, не предупреждать об этой записи": "Съ первописаніемъ свѣрено, болѣе не вопрошати",
+        "Новогодняя": "Новолѣтняя",
+        "Вариант оформления": "Изводъ убранства",
+        "Серый Петербург": "Сѣрый градъ Петра",
+        "Белые ночи": "Бѣлыя нощи",
+        "Дождливый гранит": "Мокрый камень",
+        "Огни на Неве": "Огни надъ Невою",
+        "Новогодняя 1": "Новолѣтняя 1",
+        "Новогодняя 2": "Новолѣтняя 2",
+        "Новогодняя 3": "Новолѣтняя 3",
+        "Новогодняя 4": "Новолѣтняя 4",
+        "Новогодняя 5": "Новолѣтняя 5"
       },
       "subjects": {
         "subject-emergency-rescue-training": "Учение, како спасати людей при бедѣ",
@@ -7783,7 +8329,9 @@
         "subject-electrical-engineering-electronics": "О молніяхъ прирученныхъ и хитрыхъ приборахъ",
         "subject-informatika": "О счётныхъ машинахъ и вѣстяхъ",
         "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna": "О вѣсѣ и равновѣсіи многомоторнаго летучаго судна",
-        "subject-srpbz": "СРПБЗ"
+        "subject-srpbz": "СРПБЗ",
+        "subject-vozdushnoe-sudno-i-ego-sistemy": "Лѣтучее судно и хитрости устроенїя его",
+        "subject-marketingovaya-deyatelnost": "Торговый промыслъ да купеческія хитрости"
       },
       "extras": {
         "— любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.": "— сие любительское дѣяніе учинено ради удобства оученія. Не принимай оное близко къ сердцу. О неисправностяхъ пиши мнѣ въ личныя грамоты. Разумное порицаніе приветствѹется.",

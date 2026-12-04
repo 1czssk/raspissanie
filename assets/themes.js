@@ -5,7 +5,7 @@
  const themes=[
    ['standard','Стандартная','Standard'],['blue','Синяя','Blue'],['pink','Розовенькая','Pink'],
    ['glamour','Гламур','Glamour'],['petersburg','Санкт-Петербург','Saint Petersburg'],
-   ['lsd','ЛСД','LSD'],['matrix','Матрица','Matrix'],['cockpit','Ночная кабина','Night cockpit'],
+   ['newyear','Новогодняя','New Year'],['lsd','ЛСД','LSD'],['matrix','Матрица','Matrix'],['cockpit','Ночная кабина','Night cockpit'],
    ['notebook','Тетрадка','Notebook'],['ultraviolet','Ультрафиолет','Ultraviolet'],
    ['simple','Простая','Plain'],['nineties','Девяностые','The Nineties'],
    ['bright','Яркая','Bright'],['orange','Апельсин','Orange'],['dacha','Лето на даче','Summer at the cottage'],['mi8','Кабина Ми-8','Mi-8 cockpit']
@@ -26,6 +26,7 @@
    toggle.innerHTML=dark?'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5a8.6 8.6 0 0 1-11-11A8.8 8.8 0 1 0 20.5 14.5Z" fill="currentColor"/></svg>':'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   }
   const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=getComputedStyle(root).getPropertyValue('--t-panel').trim()|| (dark?'#151923':'#ffffff');
+  window.dispatchEvent(new CustomEvent('raspissanie-theme-change',{detail:{theme,dark}}));
  };
  const save=()=>{try{localStorage.setItem(THEME_KEY,theme);localStorage.setItem(MODE_KEY,String(dark))}catch(_){}};
  const local=(s)=>window.RaspI18n?.ready?.()?window.RaspI18n.localize(s):s;

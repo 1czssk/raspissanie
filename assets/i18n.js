@@ -16,7 +16,7 @@ const GR_NAMES=['Ανούφριεφ','Μπαταγκραλίεβα','Μπράζ�
 const TEACHER_ORDER=['Ануфриев','Батагралиева','Бражникова','Володько','Данилова','Жданова','Капустян','Киселёв','Лифарь','Пелешко','Понкрашёв','Пшеничников','Ребенок','Салтыкова','Сотников','Чижов','Широцкий','Якунин'];
 const NAMES_BY_SCRIPT={'ja':JP_NAMES,'ko-S':KO_NAMES,'ko-N':KO_NAMES,'el':GR_NAMES};
 const BRAND='Расписсание';
-const getDict=()=>bundle?.translations?.[language]||null;
+const getDict=()=>bundle?.translations?.[language]||bundle?.translations?.ru||null;
 const getU=()=>getDict()?.ui||{};
 const getSubjects=()=>getDict()?.subjects||{};
 function roman(s){return Array.from(s).map(c=>{const t=RU_LETTER[c.toLocaleLowerCase('ru')];return t===undefined?c:(c===c.toUpperCase()?t.charAt(0).toUpperCase()+t.slice(1):t)}).join('')}
@@ -387,39 +387,62 @@ function applyTree(root){if(!bundle||!root)return;
 }
 let scheduled=false;
 function schedule(){if(scheduled||!bundle)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;applyTree(document.body)})}
-function languageSelector(){let sel=document.getElementById('siteLanguage');if(!sel)return;
+function languageSelector(){
+ const sel=document.getElementById('siteLanguage');if(!sel)return;
  sel.innerHTML=DEFAULTS.map(l=>`<option value="${l[0]}">${l[1]}</option>`).join('');
  if(!DEFAULTS.some(l=>l[0]===language))language='ru';sel.value=language;
- sel.onchange=()=>setLanguage(sel.value);
-
+ sel.onchange=()=>{setLanguage(sel.value).catch(err=>console.warn('Language change failed',err))};
 }
-function setLanguage(code){if(!DEFAULTS.some(l=>l[0]===code))return;language=code;
+let choiceNumber=0;
+let fileIndexUrl='';
+async function ensureLanguage(code){
+ if(bundle?.translations?.[code])return true;
+ if(!fileIndexUrl || !bundle?.versions?.[code])return false;
+ const base=new URL('./',fileIndexUrl);
+ const url=new URL(encodeURIComponent(code)+'.json?v='+bundle.versions[code],base);
+ const resp=await fetch(url);
+ if(!resp.ok)throw new Error('Language '+code+' HTTP '+resp.status);
+ const dict=await resp.json();
+ if(!dict||typeof dict.ui!=='object'||typeof dict.subjects!=='object')throw new Error('Invalid language dictionary '+code);
+ bundle.translations[code]=dict;return true;
+}
+async function setLanguage(code){
+ if(!DEFAULTS.some(l=>l[0]===code))return;
+ const sequence=++choiceNumber;
+ try {if(!await ensureLanguage(code))throw new Error('No language dictionary '+code)}
+ catch(err){console.warn(err);const selector=document.getElementById('siteLanguage');if(selector)selector.value=language;return}
+ if(sequence!==choiceNumber)return;
+ language=code;
  try{localStorage.setItem(KEY,code)}catch(_){}
- document.documentElement.lang=code==='ko-N'||code==='ko-S'?'ko':code==='tok'?'tok':code==='ns84'?'x-newspeak':code;
- languageSelector();
+ document.documentElement.lang=code==='ko-N'||code==='ko-S'?'ko':code==='ns84'?'x-newspeak':code;
+ languageSelector();schedule();
  window.dispatchEvent(new CustomEvent('raspissanie-language-change',{detail:{language}}));
- schedule();
 }
-function loaded(){return !!bundle}
+function loaded(){return !!bundle?.translations?.[language]}
 async function init(){try{
  const embedded=document.getElementById('embeddedI18n');
  if(embedded)bundle=JSON.parse(embedded.textContent);
- else{
-  const url=document.currentScript?.dataset?.locales||document.querySelector('script[data-locales]')?.dataset.locales||'./data/i18n.json';
-  const resp=await fetch(url);if(!resp.ok)throw new Error('i18n HTTP '+resp.status);bundle=await resp.json();
+ else {
+  const rel=document.currentScript?.dataset?.locales||document.querySelector('script[data-locales]')?.dataset.locales||'./data/i18n/languages.json';
+  fileIndexUrl=new URL(rel,document.baseURI).href;
+  const resp=await fetch(fileIndexUrl);if(!resp.ok)throw new Error('Languages metadata HTTP '+resp.status);
+  bundle=await resp.json();bundle.translations={};
+  const ru=await fetch(new URL('ru.json?v='+bundle.versions.ru,new URL('./',fileIndexUrl)));
+  if(!ru.ok)throw new Error('Russian dictionary HTTP '+ru.status);
+  bundle.translations.ru=await ru.json();
  }
- if(!bundle?.translations?.ru)throw new Error('Invalid i18n dictionary');
- // Use the published dictionary as the source of truth for the language selector.
- // The initial 28-language list remains only as a graceful fallback.
+ if(!bundle?.translations?.ru)throw new Error('Invalid Russian dictionary');
  if(Array.isArray(bundle.languages)&&bundle.languages.length){
-  const entries=bundle.languages.filter(x=>x&&x.code&&bundle.translations[x.code]).map(x=>[x.code,x.label||x.code,x.locale||'ru-RU']);
-  if(entries.length){DEFAULTS.splice(0,DEFAULTS.length,...entries);Object.assign(LOCALE,Object.fromEntries(entries.map(x=>[x[0],x[2]])));}
+  const entries=bundle.languages.filter(x=>x&&x.code).map(x=>[x.code,x.label||x.code,x.locale||'ru-RU']);
+  DEFAULTS.splice(0,DEFAULTS.length,...entries);
+  Object.assign(LOCALE,Object.fromEntries(entries.map(x=>[x[0],x[2]])));
  }
- document.documentElement.lang=language==='ko-N'||language==='ko-S'?'ko':language==='ns84'?'x-newspeak':language;
- languageSelector();schedule();
+ const preferred=language;
+ language='ru';languageSelector();schedule();
  observer=new MutationObserver(()=>schedule());observer.observe(document.body,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:['placeholder','title','aria-label','alt']});
- window.dispatchEvent(new CustomEvent('raspissanie-language-change',{detail:{language,init:true}}));
- }catch(err){console.error('Could not load language data, Russian interface is available:',err);language='ru';languageSelector()}
+ if(preferred!=='ru' && DEFAULTS.some(l=>l[0]===preferred))await setLanguage(preferred);
+ else window.dispatchEvent(new CustomEvent('raspissanie-language-change',{detail:{language,init:true}}));
+ }catch(err){console.error('Could not load language data; Russian interface remains available:',err);language='ru';languageSelector()}
 }
 window.RaspI18n={init,setLanguage,language:()=>language,date,week,count,subject,subjectId:getSubjectId,canonicalSubject,teacher:teacherLabel,registerTeachers,localize,apply:schedule,ready:loaded,options:DEFAULTS};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();

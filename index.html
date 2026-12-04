@@ -9,9 +9,11 @@
   <link rel="icon" type="image/png" href="./assets/icons/favicon-48.png" />
   <meta name="description" content="Любительский проект расписания занятий." />
   <title>Расписсание</title>
-  <script src="./assets/i18n.js" data-locales="./data/i18n.json"></script>
+  <script src="./assets/i18n.js" data-locales="./data/i18n/languages.json"></script>
   <link rel="stylesheet" href="./assets/themes.css" />
+  <link rel="stylesheet" href="./assets/theme-families.css" />
   <script defer src="./assets/themes.js"></script>
+  <script defer src="./assets/theme-families.js"></script>
   <style>
     :root{color-scheme:light;--blue:#1265a3;--blueDark:#084b80;--blueLight:#eaf3fa;--green:#18865d;--ink:#232f39;--muted:#72808b;--border:#d9e0e5;--pale:#faf9e9;--row:#f6f9fb;--bg:#fff;--red:#cf4c6c}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.48}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #7ac4ef;outline-offset:2px}button:disabled{opacity:.48;cursor:not-allowed}a{color:var(--blue)}
@@ -47,7 +49,7 @@
     .week-card.current-week em{color:var(--t-green,#18865d)!important;font-weight:750}
     .day.current-day>.day-head{box-shadow:inset 4px 0 0 var(--t-green,#18865d)!important}
     #dayView{min-height:34px;max-width:190px;cursor:pointer}
-    .today-btn{white-space:nowrap;font-weight:700}
+    .today-btn{white-space:nowrap;font-weight:700}.day.current-day{border:2px solid var(--t-accent,#1265a3)!important;scroll-margin-top:16px}.day.current-day .day-head{box-shadow:inset 4px 0 0 var(--t-accent,#1265a3)!important}
     @media(max-width:520px){#dayView{max-width:140px}.result-controls{gap:6px}}
   </style>
 </head>
@@ -80,7 +82,7 @@
       </div></div>
       <div id="messageArea" aria-live="polite"></div><div id="results" class="results"></div>
     </section>
-    <footer class="footer"><span><strong>Расписсание</strong> — любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.</span><div class="theme-control"><label for="siteTheme">🎨 <span id="themeLabel">Тема</span></label><span class="theme-choice"><span id="themeSwatch" class="theme-swatch"></span><select id="siteTheme" aria-label="Цветовая тема"><option value="standard">Стандартная</option></select></span></div><div class="language-control"><label for="siteLanguage">🌐 <span>Язык</span></label><select id="siteLanguage" aria-label="Выбор языка"><option value="ru">Русский</option></select></div></footer>
+    <footer class="footer"><span><strong>Расписсание</strong> — любительский проект, сделанный во имя удобства учёбы. Не принимай его близко к сердцу. О проблемах пиши в личку. Конструктивная критика приветствуется.</span><div class="theme-control"><label for="siteTheme">🎨 <span id="themeLabel">Тема</span></label><span class="theme-choice"><span id="themeSwatch" class="theme-swatch"></span><select id="siteTheme" aria-label="Цветовая тема"><option value="standard">Стандартная</option></select></span></div><div id="variantControl" class="theme-variant-control" hidden><label for="siteVariant">🎨 <span id="variantLabel">Вариант оформления</span></label><select id="siteVariant" aria-label="Вариант оформления"></select></div><div class="language-control"><label for="siteLanguage">🌐 <span>Язык</span></label><select id="siteLanguage" aria-label="Выбор языка"><option value="ru">Русский</option></select></div></footer>
   </main>
   <dialog id="teachersDialog" class="modal" aria-labelledby="teacherDirectoryTitle">
     <div class="modal-header"><h2 id="teacherDirectoryTitle">Справочник преподавателей</h2><button class="modal-close" id="closeTeachers" type="button" aria-label="Закрыть">×</button></div>
@@ -144,18 +146,16 @@
     const todayWeek=()=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
     function initialWeek(){const current=todayWeek();if(allWeeks.includes(current))return current;
       const n=Date.parse(current);return allWeeks.reduce((best,w)=>!best||Math.abs(Date.parse(w)-n)<Math.abs(Date.parse(best)-n)?w:best,'')}
-    function syncDayView(){const select=$('dayView');if(!select)return;select.innerHTML='<option value="all">'+esc(I18n.localize('Все дни'))+'</option>'+dates().map(date=>'<option value="'+date+'">'+esc(dayName(date).replace(/^./,c=>c.toUpperCase())+' · '+niceDate(date))+'</option>').join('');if(state.dayView!=='all'&&!dates().includes(state.dayView)){
-      if(state.dayView===todayISO()&&new Date().getDay()===0){
-         select.insertAdjacentHTML('beforeend','<option value="'+state.dayView+'">'+esc(I18n.localize('Воскресенье')+' · '+niceDate(state.dayView))+'</option>');
-      }else state.dayView='all';
-    }select.value=state.dayView}
+    function syncDayView(){const select=$('dayView');if(!select)return;select.innerHTML='<option value="all">'+esc(I18n.localize('Все дни'))+'</option>'+dates().map(date=>'<option value="'+date+'">'+esc(dayName(date).replace(/^./,c=>c.toUpperCase())+' · '+niceDate(date))+'</option>').join('');if(state.dayView!=='all'&&!dates().includes(state.dayView))state.dayView='all';select.value=state.dayView}
     async function jumpToday(){const date=todayISO(),week=todayWeek();if(!allWeeks.includes(week)){
       state.todayNotice='Расписание на текущую неделю ещё не загружено.';
       state.dayView='all';render();return;
     }
       if(state.week!==week)await loadWeekAsync(week);
-      state.dayView=date;state.todayNotice=new Date().getDay()===0?'Сегодня воскресенье — занятий нет.':'';
-      render();const todayCard=document.getElementById('day-'+date);if(todayCard)todayCard.scrollIntoView({block:'start',behavior:'smooth'});
+      state.dayView='all';state.todayNotice=new Date().getDay()===0?'Сегодня воскресенье — занятий нет.':'';
+      render();
+      const target=new Date().getDay()===0?$('messageArea'):document.getElementById('day-'+date);
+      if(target)requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'smooth'}));
     }
     const niceDate=s=>I18n.date(s,{day:'numeric',month:'long'});
     const dayName=s=>I18n.date(s,{weekday:'long'});
@@ -229,7 +229,9 @@
         if(!rows.length&&date!==todayISO()&&(state.teacher||state.room||state.text))continue;
         if(!rows.length&&isMissing)continue;
         html+='<section id="day-'+date+'" class="day '+(date===todayISO()?'current-day':'')+'"><div class="day-head"> <div><strong>'+dayName(date).replace(/^./,c=>c.toUpperCase())+'</strong><span>'+niceDate(date)+'</span></div><div class="day-extra">'+lessonCount(n)+(state.edit&&state.group&&data.groups[state.group]&&dates().includes(date)?'<button type="button" class="add-day" data-add="'+date+'">+ Добавить</button>':'')+'</div></div>';
-        if(!rows.length)html+='<div class="empty-day">'+(date===todayISO()&&new Date().getDay()===0?'Сегодня воскресенье — занятий нет.':'Занятий не указано')+'</div>';else html+='<table class="schedule"><thead><tr><th class="col-pair">№</th><th class="col-subject">Дисциплина</th><th class="col-person">Преподаватель</th><th class="col-room">Класс</th>'+(multi?'<th class="col-group">Группа</th>':'')+'</tr></thead><tbody>'+rows.map(r=>tableRow(r,multi)).join('')+'</tbody></table>';
+        const dayNote=state.group?(data.groups[state.group]?.days?.[date]?.note||''):'';
+        if(dayNote)html+='<div class="status-note">'+esc(dayNote)+'<div style="font-size:.85em;opacity:.76;margin-top:3px">В исходном расписании номера пар, кабинет и преподаватель не указаны.</div></div>';
+        if(!rows.length&&!dayNote)html+='<div class="empty-day">'+(date===todayISO()&&new Date().getDay()===0?'Сегодня воскресенье — занятий нет.':'Занятий не указано')+'</div>';else if(rows.length)html+='<table class="schedule"><thead><tr><th class="col-pair">№</th><th class="col-subject">Дисциплина</th><th class="col-person">Преподаватель</th><th class="col-room">Класс</th>'+(multi?'<th class="col-group">Группа</th>':'')+'</tr></thead><tbody>'+rows.map(r=>tableRow(r,multi)).join('')+'</tbody></table>';
         html+='</section>';
       }
       $('results').innerHTML=html||'<div class="empty-all"><b>'+(isMissing?'Расписание пока не загружено':'Ничего не найдено')+'</b>'+(isMissing?'Выберите другую группу или откройте предыдущую неделю.':'Попробуйте изменить фильтры или очистить поиск.')+'</div>';

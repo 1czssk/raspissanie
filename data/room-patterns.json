@@ -3,7 +3,8 @@
   "basedOnWeeks": [
     "2026-11-16",
     "2026-11-23",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
   ],
   "method": "Аудитория считается обычной, если подтверждена двумя неделями и минимум 85% занятий. Это подсказка, а не обязательное правило.",
   "teachers": {
@@ -20,222 +21,239 @@
     },
     "teacher-batagralieva": {
       "rooms": {
-        "33": 30
+        "33": 40
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 40,
       "preferredRoom": "33",
       "basis": "consistent"
     },
     "teacher-brazhnikova": {
       "rooms": {
-        "24": 51
+        "24": 66
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 51,
+      "count": 66,
       "preferredRoom": "24",
       "basis": "consistent"
     },
     "teacher-chizhov": {
       "rooms": {
-        "30": 63
+        "30": 83
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 63,
+      "count": 83,
       "preferredRoom": "30",
       "basis": "consistent"
     },
     "teacher-danilova": {
       "rooms": {
         "40": 1,
-        "48": 49
+        "48": 67
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 50,
+      "count": 68,
       "preferredRoom": "48",
       "basis": "predominant"
     },
     "teacher-kapustyan": {
       "rooms": {
-        "40": 47
+        "40": 64
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 47,
+      "count": 64,
       "preferredRoom": "40",
       "basis": "consistent"
     },
     "teacher-kiselyov": {
       "rooms": {
-        "49": 44
+        "49": 57
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 44,
+      "count": 57,
       "preferredRoom": "49",
       "basis": "consistent"
     },
     "teacher-lifar": {
       "rooms": {
-        "23": 48
+        "23": 63
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 48,
+      "count": 63,
       "preferredRoom": "23",
       "basis": "consistent"
     },
     "teacher-peleshko": {
       "rooms": {
-        "22": 55
+        "22": 69
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 55,
+      "count": 69,
       "preferredRoom": "22",
       "basis": "consistent"
     },
     "teacher-ponkrashyov": {
       "rooms": {
-        "38": 45
+        "38": 61
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 45,
+      "count": 61,
       "preferredRoom": "38",
       "basis": "consistent"
     },
     "teacher-pshenichnikov": {
       "rooms": {
-        "35": 9
+        "35": 15
       },
       "weeks": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 9,
+      "count": 15,
       "preferredRoom": "35",
       "basis": "consistent"
     },
     "teacher-rebenok": {
       "rooms": {
-        "32": 51
+        "32": 70
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 51,
+      "count": 70,
       "preferredRoom": "32",
       "basis": "consistent"
     },
     "teacher-saltykova": {
       "rooms": {
-        "31": 54
+        "31": 72
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 54,
+      "count": 72,
       "preferredRoom": "31",
       "basis": "consistent"
     },
     "teacher-shirotskiy": {
       "rooms": {
-        "21": 54
+        "21": 64
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 54,
+      "count": 64,
       "preferredRoom": "21",
       "basis": "consistent"
     },
     "teacher-sotnikov": {
       "rooms": {
-        "с/з": 51
+        "с/з": 68
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 51,
+      "count": 68,
       "preferredRoom": "с/з",
       "basis": "consistent"
     },
     "teacher-volodko": {
       "rooms": {
-        "42": 66
+        "42": 88
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 66,
+      "count": 88,
       "preferredRoom": "42",
       "basis": "consistent"
     },
     "teacher-yakunin": {
       "rooms": {
-        "41": 45
+        "41": 61
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 45,
+      "count": 61,
       "preferredRoom": "41",
       "basis": "consistent"
     },
     "teacher-zhdanova": {
       "rooms": {
-        "37": 33
+        "37": 46
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 33,
+      "count": 46,
       "preferredRoom": "37",
       "basis": "consistent"
     }
@@ -284,14 +302,15 @@
       "teacherId": "teacher-batagralieva",
       "subject": "Иностранный язык",
       "rooms": {
-        "33": 30
+        "33": 40
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 40,
       "preferredRoom": "33",
       "basis": "consistent"
     },
@@ -299,14 +318,15 @@
       "teacherId": "teacher-brazhnikova",
       "subject": "Инженерная графика",
       "rooms": {
-        "24": 30
+        "24": 40
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 40,
       "preferredRoom": "24",
       "basis": "consistent"
     },
@@ -314,14 +334,15 @@
       "teacherId": "teacher-brazhnikova",
       "subject": "Метрология, стандартизация и сертификация",
       "rooms": {
-        "24": 6
+        "24": 9
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 6,
+      "count": 9,
       "preferredRoom": "24",
       "basis": "consistent"
     },
@@ -329,14 +350,15 @@
       "teacherId": "teacher-brazhnikova",
       "subject": "Охрана труда",
       "rooms": {
-        "24": 15
+        "24": 17
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 15,
+      "count": 17,
       "preferredRoom": "24",
       "basis": "consistent"
     },
@@ -344,14 +366,15 @@
       "teacherId": "teacher-chizhov",
       "subject": "Общий курс беспилотных авиационных систем",
       "rooms": {
-        "30": 6
+        "30": 8
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 6,
+      "count": 8,
       "preferredRoom": "30",
       "basis": "consistent"
     },
@@ -374,14 +397,15 @@
       "teacherId": "teacher-chizhov",
       "subject": "Техническая механика",
       "rooms": {
-        "30": 30
+        "30": 40
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 40,
       "preferredRoom": "30",
       "basis": "consistent"
     },
@@ -389,29 +413,44 @@
       "teacherId": "teacher-chizhov",
       "subject": "Управление воздушным движением",
       "rooms": {
-        "30": 21
+        "30": 29
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 21,
+      "count": 29,
       "preferredRoom": "30",
       "basis": "consistent"
     },
     {
       "teacherId": "teacher-danilova",
+      "subject": "Маркетинговая деятельность",
+      "rooms": {
+        "48": 3
+      },
+      "weeks": [
+        "2026-12-07"
+      ],
+      "count": 3,
+      "preferredRoom": null,
+      "basis": null
+    },
+    {
+      "teacherId": "teacher-danilova",
       "subject": "Подготовка авиационного персонала в области человеческого фактора",
       "rooms": {
-        "48": 20
+        "48": 25
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 20,
+      "count": 25,
       "preferredRoom": "48",
       "basis": "consistent"
     },
@@ -420,14 +459,15 @@
       "subject": "Ресурсы отрасли",
       "rooms": {
         "40": 1,
-        "48": 29
+        "48": 39
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 40,
       "preferredRoom": "48",
       "basis": "predominant"
     },
@@ -435,13 +475,14 @@
       "teacherId": "teacher-kapustyan",
       "subject": "Приборное оборудование многодвигательного воздушного судна",
       "rooms": {
-        "40": 13
+        "40": 15
       },
       "weeks": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 13,
+      "count": 15,
       "preferredRoom": "40",
       "basis": "consistent"
     },
@@ -449,14 +490,15 @@
       "teacherId": "teacher-kapustyan",
       "subject": "Приборное оборудование однодвигательного воздушного судна",
       "rooms": {
-        "40": 6
+        "40": 10
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 6,
+      "count": 10,
       "preferredRoom": "40",
       "basis": "consistent"
     },
@@ -478,27 +520,29 @@
       "teacherId": "teacher-kapustyan",
       "subject": "СРПБЗ",
       "rooms": {
-        "40": 10
+        "40": 16
       },
       "weeks": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 10,
-      "preferredRoom": null,
-      "basis": null
+      "count": 16,
+      "preferredRoom": "40",
+      "basis": "consistent"
     },
     {
       "teacherId": "teacher-kapustyan",
       "subject": "Электротехника и электроника",
       "rooms": {
-        "40": 15
+        "40": 20
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 15,
+      "count": 20,
       "preferredRoom": "40",
       "basis": "consistent"
     },
@@ -506,14 +550,15 @@
       "teacherId": "teacher-kiselyov",
       "subject": "Аварийно-спасательная подготовка",
       "rooms": {
-        "49": 6
+        "49": 10
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 6,
+      "count": 10,
       "preferredRoom": "49",
       "basis": "consistent"
     },
@@ -521,14 +566,15 @@
       "teacherId": "teacher-kiselyov",
       "subject": "Авиационная безопасность",
       "rooms": {
-        "49": 15
+        "49": 17
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 15,
+      "count": 17,
       "preferredRoom": "49",
       "basis": "consistent"
     },
@@ -536,14 +582,15 @@
       "teacherId": "teacher-kiselyov",
       "subject": "Воздушное право Российской Федерации",
       "rooms": {
-        "49": 20
+        "49": 25
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 20,
+      "count": 25,
       "preferredRoom": "49",
       "basis": "consistent"
     },
@@ -551,14 +598,15 @@
       "teacherId": "teacher-kiselyov",
       "subject": "Лётная эксплуатация многодвигательного воздушного судна",
       "rooms": {
-        "49": 3
+        "49": 5
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 3,
+      "count": 5,
       "preferredRoom": "49",
       "basis": "consistent"
     },
@@ -566,29 +614,44 @@
       "teacherId": "teacher-lifar",
       "subject": "Аэродинамика и динамика полёта",
       "rooms": {
-        "23": 48
+        "23": 63
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 48,
+      "count": 63,
       "preferredRoom": "23",
       "basis": "consistent"
     },
     {
       "teacherId": "teacher-peleshko",
+      "subject": "Воздушное судно и его системы",
+      "rooms": {
+        "22": 5
+      },
+      "weeks": [
+        "2026-12-07"
+      ],
+      "count": 5,
+      "preferredRoom": null,
+      "basis": null
+    },
+    {
+      "teacherId": "teacher-peleshko",
       "subject": "Лётно-технические характеристики воздушных судов",
       "rooms": {
-        "22": 15
+        "22": 18
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 15,
+      "count": 18,
       "preferredRoom": "22",
       "basis": "consistent"
     },
@@ -596,14 +659,15 @@
       "teacherId": "teacher-peleshko",
       "subject": "Многодвигательный самолёт и его системы",
       "rooms": {
-        "22": 19
+        "22": 20
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 19,
+      "count": 20,
       "preferredRoom": "22",
       "basis": "consistent"
     },
@@ -611,14 +675,15 @@
       "teacherId": "teacher-peleshko",
       "subject": "Однодвигательный самолёт и его системы",
       "rooms": {
-        "22": 21
+        "22": 26
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 21,
+      "count": 26,
       "preferredRoom": "22",
       "basis": "consistent"
     },
@@ -626,14 +691,15 @@
       "teacherId": "teacher-ponkrashyov",
       "subject": "Аварийно-спасательная подготовка",
       "rooms": {
-        "38": 9
+        "38": 12
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 9,
+      "count": 12,
       "preferredRoom": "38",
       "basis": "consistent"
     },
@@ -656,13 +722,14 @@
       "teacherId": "teacher-ponkrashyov",
       "subject": "Безопасность полётов",
       "rooms": {
-        "38": 4
+        "38": 8
       },
       "weeks": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 4,
+      "count": 8,
       "preferredRoom": "38",
       "basis": "consistent"
     },
@@ -683,14 +750,15 @@
       "teacherId": "teacher-ponkrashyov",
       "subject": "Лётно-технические характеристики воздушных судов",
       "rooms": {
-        "38": 10
+        "38": 14
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 10,
+      "count": 14,
       "preferredRoom": "38",
       "basis": "consistent"
     },
@@ -698,13 +766,14 @@
       "teacherId": "teacher-ponkrashyov",
       "subject": "Правила полётов по приборам",
       "rooms": {
-        "38": 10
+        "38": 15
       },
       "weeks": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 10,
+      "count": 15,
       "preferredRoom": "38",
       "basis": "consistent"
     },
@@ -712,13 +781,14 @@
       "teacherId": "teacher-pshenichnikov",
       "subject": "Приборное оборудование однодвигательного воздушного судна",
       "rooms": {
-        "35": 9
+        "35": 15
       },
       "weeks": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 9,
+      "count": 15,
       "preferredRoom": "35",
       "basis": "consistent"
     },
@@ -726,14 +796,15 @@
       "teacherId": "teacher-rebenok",
       "subject": "Безопасность жизнедеятельности",
       "rooms": {
-        "32": 10
+        "32": 14
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 10,
+      "count": 14,
       "preferredRoom": "32",
       "basis": "consistent"
     },
@@ -741,14 +812,15 @@
       "teacherId": "teacher-rebenok",
       "subject": "Основы экономики",
       "rooms": {
-        "32": 30
+        "32": 41
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 41,
       "preferredRoom": "32",
       "basis": "consistent"
     },
@@ -756,14 +828,15 @@
       "teacherId": "teacher-rebenok",
       "subject": "Правовое обеспечение профессиональной деятельности",
       "rooms": {
-        "32": 11
+        "32": 15
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 11,
+      "count": 15,
       "preferredRoom": "32",
       "basis": "consistent"
     },
@@ -771,14 +844,15 @@
       "teacherId": "teacher-saltykova",
       "subject": "Иностранный язык",
       "rooms": {
-        "31": 30
+        "31": 40
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 40,
       "preferredRoom": "31",
       "basis": "consistent"
     },
@@ -786,14 +860,15 @@
       "teacherId": "teacher-saltykova",
       "subject": "Иностранный язык в профессиональной деятельности",
       "rooms": {
-        "31": 24
+        "31": 32
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 24,
+      "count": 32,
       "preferredRoom": "31",
       "basis": "consistent"
     },
@@ -801,14 +876,15 @@
       "teacherId": "teacher-shirotskiy",
       "subject": "Двигатель самолёта Cessna-172S",
       "rooms": {
-        "21": 23
+        "21": 28
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 23,
+      "count": 28,
       "preferredRoom": "21",
       "basis": "consistent"
     },
@@ -816,14 +892,15 @@
       "teacherId": "teacher-shirotskiy",
       "subject": "Силовые установки воздушных судов",
       "rooms": {
-        "21": 12
+        "21": 15
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 12,
+      "count": 15,
       "preferredRoom": "21",
       "basis": "consistent"
     },
@@ -831,14 +908,15 @@
       "teacherId": "teacher-shirotskiy",
       "subject": "Силовые установки многодвигательного воздушного судна",
       "rooms": {
-        "21": 19
+        "21": 21
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 19,
+      "count": 21,
       "preferredRoom": "21",
       "basis": "consistent"
     },
@@ -846,14 +924,15 @@
       "teacherId": "teacher-sotnikov",
       "subject": "Физическая подготовка",
       "rooms": {
-        "с/з": 51
+        "с/з": 68
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 51,
+      "count": 68,
       "preferredRoom": "с/з",
       "basis": "consistent"
     },
@@ -861,14 +940,15 @@
       "teacherId": "teacher-volodko",
       "subject": "Воздушная навигация",
       "rooms": {
-        "42": 9
+        "42": 15
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 9,
+      "count": 15,
       "preferredRoom": "42",
       "basis": "consistent"
     },
@@ -876,14 +956,15 @@
       "teacherId": "teacher-volodko",
       "subject": "Лётная эксплуатация многодвигательного воздушного судна",
       "rooms": {
-        "42": 25
+        "42": 31
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 25,
+      "count": 31,
       "preferredRoom": "42",
       "basis": "consistent"
     },
@@ -891,27 +972,29 @@
       "teacherId": "teacher-volodko",
       "subject": "Масса и центровка многодвигательного воздушного судна",
       "rooms": {
-        "42": 2
+        "42": 10
       },
       "weeks": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 2,
-      "preferredRoom": null,
-      "basis": null
+      "count": 10,
+      "preferredRoom": "42",
+      "basis": "consistent"
     },
     {
       "teacherId": "teacher-volodko",
       "subject": "Практическая аэродинамика многодвигательного воздушного судна",
       "rooms": {
-        "42": 30
+        "42": 32
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 30,
+      "count": 32,
       "preferredRoom": "42",
       "basis": "consistent"
     },
@@ -919,14 +1002,15 @@
       "teacherId": "teacher-yakunin",
       "subject": "Воздушная навигация",
       "rooms": {
-        "41": 45
+        "41": 61
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 45,
+      "count": 61,
       "preferredRoom": "41",
       "basis": "consistent"
     },
@@ -934,27 +1018,29 @@
       "teacherId": "teacher-zhdanova",
       "subject": "Информатика",
       "rooms": {
-        "37": 6
+        "37": 15
       },
       "weeks": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 6,
-      "preferredRoom": null,
-      "basis": null
+      "count": 15,
+      "preferredRoom": "37",
+      "basis": "consistent"
     },
     {
       "teacherId": "teacher-zhdanova",
       "subject": "Математика",
       "rooms": {
-        "37": 27
+        "37": 31
       },
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
-      "count": 27,
+      "count": 31,
       "preferredRoom": "37",
       "basis": "consistent"
     }

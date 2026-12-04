@@ -3,7 +3,8 @@
   "basedOnWeeks": [
     "2026-11-16",
     "2026-11-23",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
   ],
   "method": "Рекомендации основаны на наблюдениях из опубликованных недель. Преподаватели и аудитории не закреплены жёстко.",
   "subjects": [
@@ -11,42 +12,45 @@
       "id": "subject-emergency-rescue-training",
       "name": "Аварийно-спасательная подготовка",
       "aliases": [],
-      "lessonCount": 15,
+      "lessonCount": 22,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "38": 9,
-        "49": 6
+        "38": 12,
+        "49": 10
       },
       "teachers": [
         {
           "teacherId": "teacher-ponkrashyov",
           "teacherName": "Понкрашёв В.А.",
-          "lessonCount": 9,
+          "lessonCount": 12,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "38": 9
+            "38": 12
           },
           "usualRoom": "38"
         },
         {
           "teacherId": "teacher-kiselyov",
           "teacherName": "Киселёв М.А.",
-          "lessonCount": 6,
+          "lessonCount": 10,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "49": 6
+            "49": 10
           },
           "usualRoom": "49"
         }
@@ -88,27 +92,29 @@
       "id": "subject-aviation-security",
       "name": "Авиационная безопасность",
       "aliases": [],
-      "lessonCount": 15,
+      "lessonCount": 17,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "49": 15
+        "49": 17
       },
       "teachers": [
         {
           "teacherId": "teacher-kiselyov",
           "teacherName": "Киселёв М.А.",
-          "lessonCount": 15,
+          "lessonCount": 17,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "49": 15
+            "49": 17
           },
           "usualRoom": "49"
         }
@@ -118,27 +124,29 @@
       "id": "subject-aerodynamics-flight-dynamics",
       "name": "Аэродинамика и динамика полёта",
       "aliases": [],
-      "lessonCount": 48,
+      "lessonCount": 63,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "23": 48
+        "23": 63
       },
       "teachers": [
         {
           "teacherId": "teacher-lifar",
           "teacherName": "Лифарь В.Н.",
-          "lessonCount": 48,
+          "lessonCount": 63,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "23": 48
+            "23": 63
           },
           "usualRoom": "23"
         }
@@ -148,27 +156,29 @@
       "id": "subject-life-safety",
       "name": "Безопасность жизнедеятельности",
       "aliases": [],
-      "lessonCount": 10,
+      "lessonCount": 14,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "32": 10
+        "32": 14
       },
       "teachers": [
         {
           "teacherId": "teacher-rebenok",
           "teacherName": "Ребенок Н.В.",
-          "lessonCount": 10,
+          "lessonCount": 14,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "32": 10
+            "32": 14
           },
           "usualRoom": "32"
         }
@@ -178,25 +188,27 @@
       "id": "subject-flight-safety",
       "name": "Безопасность полётов",
       "aliases": [],
-      "lessonCount": 4,
+      "lessonCount": 8,
       "weeks": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "38": 4
+        "38": 8
       },
       "teachers": [
         {
           "teacherId": "teacher-ponkrashyov",
           "teacherName": "Понкрашёв В.А.",
-          "lessonCount": 4,
+          "lessonCount": 8,
           "weeks": [
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "38": 4
+            "38": 8
           },
           "usualRoom": "38"
         }
@@ -206,42 +218,45 @@
       "id": "subject-air-navigation",
       "name": "Воздушная навигация",
       "aliases": [],
-      "lessonCount": 54,
+      "lessonCount": 76,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "41": 45,
-        "42": 9
+        "41": 61,
+        "42": 15
       },
       "teachers": [
         {
           "teacherId": "teacher-yakunin",
           "teacherName": "Якунин Г.А.",
-          "lessonCount": 45,
+          "lessonCount": 61,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "41": 45
+            "41": 61
           },
           "usualRoom": "41"
         },
         {
           "teacherId": "teacher-volodko",
           "teacherName": "Володько В.Г.",
-          "lessonCount": 9,
+          "lessonCount": 15,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "42": 9
+            "42": 15
           },
           "usualRoom": "42"
         }
@@ -279,29 +294,57 @@
       "aliases": [
         "Воздушное право РФ"
       ],
-      "lessonCount": 20,
+      "lessonCount": 25,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "49": 20
+        "49": 25
       },
       "teachers": [
         {
           "teacherId": "teacher-kiselyov",
           "teacherName": "Киселёв М.А.",
-          "lessonCount": 20,
+          "lessonCount": 25,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "49": 20
+            "49": 25
           },
           "usualRoom": "49"
+        }
+      ]
+    },
+    {
+      "id": "subject-vozdushnoe-sudno-i-ego-sistemy",
+      "name": "Воздушное судно и его системы",
+      "aliases": [],
+      "lessonCount": 5,
+      "weeks": [
+        "2026-12-07"
+      ],
+      "rooms": {
+        "22": 5
+      },
+      "teachers": [
+        {
+          "teacherId": "teacher-peleshko",
+          "teacherName": "Пелешко А.Н.",
+          "lessonCount": 5,
+          "weeks": [
+            "2026-12-07"
+          ],
+          "rooms": {
+            "22": 5
+          },
+          "usualRoom": "22"
         }
       ]
     },
@@ -311,27 +354,29 @@
       "aliases": [
         "Двигатель с-та Cessna-172S"
       ],
-      "lessonCount": 23,
+      "lessonCount": 28,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "21": 23
+        "21": 28
       },
       "teachers": [
         {
           "teacherId": "teacher-shirotskiy",
           "teacherName": "Широцкий М.В.",
-          "lessonCount": 23,
+          "lessonCount": 28,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "21": 23
+            "21": 28
           },
           "usualRoom": "21"
         }
@@ -341,27 +386,29 @@
       "id": "subject-engineering-drawing",
       "name": "Инженерная графика",
       "aliases": [],
-      "lessonCount": 30,
+      "lessonCount": 40,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "24": 30
+        "24": 40
       },
       "teachers": [
         {
           "teacherId": "teacher-brazhnikova",
           "teacherName": "Бражникова Е.Ю.",
-          "lessonCount": 30,
+          "lessonCount": 40,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "24": 30
+            "24": 40
           },
           "usualRoom": "24"
         }
@@ -371,42 +418,45 @@
       "id": "subject-foreign-language",
       "name": "Иностранный язык",
       "aliases": [],
-      "lessonCount": 60,
+      "lessonCount": 80,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "31": 30,
-        "33": 30
+        "31": 40,
+        "33": 40
       },
       "teachers": [
         {
           "teacherId": "teacher-batagralieva",
           "teacherName": "Батагралиева",
-          "lessonCount": 30,
+          "lessonCount": 40,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "33": 30
+            "33": 40
           },
           "usualRoom": "33"
         },
         {
           "teacherId": "teacher-saltykova",
           "teacherName": "Салтыкова Ю.В.",
-          "lessonCount": 30,
+          "lessonCount": 40,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "31": 30
+            "31": 40
           },
           "usualRoom": "31"
         }
@@ -418,27 +468,29 @@
       "aliases": [
         "Иностранный язык в проф. деятельности"
       ],
-      "lessonCount": 24,
+      "lessonCount": 32,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "31": 24
+        "31": 32
       },
       "teachers": [
         {
           "teacherId": "teacher-saltykova",
           "teacherName": "Салтыкова Ю.В.",
-          "lessonCount": 24,
+          "lessonCount": 32,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "31": 24
+            "31": 32
           },
           "usualRoom": "31"
         }
@@ -448,23 +500,25 @@
       "id": "subject-informatika",
       "name": "Информатика",
       "aliases": [],
-      "lessonCount": 6,
+      "lessonCount": 15,
       "weeks": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "37": 6
+        "37": 15
       },
       "teachers": [
         {
           "teacherId": "teacher-zhdanova",
           "teacherName": "Жданова Н.Н.",
-          "lessonCount": 6,
+          "lessonCount": 15,
           "weeks": [
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "37": 6
+            "37": 15
           },
           "usualRoom": "37"
         }
@@ -476,42 +530,45 @@
       "aliases": [
         "Лётная эксплуатация многодвигательного ВС"
       ],
-      "lessonCount": 28,
+      "lessonCount": 36,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "42": 25,
-        "49": 3
+        "42": 31,
+        "49": 5
       },
       "teachers": [
         {
           "teacherId": "teacher-volodko",
           "teacherName": "Володько В.Г.",
-          "lessonCount": 25,
+          "lessonCount": 31,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "42": 25
+            "42": 31
           },
           "usualRoom": "42"
         },
         {
           "teacherId": "teacher-kiselyov",
           "teacherName": "Киселёв М.А.",
-          "lessonCount": 3,
+          "lessonCount": 5,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "49": 3
+            "49": 5
           },
           "usualRoom": "49"
         }
@@ -523,44 +580,73 @@
       "aliases": [
         "Лётно-технические характеристики ВС"
       ],
-      "lessonCount": 25,
+      "lessonCount": 32,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "22": 15,
-        "38": 10
+        "22": 18,
+        "38": 14
       },
       "teachers": [
         {
           "teacherId": "teacher-peleshko",
           "teacherName": "Пелешко А.Н.",
-          "lessonCount": 15,
+          "lessonCount": 18,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "22": 15
+            "22": 18
           },
           "usualRoom": "22"
         },
         {
           "teacherId": "teacher-ponkrashyov",
           "teacherName": "Понкрашёв В.А.",
-          "lessonCount": 10,
+          "lessonCount": 14,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "38": 10
+            "38": 14
           },
           "usualRoom": "38"
+        }
+      ]
+    },
+    {
+      "id": "subject-marketingovaya-deyatelnost",
+      "name": "Маркетинговая деятельность",
+      "aliases": [],
+      "lessonCount": 3,
+      "weeks": [
+        "2026-12-07"
+      ],
+      "rooms": {
+        "48": 3
+      },
+      "teachers": [
+        {
+          "teacherId": "teacher-danilova",
+          "teacherName": "Данилова О.В.",
+          "lessonCount": 3,
+          "weeks": [
+            "2026-12-07"
+          ],
+          "rooms": {
+            "48": 3
+          },
+          "usualRoom": "48"
         }
       ]
     },
@@ -568,23 +654,25 @@
       "id": "subject-massa-i-tsentrovka-mnogodvigatelnogo-vozdushnogo-sudna",
       "name": "Масса и центровка многодвигательного воздушного судна",
       "aliases": [],
-      "lessonCount": 2,
+      "lessonCount": 10,
       "weeks": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "42": 2
+        "42": 10
       },
       "teachers": [
         {
           "teacherId": "teacher-volodko",
           "teacherName": "Володько В.Г.",
-          "lessonCount": 2,
+          "lessonCount": 10,
           "weeks": [
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "42": 2
+            "42": 10
           },
           "usualRoom": "42"
         }
@@ -594,27 +682,29 @@
       "id": "subject-mathematics",
       "name": "Математика",
       "aliases": [],
-      "lessonCount": 27,
+      "lessonCount": 31,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "37": 27
+        "37": 31
       },
       "teachers": [
         {
           "teacherId": "teacher-zhdanova",
           "teacherName": "Жданова Н.Н.",
-          "lessonCount": 27,
+          "lessonCount": 31,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "37": 27
+            "37": 31
           },
           "usualRoom": "37"
         }
@@ -626,27 +716,29 @@
       "aliases": [
         "Метрология, С.С."
       ],
-      "lessonCount": 6,
+      "lessonCount": 9,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "24": 6
+        "24": 9
       },
       "teachers": [
         {
           "teacherId": "teacher-brazhnikova",
           "teacherName": "Бражникова Е.Ю.",
-          "lessonCount": 6,
+          "lessonCount": 9,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "24": 6
+            "24": 9
           },
           "usualRoom": "24"
         }
@@ -658,27 +750,29 @@
       "aliases": [
         "Самолёт многодвигательный и его системы"
       ],
-      "lessonCount": 19,
+      "lessonCount": 20,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "22": 19
+        "22": 20
       },
       "teachers": [
         {
           "teacherId": "teacher-peleshko",
           "teacherName": "Пелешко А.Н.",
-          "lessonCount": 19,
+          "lessonCount": 20,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "22": 19
+            "22": 20
           },
           "usualRoom": "22"
         }
@@ -690,27 +784,29 @@
       "aliases": [
         "Общий курс беспилотных транспортных систем"
       ],
-      "lessonCount": 6,
+      "lessonCount": 8,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "30": 6
+        "30": 8
       },
       "teachers": [
         {
           "teacherId": "teacher-chizhov",
           "teacherName": "Чижов В.М.",
-          "lessonCount": 6,
+          "lessonCount": 8,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "30": 6
+            "30": 8
           },
           "usualRoom": "30"
         }
@@ -724,27 +820,29 @@
       "aliases": [
         "Самолёт однодвигательный и его системы"
       ],
-      "lessonCount": 21,
+      "lessonCount": 26,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "22": 21
+        "22": 26
       },
       "teachers": [
         {
           "teacherId": "teacher-peleshko",
           "teacherName": "Пелешко А.Н.",
-          "lessonCount": 21,
+          "lessonCount": 26,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "22": 21
+            "22": 26
           },
           "usualRoom": "22"
         }
@@ -754,27 +852,29 @@
       "id": "subject-economics-fundamentals",
       "name": "Основы экономики",
       "aliases": [],
-      "lessonCount": 30,
+      "lessonCount": 41,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "32": 30
+        "32": 41
       },
       "teachers": [
         {
           "teacherId": "teacher-rebenok",
           "teacherName": "Ребенок Н.В.",
-          "lessonCount": 30,
+          "lessonCount": 41,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "32": 30
+            "32": 41
           },
           "usualRoom": "32"
         }
@@ -784,27 +884,29 @@
       "id": "subject-occupational-safety",
       "name": "Охрана труда",
       "aliases": [],
-      "lessonCount": 15,
+      "lessonCount": 17,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "24": 15
+        "24": 17
       },
       "teachers": [
         {
           "teacherId": "teacher-brazhnikova",
           "teacherName": "Бражникова Е.Ю.",
-          "lessonCount": 15,
+          "lessonCount": 17,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "24": 15
+            "24": 17
           },
           "usualRoom": "24"
         }
@@ -816,27 +918,29 @@
       "aliases": [
         "Подготовка авиа/персонала в области Ч/Ф"
       ],
-      "lessonCount": 20,
+      "lessonCount": 25,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "48": 20
+        "48": 25
       },
       "teachers": [
         {
           "teacherId": "teacher-danilova",
           "teacherName": "Данилова О.В.",
-          "lessonCount": 20,
+          "lessonCount": 25,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "48": 20
+            "48": 25
           },
           "usualRoom": "48"
         }
@@ -846,25 +950,27 @@
       "id": "subject-instrument-flight-rules",
       "name": "Правила полётов по приборам",
       "aliases": [],
-      "lessonCount": 10,
+      "lessonCount": 15,
       "weeks": [
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "38": 10
+        "38": 15
       },
       "teachers": [
         {
           "teacherId": "teacher-ponkrashyov",
           "teacherName": "Понкрашёв В.А.",
-          "lessonCount": 10,
+          "lessonCount": 15,
           "weeks": [
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "38": 10
+            "38": 15
           },
           "usualRoom": "38"
         }
@@ -876,27 +982,29 @@
       "aliases": [
         "Правовое обеспечение проф. деятельности"
       ],
-      "lessonCount": 11,
+      "lessonCount": 15,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "32": 11
+        "32": 15
       },
       "teachers": [
         {
           "teacherId": "teacher-rebenok",
           "teacherName": "Ребенок Н.В.",
-          "lessonCount": 11,
+          "lessonCount": 15,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "32": 11
+            "32": 15
           },
           "usualRoom": "32"
         }
@@ -908,27 +1016,29 @@
       "aliases": [
         "Практическая а/дин-ка многодвигательного ВС"
       ],
-      "lessonCount": 30,
+      "lessonCount": 32,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "42": 30
+        "42": 32
       },
       "teachers": [
         {
           "teacherId": "teacher-volodko",
           "teacherName": "Володько В.Г.",
-          "lessonCount": 30,
+          "lessonCount": 32,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "42": 30
+            "42": 32
           },
           "usualRoom": "42"
         }
@@ -972,27 +1082,29 @@
       "aliases": [
         "Приборное оборудование многодвигательного ВС"
       ],
-      "lessonCount": 24,
+      "lessonCount": 26,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
         "35": 11,
-        "40": 13
+        "40": 15
       },
       "teachers": [
         {
           "teacherId": "teacher-kapustyan",
           "teacherName": "Капустян Ю.И.",
-          "lessonCount": 13,
+          "lessonCount": 15,
           "weeks": [
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "40": 13
+            "40": 15
           },
           "usualRoom": "40"
         },
@@ -1016,29 +1128,46 @@
       "aliases": [
         "Приборное оборудование однодвигательного ВС"
       ],
-      "lessonCount": 21,
+      "lessonCount": 31,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "35": 15,
-        "40": 6
+        "35": 21,
+        "40": 10
       },
       "teachers": [
         {
           "teacherId": "teacher-pshenichnikov",
           "teacherName": "Пшеничников А.А.",
-          "lessonCount": 9,
+          "lessonCount": 15,
           "weeks": [
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "35": 9
+            "35": 15
           },
           "usualRoom": "35"
+        },
+        {
+          "teacherId": "teacher-kapustyan",
+          "teacherName": "Капустян Ю.И.",
+          "lessonCount": 10,
+          "weeks": [
+            "2026-11-16",
+            "2026-11-23",
+            "2026-11-30",
+            "2026-12-07"
+          ],
+          "rooms": {
+            "40": 10
+          },
+          "usualRoom": "40"
         },
         {
           "teacherId": "teacher-anufriev",
@@ -1051,20 +1180,6 @@
             "35": 6
           },
           "usualRoom": "35"
-        },
-        {
-          "teacherId": "teacher-kapustyan",
-          "teacherName": "Капустян Ю.И.",
-          "lessonCount": 6,
-          "weeks": [
-            "2026-11-16",
-            "2026-11-23",
-            "2026-11-30"
-          ],
-          "rooms": {
-            "40": 6
-          },
-          "usualRoom": "40"
         }
       ]
     },
@@ -1131,33 +1246,46 @@
       "id": "subject-industry-resources",
       "name": "Ресурсы отрасли",
       "aliases": [],
-      "lessonCount": 30,
+      "lessonCount": 40,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
         "40": 1,
-        "48": 29
+        "48": 39
       },
       "teachers": [
         {
           "teacherId": "teacher-danilova",
           "teacherName": "Данилова О.В.",
-          "lessonCount": 30,
+          "lessonCount": 40,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
             "40": 1,
-            "48": 29
+            "48": 39
           },
           "usualRoom": "48"
         }
       ]
+    },
+    {
+      "id": "subject-samopodgotovka",
+      "name": "Самоподготовка",
+      "aliases": [],
+      "lessonCount": 6,
+      "weeks": [
+        "2026-12-07"
+      ],
+      "rooms": {},
+      "teachers": []
     },
     {
       "id": "subject-aircraft-powerplants",
@@ -1165,27 +1293,29 @@
       "aliases": [
         "Силовые установки ВС"
       ],
-      "lessonCount": 12,
+      "lessonCount": 15,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "21": 12
+        "21": 15
       },
       "teachers": [
         {
           "teacherId": "teacher-shirotskiy",
           "teacherName": "Широцкий М.В.",
-          "lessonCount": 12,
+          "lessonCount": 15,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "21": 12
+            "21": 15
           },
           "usualRoom": "21"
         }
@@ -1197,27 +1327,29 @@
       "aliases": [
         "Силовые установки многодвигательного ВС"
       ],
-      "lessonCount": 19,
+      "lessonCount": 21,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "21": 19
+        "21": 21
       },
       "teachers": [
         {
           "teacherId": "teacher-shirotskiy",
           "teacherName": "Широцкий М.В.",
-          "lessonCount": 19,
+          "lessonCount": 21,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "21": 19
+            "21": 21
           },
           "usualRoom": "21"
         }
@@ -1227,55 +1359,57 @@
       "id": "subject-srpbz",
       "name": "СРПБЗ",
       "aliases": [],
-      "lessonCount": 10,
+      "lessonCount": 16,
       "weeks": [
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "40": 10
+        "40": 16
       },
       "teachers": [
         {
           "teacherId": "teacher-kapustyan",
           "teacherName": "Капустян Ю.И.",
-          "lessonCount": 10,
+          "lessonCount": 16,
           "weeks": [
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "40": 10
+            "40": 16
           },
           "usualRoom": "40"
         }
-      ],
-      "needsConfirmation": true,
-      "note": "Новое сокращение из расписания 30.11–05.12.2026. Расшифровка неизвестна; требуется уточнение перед развёрнутым переводом."
+      ]
     },
     {
       "id": "subject-technical-mechanics",
       "name": "Техническая механика",
       "aliases": [],
-      "lessonCount": 30,
+      "lessonCount": 40,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "30": 30
+        "30": 40
       },
       "teachers": [
         {
           "teacherId": "teacher-chizhov",
           "teacherName": "Чижов В.М.",
-          "lessonCount": 30,
+          "lessonCount": 40,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "30": 30
+            "30": 40
           },
           "usualRoom": "30"
         }
@@ -1287,27 +1421,29 @@
       "aliases": [
         "УВД"
       ],
-      "lessonCount": 21,
+      "lessonCount": 29,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "30": 21
+        "30": 29
       },
       "teachers": [
         {
           "teacherId": "teacher-chizhov",
           "teacherName": "Чижов В.М.",
-          "lessonCount": 21,
+          "lessonCount": 29,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "30": 21
+            "30": 29
           },
           "usualRoom": "30"
         }
@@ -1319,27 +1455,29 @@
       "aliases": [
         "Физо"
       ],
-      "lessonCount": 51,
+      "lessonCount": 68,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "с/з": 51
+        "с/з": 68
       },
       "teachers": [
         {
           "teacherId": "teacher-sotnikov",
           "teacherName": "Сотников Г.Н.",
-          "lessonCount": 51,
+          "lessonCount": 68,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "с/з": 51
+            "с/з": 68
           },
           "usualRoom": "с/з"
         }
@@ -1349,27 +1487,29 @@
       "id": "subject-electrical-engineering-electronics",
       "name": "Электротехника и электроника",
       "aliases": [],
-      "lessonCount": 15,
+      "lessonCount": 20,
       "weeks": [
         "2026-11-16",
         "2026-11-23",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-07"
       ],
       "rooms": {
-        "40": 15
+        "40": 20
       },
       "teachers": [
         {
           "teacherId": "teacher-kapustyan",
           "teacherName": "Капустян Ю.И.",
-          "lessonCount": 15,
+          "lessonCount": 20,
           "weeks": [
             "2026-11-16",
             "2026-11-23",
-            "2026-11-30"
+            "2026-11-30",
+            "2026-12-07"
           ],
           "rooms": {
-            "40": 15
+            "40": 20
           },
           "usualRoom": "40"
         }
