@@ -45,6 +45,18 @@
       .site-header #themeToggle{grid-column:2;grid-row:1;justify-self:end}
       .site-header #installAppBtn{grid-column:1 / -1;grid-row:2;justify-self:end;margin:0 1px 2px;padding:5px 0;max-width:100%;white-space:normal;text-align:right}
     }
+    .archive-toggle{display:flex;align-items:center;justify-content:center;gap:8px;min-width:126px;padding:10px 14px;border:1px dashed var(--t-border,#cbd6dd);border-radius:4px;background:var(--t-panel,#fff);color:var(--t-accent,#1265a3);font-size:12px;font-weight:700;cursor:pointer}
+    .archive-toggle:hover,.archive-toggle[aria-expanded="true"]{background:var(--t-soft,#edf6fb);border-style:solid}
+    .archive-toggle .archive-chevron{display:inline-block;transition:transform .16s ease}
+    .archive-toggle[aria-expanded="true"] .archive-chevron{transform:rotate(180deg)}
+    .teacher-select-row{display:flex;align-items:center;gap:8px}.teacher-select-row select{flex:1;min-width:0;width:auto}.teacher-select-row .mini-btn{height:39px;white-space:nowrap}
+    .html-code-view{margin:18px 0 24px;border:1px solid #d5dadd;background:#fff;color:#202124;overflow:hidden}
+    .html-code-head{display:flex;justify-content:space-between;align-items:center;padding:9px 13px;background:#f1f3f4;border-bottom:1px solid #d5dadd;color:#3c4043;font:600 12px/1.3 ui-monospace,SFMono-Regular,Consolas,monospace}
+    .html-code-view pre{margin:0;padding:16px;max-height:68vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;font:12px/1.65 ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;color:#202124}
+    .all-day-row{background:#fff8e9!important}.all-day-row .pair-no{display:inline-block;padding:3px 7px;border:1px solid #d8a44d;border-radius:3px;color:#865414;font-size:11px;white-space:nowrap}
+    .tag-all-day{display:inline-block;margin:0 0 5px;padding:3px 7px;border-radius:3px;background:#fff0c8;color:#82530d;font-size:10px;font-weight:750;letter-spacing:.03em;text-transform:uppercase}
+    .all-day-row .lesson-name{display:block}
+    @media(max-width:520px){.teacher-select-row{align-items:stretch}.teacher-select-row .mini-btn{padding:7px 8px}.html-code-view pre{font-size:11px;padding:12px}}
     .week-card.current-week{position:relative;border-color:var(--t-green,#18865d)!important}
     .week-card.current-week em{color:var(--t-green,#18865d)!important;font-weight:750}
     .day.current-day>.day-head{box-shadow:inset 4px 0 0 var(--t-green,#18865d)!important}
@@ -66,16 +78,16 @@
     <form class="filter-panel" id="filterForm">
       <div class="filter-grid">
         <div class="filter-field"><label for="filterGroup">Группа</label><select id="filterGroup"></select></div>
-        <div class="filter-field"><label for="filterTeacher">Преподаватель</label><select id="filterTeacher"></select></div>
+        <div class="filter-field" id="teacherFilterField"><label for="filterTeacher">Преподаватель</label><div class="teacher-select-row"><select id="filterTeacher"></select><button class="mini-btn" id="showTeachers" type="button">♙ Преподаватели</button></div></div>
         <div class="filter-field"><label for="filterRoom">Аудитория / класс</label><select id="filterRoom"></select></div>
         <div class="filter-field"><label for="filterText">Предмет или ключевое слово</label><input id="filterText" type="search" placeholder="Например, воздушная навигация" autocomplete="off"></div>
       </div>
       <div class="filter-actions"><button class="btn btn-primary" type="submit">Показать расписание</button><button class="btn btn-outline" id="clearFilter" type="button">Очистить</button></div>
     </form>
+    <section id="htmlCodeView" class="html-code-view" hidden aria-label="HTML-код расписания"><div class="html-code-head"><span>HTML</span><span id="htmlCodeMeta">Фрагмент расписания</span></div><pre><code id="htmlCode"></code></pre></section>
     <section aria-label="Найденное расписание">
       <div class="result-top"><div class="result-title"><h2 id="resultHeading">Все группы</h2><span id="resultMeta"></span></div><div class="result-controls">
         <select id="dayView" class="mini-btn" aria-label="Просмотр дня"><option value="all">Все дни</option></select><button class="mini-btn today-btn" id="todayBtn" type="button">◉ Сегодня</button>
-        <button class="mini-btn" id="showTeachers" type="button">♙ Преподаватели</button>
         <button class="mini-btn" id="editToggle" type="button">✎ Локальные правки</button>
         <button class="mini-btn" id="exportData" type="button">↓ JSON недели</button>
         <button class="mini-btn" id="printBtn" type="button">⎙ Печать</button>
@@ -92,8 +104,8 @@
     <form id="editForm" class="modal-body"><div class="modal-fields">
       <div><label for="editGroup">Группа</label><input id="editGroup" readonly /></div>
       <div><label for="editDate">Дата</label><input id="editDate" readonly /></div>
-      <div><label for="editNumber">Номер строки (пары)</label><select id="editNumber"></select></div>
-      <div><label for="editKind">Вид занятия</label><select id="editKind"><option value="lesson">Занятие</option><option value="self_study">Самоподготовка</option><option value="split">По подгруппам</option></select></div>
+      <div id="editNumberField"><label for="editNumber">Номер строки (пары)</label><select id="editNumber"></select></div>
+      <div><label for="editKind">Вид занятия</label><select id="editKind"><option value="lesson">Занятие</option><option value="all_day">На весь день</option><option value="self_study">Самоподготовка</option><option value="split">По подгруппам</option></select></div>
       <div class="full single-field"><label for="editSubject">Дисциплина</label><input id="editSubject" autocomplete="off" /></div>
       <div class="single-field"><label for="editTeacher">Преподаватель</label><input id="editTeacher" autocomplete="off" /></div>
       <div class="single-field"><label for="editRoom">Класс / аудитория</label><input id="editRoom" autocomplete="off" /></div>
@@ -140,7 +152,7 @@
     function normalizeWeek(w){Object.values(w.groups||{}).forEach(g=>Object.values(g.days||{}).forEach(d=>d.lessons.forEach(normalizeLesson)));return w}
     function teacherForLesson(l){return l.variants?.length?l.variants.map(v=>teacherName(v.teacherId,v.teacher)).join(' / '):teacherName(l.teacherId,l.teacher)}
     function teacherMatches(l,id){return (l.variants?.length?l.variants:[l]).some(v=>(idForTeacher(v.teacher)||v.teacherId)===id)}
-    const state={week:null,data:null,group:'',teacher:'',room:'',text:'',edit:false,editing:null,dayView:'all',todayNotice:''};
+    const state={week:null,data:null,group:'',teacher:'',room:'',text:'',edit:false,editing:null,dayView:'all',todayNotice:'',archiveOpen:false};
     // Use the visitor's calendar date, not the build date or the last published week.
     const todayISO=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
     const todayWeek=()=>{const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
@@ -196,17 +208,36 @@
       return true;
     }
     const filtered=()=>lessonRows().filter(passes);
-    function renderWeekNav(){ $('weekNav').innerHTML=allWeeks.map(w=>{const data=src[w]||manifest.find(m=>m.weekStart===w),selected=w===state.week,archive=w!==allWeeks[allWeeks.length-1],current=w===todayWeek();return '<button class="week-card '+(archive?'archive ':'')+(selected?'selected':'')+(current?' current-week':'')+'" data-week="'+w+'" aria-pressed="'+selected+'"><strong>'+I18n.week(data.academicWeek)+'</strong><span>'+niceDate(w)+' — '+niceDate(data.weekEnd)+'</span><em>'+(current?'● '+I18n.localize('Текущая неделя'):(archive?'Архив':'Новая неделя'))+'</em></button>'}).join('');
+    function renderWeekNav(){
+      const current=todayWeek(),anchor=allWeeks.includes(current)?current:initialWeek();
+      const archived=allWeeks.filter(w=>w<anchor),visible=allWeeks.filter(w=>w>=anchor);
+      const card=w=>{const data=src[w]||manifest.find(m=>m.weekStart===w),selected=w===state.week,isArchive=w<anchor,isCurrent=w===current,isFuture=w>current;
+        return '<button class="week-card '+(isArchive?'archive ':'')+(selected?'selected ':'')+(isCurrent?'current-week':'')+'" data-week="'+w+'" aria-pressed="'+selected+'"><strong>'+I18n.week(data.academicWeek)+'</strong><span>'+niceDate(w)+' — '+niceDate(data.weekEnd)+'</span><em>'+(isCurrent?'● '+I18n.localize('Текущая неделя'):(isArchive?I18n.localize('Архив'):(isFuture?I18n.localize('Новая неделя'):'')))+'</em></button>'};
+      let html=visible.map(card).join('');
+      if(archived.length){html+='<button type="button" class="archive-toggle" data-archive-toggle aria-expanded="'+state.archiveOpen+'"><span>'+I18n.localize('Архив')+' · '+archived.length+'</span><span class="archive-chevron" aria-hidden="true">⌄</span></button>';if(state.archiveOpen)html+=archived.map(card).join('')}
+      $('weekNav').innerHTML=html;
       for(const b of $('weekNav').querySelectorAll('[data-week]'))b.addEventListener('click',()=>{loadWeekAsync(b.dataset.week)});
+      const toggle=$('weekNav').querySelector('[data-archive-toggle]');if(toggle)toggle.addEventListener('click',()=>{state.archiveOpen=!state.archiveOpen;renderWeekNav()});
     }
     function editButton(row){if(!state.edit)return '';return '<button type="button" class="edit-link" data-edit="'+esc(row.lesson.id)+'" data-group="'+esc(row.group)+'" data-date="'+esc(row.date)+'">изменить</button>'}
-    function metadata(l){return l.kind==='self_study'?'Самоподготовка':l.kind==='split'?'Занятия по подгруппам':'Учебное занятие'}
-    function lessonSubject(l){if(l.kind==='self_study')return '<span class="lesson-name">'+esc(I18n.localize('Самоподготовка'))+'</span>';
+    function metadata(l){return l.kind==='self_study'?'Самоподготовка':l.kind==='split'?'Занятия по подгруппам':l.kind==='all_day'?'Событие на весь день':'Учебное занятие'}
+    function lessonSubject(l){if(l.kind==='self_study')return '<span class="lesson-name">'+esc(I18n.localize('Самоподготовка'))+'</span>';if(l.kind==='all_day')return '<span class="tag-all-day">'+esc(I18n.localize('Весь день'))+'</span><span class="lesson-name">'+esc(I18n.subject(l.subjectId||subjectRec(l.subject)?.id,l.subject))+'</span>'; 
       if(l.variants?.length){return '<span class="tag-split">Параллельно · подгруппы</span><div class="split-list">'+l.variants.map((v,i)=>'<div class="split-variant"><span class="lesson-name">'+esc(I18n.subject(v.subjectId||subjectRec(v.subject)?.id,v.subject))+'</span><small>'+esc(teacherName(v.teacherId,v.teacher))+' · '+esc(v.room==='с/з'?'спортзал':('класс '+(v.room||'—')))+'</small></div>').join('')+'</div>'}
       return '<span class="lesson-name">'+esc(I18n.subject(l.subjectId||subjectRec(l.subject)?.id,l.subject))+'</span>';}
     function teacherText(l){if(l.kind==='self_study')return '—';return esc(teacherForLesson(l))}
     function roomText(l){if(l.kind==='self_study')return '—';return esc(l.room==='с/з'?'Спортзал':(l.room||'—'))}
-    function tableRow(row,multi){const l=row.lesson,self=l.kind==='self_study';return '<tr class="'+(self?'self-row':'')+'"><td class="pair-cell"><span class="pair-no">'+esc(l.number)+'</span></td><td class="subject-cell">'+lessonSubject(l)+editButton(row)+(l.reviewNote?'<div class="review-note">'+esc(l.reviewNote)+'</div>':'')+'</td><td class="person-cell">'+teacherText(l)+'</td><td class="room-cell">'+roomText(l)+'</td>'+(multi?'<td class="group-cell"><b>'+esc(row.group)+'</b></td>':'')+'</tr>'}
+    function tableRow(row,multi){const l=row.lesson,self=l.kind==='self_study',allDay=l.kind==='all_day';return '<tr class="'+(self?'self-row ':'')+(allDay?'all-day-row':'')+'"><td class="pair-cell"><span class="pair-no">'+esc(allDay?I18n.localize('Весь день'):l.number)+'</span></td><td class="subject-cell">'+lessonSubject(l)+editButton(row)+(l.reviewNote?'<div class="review-note">'+esc(l.reviewNote)+'</div>':'')+'</td><td class="person-cell">'+teacherText(l)+'</td><td class="room-cell">'+roomText(l)+'</td>'+(multi?'<td class="group-cell"><b>'+esc(row.group)+'</b></td>':'')+'</tr>'}
+    const htmlMode=()=>document.documentElement.dataset.theme==='html';
+    function updateHtmlCodeView(){const view=$('htmlCodeView'),code=$('htmlCode');if(!view||!code)return;const pieces=[];
+      pieces.push('<!-- '+esc($('periodSubheading')?.textContent||'Расписание')+' -->');
+      const headline=document.querySelector('.headline');if(headline)pieces.push(headline.outerHTML);
+      if($('weekNav'))pieces.push($('weekNav').outerHTML);
+      if($('messageArea')?.innerHTML)pieces.push($('messageArea').innerHTML);
+      if($('results'))pieces.push($('results').innerHTML);
+      code.textContent=pieces.filter(Boolean).join('\n\n').replace(/></g,'>\n<');
+      const meta=$('htmlCodeMeta');if(meta)meta.textContent=state.group?('Группа '+state.group):state.teacher?('Преподаватель '+teacherName(state.teacher,'')):'Фрагмент расписания';
+      view.hidden=!htmlMode();
+    }
     function render(){const data=state.data,all=filtered(),multi=!state.group;
       $('periodSubheading').textContent=I18n.week(data.academicWeek)+' · '+niceDate(data.weekStart)+' — '+niceDate(data.weekEnd)+' · '+data.weekStart.slice(0,4);
       renderWeekNav();syncDayView();
@@ -216,7 +247,7 @@
       $('resultHeading').textContent=title;
       const study=all.filter(r=>r.lesson.kind!=='self_study').length;
       $('resultMeta').textContent=lessonCount(study)+' · '+selfCount(all.filter(r=>r.lesson.kind==='self_study').length)+' · '+groupCount(Object.keys(data.groups).length);
-      const archived=state.week!==allWeeks[allWeeks.length-1];let notes=[];
+      const archived=state.week<todayWeek();let notes=[];
       if(isMissing)notes.push('<div class="status-note warning">Для группы '+esc(state.group)+' на эту неделю данные пока не загружены. Это не означает, что занятий нет. <button type="button" class="edit-link" id="switchAll">Посмотреть доступные группы</button></div>');
       else if(!state.group&&Object.keys(data.groups).length<15)notes.push('<div class="status-note">На эту неделю загружено '+Object.keys(data.groups).length+' из 15 групп. Остальные появятся после получения расписания.</div>');
       if(state.edit)notes.push('<div class="status-note warning">Режим локальных правок: изменения видны только в этом браузере. После проверки скачайте JSON недели, чтобы включить их в опубликованную версию.</div>');
@@ -237,6 +268,7 @@
       $('results').innerHTML=html||'<div class="empty-all"><b>'+(isMissing?'Расписание пока не загружено':'Ничего не найдено')+'</b>'+(isMissing?'Выберите другую группу или откройте предыдущую неделю.':'Попробуйте изменить фильтры или очистить поиск.')+'</div>';
       for(const e of $('results').querySelectorAll('[data-edit]'))e.onclick=()=>openEditor(e.dataset.group,e.dataset.date,e.dataset.edit);
       for(const e of $('results').querySelectorAll('[data-add]'))e.onclick=()=>openEditor(state.group,e.dataset.add,null);
+      updateHtmlCodeView();
     }
     const getLesson=(group,date,id)=>state.data.groups[group]?.days[date]?.lessons.find(l=>l.id===id);
     function openEditor(group,date,id){const gd=state.data.groups[group];if(!gd)return;const l=id?cp(getLesson(group,date,id)):null;state.editing={group,date,id};
@@ -246,14 +278,14 @@
       $('variantInputs').innerHTML='';const variants=l?.variants||[{subject:'',teacher:'',room:''},{subject:'',teacher:'',room:''}];for(let i=0;i<2;i++){const v=variants[i]||{};$('variantInputs').insertAdjacentHTML('beforeend','<div class="variant-grid" style="margin-bottom:8px"><div><label>Подгруппа '+(i+1)+' · дисциплина</label><input data-v="'+i+'" data-field="subject"></div><div><label>Преподаватель</label><input data-v="'+i+'" data-field="teacher"></div><div><label>Аудитория</label><input data-v="'+i+'" data-field="room"></div></div>');for(const inp of $('variantInputs').querySelectorAll('[data-v="'+i+'"]'))inp.value=inp.dataset.field==='subject'?I18n.subject(v.subjectId||subjectRec(v.subject)?.id,v.subject||''):(inp.dataset.field==='teacher'?teacherName(v.teacherId,v.teacher):v[inp.dataset.field]||'')}
       $('deleteLesson').hidden=!id;adjustKind();$('editor').showModal();
     }
-    function adjustKind(){const kind=$('editKind').value;$('variantFields').hidden=kind!=='split';for(const el of $('editForm').querySelectorAll('.single-field'))el.hidden=kind!=='lesson'}
+    function adjustKind(){const kind=$('editKind').value,allDay=kind==='all_day';$('variantFields').hidden=kind!=='split';$('editNumberField').hidden=allDay;$('editNumber').disabled=allDay;for(const el of $('editForm').querySelectorAll('.single-field'))el.hidden=!(kind==='lesson'||allDay)}
     function closeEditor(){$('editor').close();state.editing=null}
     function saveEdit(e){e.preventDefault();const meta=state.editing;if(!meta)return;const {group,date,id}=meta;const gd=state.data.groups[group];if(!gd.days[date])gd.days[date]={lessons:[]};const list=gd.days[date].lessons;
-      const kind=$('editKind').value,number=Number($('editNumber').value);let l=id?getLesson(group,date,id):{id:group+'-'+date+'-'+Date.now().toString(36),number};
+      const kind=$('editKind').value,number=kind==='all_day'?1:Number($('editNumber').value);let l=id?getLesson(group,date,id):{id:group+'-'+date+'-'+Date.now().toString(36),number};
       if(!l)return;l.number=number;l.kind=kind;
       if(kind==='self_study'){l.subject='Самоподготовка';l.teacher=null;l.room=null;delete l.variants}
       else if(kind==='split'){const variants=[];for(let i=0;i<2;i++){const v={};for(const inp of $('variantInputs').querySelectorAll('[data-v="'+i+'"]'))v[inp.dataset.field]=inp.value.trim();if(v.subject)variants.push(v)}if(!variants.length){toast('Укажите хотя бы одно занятие подгруппы');return}l.variants=variants;l.subject=variants.map(v=>v.subject).join(' / ');l.teacher=variants.map(v=>v.teacher).join(' / ');l.room=variants.map(v=>v.room).join(' / ')}
-      else{l.subject=$('editSubject').value.trim();if(!l.subject){toast('Укажите дисциплину');return}l.teacher=$('editTeacher').value.trim();l.room=$('editRoom').value.trim();delete l.variants}
+      else if(kind==='lesson'||kind==='all_day'){l.subject=$('editSubject').value.trim();if(!l.subject){toast('Укажите дисциплину');return}l.teacher=$('editTeacher').value.trim();l.room=$('editRoom').value.trim();delete l.variants}
       normalizeLesson(l);if(!id)list.push(l);delete l.reviewNote;save();closeEditor();render();toast('Сохранено в этом браузере');
     }
     function exportJSON(){const text=JSON.stringify(state.data,null,2),blob=new Blob([text],{type:'application/json;charset=utf-8'}),href=URL.createObjectURL(blob),a=document.createElement('a');a.href=href;a.download='raspissanie-'+state.week+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),500);toast('JSON недели скачан')}
@@ -279,12 +311,14 @@
     $('teachersSearch').oninput=renderTeacherDirectory;
     $('teachersDialog').addEventListener('click',e=>{if(e.target===$('teachersDialog'))$('teachersDialog').close()});
     $('filterForm').addEventListener('submit',e=>{e.preventDefault();state.group=$('filterGroup').value;rememberPreferredGroup(state.group);state.teacher=$('filterTeacher').value;state.room=$('filterRoom').value;state.text=$('filterText').value.trim();render()});
+    $('filterTeacher').addEventListener('change',()=>{if(htmlMode()){state.group='';state.teacher=$('filterTeacher').value;state.room='';state.text='';render()}});
     $('clearFilter').onclick=()=>{state.group='';rememberPreferredGroup('');state.teacher='';state.room='';state.text='';populateOptions();render()};
     $('editToggle').onclick=()=>{state.edit=!state.edit;render()};$('exportData').onclick=exportJSON;$('printBtn').onclick=()=>window.print();
     $('editKind').onchange=adjustKind;$('editForm').onsubmit=saveEdit;$('closeEditor').onclick=closeEditor;$('cancelEditor').onclick=closeEditor;
     $('deleteLesson').onclick=()=>{const x=state.editing;if(!x||!x.id)return;if(!confirm('Удалить эту строку расписания?'))return;const a=state.data.groups[x.group].days[x.date].lessons;const i=a.findIndex(l=>l.id===x.id);if(i<0)return;a.splice(i,1);save();closeEditor();render();toast('Строка удалена локально')};
     $('editor').addEventListener('click',e=>{if(e.target===$('editor'))closeEditor()});
     window.addEventListener('raspissanie-language-change',()=>{if(state.data){populateOptions();render();if($('teachersDialog').open)renderTeacherDirectory()}});
+    window.addEventListener('raspissanie-theme-change',updateHtmlCodeView);
     init().catch(err=>{console.error(err);$('messageArea').innerHTML='<div class="status-note warning">Не удалось загрузить данные расписания. Для локального просмотра запустите сайт через сервер (например, <code>python -m http.server</code>) или откройте GitHub Pages.</div>';});
   })();
   </script>

@@ -17,6 +17,7 @@
 :root[data-theme="notebook"] {--t-bg:#fbf6e6;--t-panel:#fffbed;--t-panel2:#f7edcf;--t-row:#faf3df;--t-text:#574734;--t-title:#4e614a;--t-muted:#827861;--t-border:#d9cbb3;--t-accent:#6e815c;--t-accent-hover:#4e6541;--t-soft:#eaf0df;--t-filter:#fff8e1;--t-green:#627a56;--t-pink:#bb716c;--t-radius:2px;--t-font:system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--t-display-font:'Segoe Print','Comic Sans MS','Segoe Script','Bradley Hand',Georgia,serif}
 :root[data-theme="ultraviolet"] {--t-display-font:Georgia,'Times New Roman',serif;--t-bg:#f7f1ff;--t-panel:#fffaff;--t-panel2:#eee2ff;--t-row:#f7f0ff;--t-text:#38254e;--t-title:#4c257d;--t-muted:#806e9a;--t-border:#d8c2ef;--t-accent:#874be2;--t-accent-hover:#6031b2;--t-soft:#ebddff;--t-filter:#f4eaff;--t-green:#8360b6;--t-pink:#ad5fe4}
 :root[data-theme="simple"] {--t-bg:#fff;--t-panel:#fff;--t-panel2:#fff;--t-row:#fff;--t-text:#000;--t-title:#000;--t-muted:#333;--t-border:#000;--t-accent:#000;--t-accent-hover:#333;--t-accent-text:#fff;--t-soft:#fff;--t-filter:#fff;--t-green:#000;--t-pink:#000;--t-radius:0;--t-font:Arial,sans-serif;--t-display-font:Arial,sans-serif}
+:root[data-theme="html"] {--t-bg:#f7f7f7;--t-panel:#fff;--t-panel2:#f1f1f1;--t-row:#fff;--t-text:#161616;--t-title:#111;--t-muted:#555;--t-border:#bdbdbd;--t-accent:#111;--t-accent-hover:#333;--t-accent-text:#fff;--t-soft:#eee;--t-filter:#fff;--t-input:#fff;--t-green:#111;--t-pink:#111;--t-radius:0;--t-font:Arial,sans-serif;--t-display-font:Consolas,"Liberation Mono",monospace}
 :root[data-theme="nineties"] {--t-bg:#008080;--t-panel:#c0c0c0;--t-panel2:#c0c0c0;--t-row:#f2f2f2;--t-text:#000;--t-title:#000;--t-muted:#444;--t-border:#808080;--t-accent:#000080;--t-accent-hover:#000061;--t-accent-text:#fff;--t-soft:#d9d9d9;--t-filter:#c0c0c0;--t-input:#fff;--t-green:#008080;--t-pink:#000080;--t-radius:0;--t-font:Tahoma,Verdana,Arial,sans-serif;--t-display-font:Tahoma,Verdana,Arial,sans-serif}
 /* The square header button temporarily switches any palette into its dark rendition. */
 :root[data-mode="dark"] {--t-bg:#101722;--t-panel:#182331;--t-panel2:#243448;--t-row:#1c2939;--t-text:#e7ecf4;--t-title:#eef3f9;--t-muted:#9db0c4;--t-border:#36485c;--t-accent:#71bcf7;--t-accent-hover:#a5d9ff;--t-accent-text:#13263a;--t-soft:#243c54;--t-filter:#1a2e42;--t-input:#203146;--t-green:#8ecfac;--t-pink:#f68bb7;--t-warn-bg:#443727;--t-warn-ink:#f1d18e}
@@ -30,6 +31,7 @@
 :root[data-theme="notebook"][data-mode="dark"] {--t-bg:#211e19;--t-panel:#2f2a22;--t-panel2:#393128;--t-row:#332b24;--t-text:#eee5d2;--t-title:#f3e5c4;--t-muted:#b4a795;--t-border:#625746;--t-accent:#b5cc92;--t-soft:#404232;--t-filter:#353025;--t-input:#372f24;--t-green:#acc58c}
 :root[data-theme="ultraviolet"][data-mode="dark"] {--t-bg:#181127;--t-panel:#27193e;--t-panel2:#31204e;--t-row:#2b1c47;--t-border:#583e83;--t-accent:#d3a2ff;--t-soft:#40245e;--t-filter:#2d1e44;--t-pink:#eab2ff}
 :root[data-theme="simple"][data-mode="dark"] {--t-bg:#000;--t-panel:#000;--t-panel2:#0d0d0d;--t-row:#000;--t-text:#fff;--t-title:#fff;--t-muted:#ccc;--t-border:#fff;--t-accent:#fff;--t-accent-hover:#ddd;--t-accent-text:#000;--t-soft:#000;--t-filter:#000;--t-input:#111;--t-green:#fff;--t-pink:#fff}
+:root[data-theme="html"][data-mode="dark"] {--t-bg:#090909;--t-panel:#111;--t-panel2:#191919;--t-row:#111;--t-text:#f2f2f2;--t-title:#fff;--t-muted:#c6c6c6;--t-border:#666;--t-accent:#fff;--t-accent-hover:#ddd;--t-accent-text:#000;--t-soft:#222;--t-filter:#111;--t-input:#161616;--t-green:#fff;--t-pink:#fff}
 :root[data-theme="nineties"][data-mode="dark"] {--t-bg:#0a3a3a;--t-panel:#454545;--t-panel2:#444;--t-row:#373737;--t-text:#f2f2f2;--t-title:#fff;--t-muted:#ddd;--t-border:#999;--t-accent:#213a9a;--t-accent-hover:#3856b7;--t-accent-text:#fff;--t-soft:#505050;--t-filter:#454545;--t-input:#303030}
 
 
@@ -568,3 +570,46 @@ a,.linkish{color:var(--t-accent)!important}
 :root[lang="ru-old"] .editor-grid .cell-lesson span {
   font-family:'Noto Serif','DejaVu Serif',Georgia,serif!important;
 }
+
+
+/* LSD: a deliberately loud, high-saturation palette with readable contrast. */
+:root[data-theme="lsd"] .site-header{background:linear-gradient(110deg,#ff42bd 0%,#ffe600 27%,#00f5ff 54%,#9b42ff 78%,#ff42bd 100%)!important;border-color:#fff!important}
+:root[data-theme="lsd"] .brand-text strong,:root[data-theme="lsd"] .brand-accent{color:#23002d!important}
+:root[data-theme="lsd"] .week-card{background:linear-gradient(135deg,#fff700,#ff67c8)!important;border:2px solid #00eaff!important;color:#21002b!important}
+:root[data-theme="lsd"] .week-card:nth-child(2n){background:linear-gradient(135deg,#00f5ff,#caff00)!important;border-color:#ff35c5!important}
+:root[data-theme="lsd"] .week-card strong,:root[data-theme="lsd"] .week-card span,:root[data-theme="lsd"] .week-card em{color:#21002b!important}
+:root[data-theme="lsd"] .week-card.selected{background:linear-gradient(135deg,#ff38b9,#a5ff00,#00eaff)!important;outline:3px solid #fff!important}
+:root[data-theme="lsd"] .filter-panel{background:linear-gradient(135deg,#ff38b9 0%,#fff000 34%,#00f2ff 67%,#9f43ff 100%)!important;border:3px solid #fff!important;box-shadow:6px 6px 0 #f0ff00!important}
+:root[data-theme="lsd"] .filter-field label{color:#20002a!important;font-weight:800!important}
+:root[data-theme="lsd"] .filter-field select,:root[data-theme="lsd"] .filter-field input{background:#fff!important;color:#21002b!important;border:2px solid #20002a!important}
+:root[data-theme="lsd"] .btn-primary,:root[data-theme="lsd"] .mini-btn{background:linear-gradient(100deg,#ff29b6,#eaff00,#00edff)!important;color:#21002b!important;border:2px solid #fff!important;font-weight:800!important}
+:root[data-theme="lsd"] .day:nth-child(4n+1) .day-head{background:linear-gradient(90deg,#ff3cb8,#ffec00)!important}
+:root[data-theme="lsd"] .day:nth-child(4n+2) .day-head{background:linear-gradient(90deg,#00edff,#c8ff00)!important}
+:root[data-theme="lsd"] .day:nth-child(4n+3) .day-head{background:linear-gradient(90deg,#a84cff,#ff4bbd)!important}
+:root[data-theme="lsd"] .day:nth-child(4n) .day-head{background:linear-gradient(90deg,#ff8a00,#fff000,#00edff)!important}
+:root[data-theme="lsd"] .day-head strong,:root[data-theme="lsd"] .day-head span,:root[data-theme="lsd"] .day-head .day-extra{color:#21002b!important;font-weight:800!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n+1){background:#fff000!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n+2){background:#ff4fc7!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n+3){background:#00eaff!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n){background:#b8ff00!important}
+:root[data-theme="lsd"] .schedule tbody tr td,:root[data-theme="lsd"] .schedule tbody tr .lesson-name,:root[data-theme="lsd"] .schedule tbody tr .pair-no,:root[data-theme="lsd"] .schedule tbody tr .meta-line{color:#21002b!important}
+:root[data-theme="lsd"] .day{border:2px solid #ff29b6!important;box-shadow:5px 5px 0 #00eaff!important}
+:root[data-theme="lsd"] .archive-toggle{background:linear-gradient(120deg,#ff4fc7,#faff00,#00eaff)!important;color:#21002b!important;border:2px solid #fff!important}
+:root[data-theme="lsd"] .tag-all-day{background:#ffeb00!important;color:#21002b!important;border:1px solid #ff2ab5!important}
+@media(prefers-reduced-motion:no-preference){:root[data-theme="lsd"] .top-rule{background-size:300% 100%!important;animation:lsd-rainbow 5s linear infinite}:root[data-theme="lsd"] .brand-accent{animation:lsd-pulse 2.8s ease-in-out infinite alternate}}
+@keyframes lsd-rainbow{0%{background-position:0 0}100%{background-position:100% 0}}
+@keyframes lsd-pulse{from{filter:hue-rotate(0deg)}to{filter:hue-rotate(150deg)}}
+@media(prefers-reduced-motion:reduce){:root[data-theme="lsd"] *{animation:none!important;transition:none!important}}
+
+/* HTML theme: keep the teacher picker and footer; show the rest as literal markup. */
+:root[data-theme="html"] .top-rule,:root[data-theme="html"] .site-header,:root[data-theme="html"] .headline,:root[data-theme="html"] .week-nav,:root[data-theme="html"] .search-intro,:root[data-theme="html"] .filter-field:not(#teacherFilterField),:root[data-theme="html"] .filter-actions,:root[data-theme="html"] section[aria-label="Найденное расписание"]{display:none!important}
+:root[data-theme="html"] .container{max-width:100%;padding-top:24px;padding-bottom:24px}
+:root[data-theme="html"] .filter-panel{background:transparent!important;border:0!important;padding:0!important;margin:0 0 16px!important}
+:root[data-theme="html"] .filter-grid{display:block!important}
+:root[data-theme="html"] #teacherFilterField{display:block!important;max-width:760px}
+:root[data-theme="html"] .teacher-select-row{max-width:760px}
+:root[data-theme="html"] #htmlCodeView:not([hidden]){display:block!important;border:1px solid var(--t-border)!important;background:var(--t-panel)!important}
+:root[data-theme="html"] .html-code-head{background:var(--t-panel2)!important;color:var(--t-title)!important;border-color:var(--t-border)!important}
+:root[data-theme="html"] .html-code-view pre{background:var(--t-panel)!important;color:var(--t-text)!important}
+:root[data-theme="html"] .footer{margin-top:18px!important}
+:root[data-theme="html"] .teacher-select-row .mini-btn{background:var(--t-panel)!important;color:var(--t-accent)!important;border-color:var(--t-border)!important}

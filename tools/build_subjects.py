@@ -55,6 +55,7 @@ FIXED_SLUGS = {
   'Лётно-технические характеристики воздушных судов':'aircraft-performance',
   'Математика':'mathematics',
   'Метрология, стандартизация и сертификация':'metrology-standardization-certification',
+  'Планирование полётов по ПВП':'flight-planning-vfr',
   'Общий курс беспилотных авиационных систем':'unmanned-aircraft-systems',
   'Основы экономики':'economics-fundamentals',
   'Охрана труда':'occupational-safety',
@@ -104,6 +105,11 @@ for file in files:
                 if l.get('kind')=='self_study':
                     l['subject']='Самоподготовка'
                     l['subjectId']='activity-self-study'
+                    l.pop('subjectIds',None)
+                    continue
+                if l.get('kind')=='all_day':
+                    # Full-day exams/preparation are events, not timetable disciplines.
+                    l.pop('subjectId',None)
                     l.pop('subjectIds',None)
                     continue
                 variants=l.get('variants') or [l]

@@ -186,3 +186,46 @@ html[data-theme="lsd"][data-mode="dark"] .schedule tbody tr{filter:saturate(1.15
 .theme-variant-control{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--t-muted);margin-left:8px}
 .theme-variant-control select{min-width:170px;max-width:230px;padding:9px 10px;border:1px solid var(--t-border);border-radius:7px;background:var(--t-input);color:var(--t-text)}
 @media(max-width:700px){.theme-variant-control{width:100%;margin-left:0}.theme-variant-control select{min-width:165px;max-width:100%}}
+
+
+/* LSD: a deliberately loud, high-saturation palette with readable contrast. */
+:root[data-theme="lsd"] .site-header{background:linear-gradient(110deg,#ff42bd 0%,#ffe600 27%,#00f5ff 54%,#9b42ff 78%,#ff42bd 100%)!important;border-color:#fff!important}
+:root[data-theme="lsd"] .brand-text strong,:root[data-theme="lsd"] .brand-accent{color:#23002d!important}
+:root[data-theme="lsd"] .week-card{background:linear-gradient(135deg,#fff700,#ff67c8)!important;border:2px solid #00eaff!important;color:#21002b!important}
+:root[data-theme="lsd"] .week-card:nth-child(2n){background:linear-gradient(135deg,#00f5ff,#caff00)!important;border-color:#ff35c5!important}
+:root[data-theme="lsd"] .week-card strong,:root[data-theme="lsd"] .week-card span,:root[data-theme="lsd"] .week-card em{color:#21002b!important}
+:root[data-theme="lsd"] .week-card.selected{background:linear-gradient(135deg,#ff38b9,#a5ff00,#00eaff)!important;outline:3px solid #fff!important}
+:root[data-theme="lsd"] .filter-panel{background:linear-gradient(135deg,#ff38b9 0%,#fff000 34%,#00f2ff 67%,#9f43ff 100%)!important;border:3px solid #fff!important;box-shadow:6px 6px 0 #f0ff00!important}
+:root[data-theme="lsd"] .filter-field label{color:#20002a!important;font-weight:800!important}
+:root[data-theme="lsd"] .filter-field select,:root[data-theme="lsd"] .filter-field input{background:#fff!important;color:#21002b!important;border:2px solid #20002a!important}
+:root[data-theme="lsd"] .btn-primary,:root[data-theme="lsd"] .mini-btn{background:linear-gradient(100deg,#ff29b6,#eaff00,#00edff)!important;color:#21002b!important;border:2px solid #fff!important;font-weight:800!important}
+:root[data-theme="lsd"] .day:nth-child(4n+1) .day-head{background:linear-gradient(90deg,#ff3cb8,#ffec00)!important}
+:root[data-theme="lsd"] .day:nth-child(4n+2) .day-head{background:linear-gradient(90deg,#00edff,#c8ff00)!important}
+:root[data-theme="lsd"] .day:nth-child(4n+3) .day-head{background:linear-gradient(90deg,#a84cff,#ff4bbd)!important}
+:root[data-theme="lsd"] .day:nth-child(4n) .day-head{background:linear-gradient(90deg,#ff8a00,#fff000,#00edff)!important}
+:root[data-theme="lsd"] .day-head strong,:root[data-theme="lsd"] .day-head span,:root[data-theme="lsd"] .day-head .day-extra{color:#21002b!important;font-weight:800!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n+1){background:#fff000!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n+2){background:#ff4fc7!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n+3){background:#00eaff!important}
+:root[data-theme="lsd"] .schedule tbody tr:nth-child(4n){background:#b8ff00!important}
+:root[data-theme="lsd"] .schedule tbody tr td,:root[data-theme="lsd"] .schedule tbody tr .lesson-name,:root[data-theme="lsd"] .schedule tbody tr .pair-no,:root[data-theme="lsd"] .schedule tbody tr .meta-line{color:#21002b!important}
+:root[data-theme="lsd"] .day{border:2px solid #ff29b6!important;box-shadow:5px 5px 0 #00eaff!important}
+:root[data-theme="lsd"] .archive-toggle{background:linear-gradient(120deg,#ff4fc7,#faff00,#00eaff)!important;color:#21002b!important;border:2px solid #fff!important}
+:root[data-theme="lsd"] .tag-all-day{background:#ffeb00!important;color:#21002b!important;border:1px solid #ff2ab5!important}
+@media(prefers-reduced-motion:no-preference){:root[data-theme="lsd"] .top-rule{background-size:300% 100%!important;animation:lsd-rainbow 5s linear infinite}:root[data-theme="lsd"] .brand-accent{animation:lsd-pulse 2.8s ease-in-out infinite alternate}}
+@keyframes lsd-rainbow{0%{background-position:0 0}100%{background-position:100% 0}}
+@keyframes lsd-pulse{from{filter:hue-rotate(0deg)}to{filter:hue-rotate(150deg)}}
+@media(prefers-reduced-motion:reduce){:root[data-theme="lsd"] *{animation:none!important;transition:none!important}}
+
+/* HTML theme: keep the teacher picker and footer; show the rest as literal markup. */
+:root[data-theme="html"] .top-rule,:root[data-theme="html"] .site-header,:root[data-theme="html"] .headline,:root[data-theme="html"] .week-nav,:root[data-theme="html"] .search-intro,:root[data-theme="html"] .filter-field:not(#teacherFilterField),:root[data-theme="html"] .filter-actions,:root[data-theme="html"] section[aria-label="Найденное расписание"]{display:none!important}
+:root[data-theme="html"] .container{max-width:100%;padding-top:24px;padding-bottom:24px}
+:root[data-theme="html"] .filter-panel{background:transparent!important;border:0!important;padding:0!important;margin:0 0 16px!important}
+:root[data-theme="html"] .filter-grid{display:block!important}
+:root[data-theme="html"] #teacherFilterField{display:block!important;max-width:760px}
+:root[data-theme="html"] .teacher-select-row{max-width:760px}
+:root[data-theme="html"] #htmlCodeView:not([hidden]){display:block!important;border:1px solid var(--t-border)!important;background:var(--t-panel)!important}
+:root[data-theme="html"] .html-code-head{background:var(--t-panel2)!important;color:var(--t-title)!important;border-color:var(--t-border)!important}
+:root[data-theme="html"] .html-code-view pre{background:var(--t-panel)!important;color:var(--t-text)!important}
+:root[data-theme="html"] .footer{margin-top:18px!important}
+:root[data-theme="html"] .teacher-select-row .mini-btn{background:var(--t-panel)!important;color:var(--t-accent)!important;border-color:var(--t-border)!important}

@@ -1,5 +1,5 @@
 /* Расписсание: lean offline-first PWA. Weeks and other locales are cached on demand. */
-const CACHE_NAME='raspissanie-todo-lazy-variants-lsd-v27';
+const CACHE_NAME='raspissanie-html-all-day-archive-lsd-v29';
 const CORE=[
  './','./index.html','./editor/','./editor/index.html','./editor/app.js','./editor/style.css',
  './assets/pwa.js','./assets/i18n.js','./assets/themes.css','./assets/themes.js',
@@ -8,7 +8,7 @@ const CORE=[
  './assets/icons/icon-192.png','./assets/icons/icon-512.png',
  './assets/icons/icon-maskable-512.png','./assets/icons/apple-touch-icon.png',
  './data/teachers.json','./data/subjects.json','./data/room-patterns.json',
- './data/weeks/manifest.json','./data/i18n/languages.json','./data/i18n/ru.json?v=b3bb970cec'
+ './data/weeks/manifest.json','./data/i18n/languages.json','./data/i18n/ru.json?v=v29-html-allday-20261215'
 ];
 const BASE=new URL(self.registration.scope);
 const scoped=rel=>new URL(rel,BASE).href;

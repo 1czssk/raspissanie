@@ -24,7 +24,7 @@ for path in files:
     for group, group_info in week.get('groups', {}).items():
         for date, day in group_info.get('days', {}).items():
             for lesson in day.get('lessons', []):
-                if lesson.get('kind') == 'self_study':
+                if lesson.get('kind') in ('self_study', 'all_day'):
                     continue
                 for entry in (lesson.get('variants') or [lesson]):
                     teacher_id = entry.get('teacherId')
