@@ -113,24 +113,166 @@ function normalizeLesson(l,g,date,index){const kind=l.kind||'lesson';const res={
  res.subject=res.variants.map(v=>v.subject).join(' / ');res.teacher=res.variants.map(v=>v.teacher).join(' / ');res.room=res.variants.map(v=>v.room).join(' / ');delete res.teacherId;delete res.subjectId;res.subjectIds=res.variants.map(v=>v.subjectId).filter(Boolean);res.teacherIds=res.variants.map(v=>v.teacherId).filter(Boolean);return res}
  const rec=canonicalTeacher(l.teacher);Object.assign(res,canonicalSubject(l.subject));delete res.subjectIds;res.teacher=rec.teacher||null;res.room=l.room==null?null:String(l.room).trim();if(rec.teacherId)res.teacherId=rec.teacherId;else delete res.teacherId;delete res.teacherIds;delete res.variants;return res}
 function normalizeWeek(week){const w=cp(week);w.schemaVersion=2;w.weekStart=monday(w.weekStart);w.weekEnd=addDays(w.weekStart,5);w.academicWeek=academicWeek(w.weekStart);delete w.institution;w.groups=w.groups||{};for(const [g,gd] of Object.entries(w.groups))for(const [date,day] of Object.entries(gd.days||{})){day.lessons=(day.lessons||[]).map((l,i)=>normalizeLesson(l,g,date,i)).sort((a,b)=>a.number-b.number)}w.missingGroups=GROUPS.filter(g=>!w.groups[g]);return w}
-function markDirty(){state.dirty=true;$('dirtyBadge').textContent='Есть локальные правки';$('dirtyBadge').classList.add('dirty');try{localStorage.setItem(storageKey(state.active),JSON.stringify(getWeek()));$('storageStatus').textContent='Черновик сохранён локально · '+new Date().toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'})}catch(e){$('storageStatus').textContent='Локальное хранилище недоступно — скачай JSON!'} }
-function restoreDraft(base){let draft;try{draft=JSON.parse(localStorage.getItem(storageKey(base.weekStart))||'null')}catch(e){}return validity(draft)?normalizeWeek(draft):normalizeWeek(base)}
+// Look up v29 drafts by their existing keys. The published catalog can be incomplete.
+const drafts=new Set(), unsaved=new Set(), published=new Set(), exported=new Set();
+const lastDraftKey='raspissanie-editor-last-draft-v1';
+let embeddedWeeks=null;
+function readDraft(date){
+  try{
+    const draft=JSON.parse(localStorage.getItem(storageKey(date))||'null');
+    if(validity(draft) && draft.weekStart===date && monday(date)===date) return draft;
+  }catch{ /* Ignore an unreadable draft without removing it. */ }
+  return null;
+}
+function discoverDrafts(){
+  try{
+    const prefix=storageKey('');
+    for(let i=0;i<localStorage.length;i++){
+      const key=localStorage.key(i);
+      if(!key?.startsWith(prefix))continue;
+      const date=key.slice(prefix.length);
+      if(/^\d{4}-\d{2}-\d{2}$/.test(date) && readDraft(date)) drafts.add(date);
+    }
+    const last=localStorage.getItem(lastDraftKey);
+    if(drafts.has(last))return last;
+  }catch{}
+  return '';
+}
+function setLastDraft(){
+  try{
+    if(drafts.has(state.active))localStorage.setItem(lastDraftKey,state.active);
+    else localStorage.removeItem(lastDraftKey);
+  }catch{}
+}
+function showDraftStatus(savedNow=false){
+  const failed=unsaved.has(state.active), saved=drafts.has(state.active);
+  const badge=$('dirtyBadge'),line=$('storageStatus');
+  let nearLimit=false;
+  try{
+    // A conservative estimate. Actual localStorage quotas vary by browser.
+    let units=0;
+    for(let i=0;i<localStorage.length;i++){
+      const key=localStorage.key(i);
+      units+=key.length+(localStorage.getItem(key)?.length||0);
+    }
+    nearLimit=units*2>=4*1024*1024;
+  }catch{}
+  state.dirty=saved||failed;
+  badge.textContent=failed?'Не сохранено':saved?'Локальный черновик':'Готово к редактированию';
+  badge.classList.toggle('dirty',state.dirty);
+  line.classList.toggle('storage-warning',failed||nearLimit||unsaved.size>0);
+  let status=failed?'Последние изменения не сохранены. Скачай JSON до закрытия страницы.':
+    savedNow?'Черновик сохранён локально · '+new Date().toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'}):
+    saved?'Открыт локальный черновик':'Изменения сохраняются в этом браузере';
+  if(!failed && drafts.size)status+=' · Черновиков на устройстве — '+drafts.size;
+  if(!failed && unsaved.size)status+=' · Есть несохранённые недели. Скачай их JSON.';
+  if(!failed && nearLimit)status+=' · Место для правок может закончиться. Скачай важные черновики в JSON.';
+  line.textContent=status;
+  $('discardDraft').hidden=!saved||failed;
+}
+function markDirty(){
+  const week=state.active;
+  try{
+    localStorage.setItem(storageKey(week),JSON.stringify(getWeek()));
+    drafts.add(week);
+    unsaved.delete(week);
+    setLastDraft();
+  }catch{unsaved.add(week);}
+  populateWeeks();
+  showDraftStatus(true);
+}
+function draftToast(message){
+  toast(unsaved.has(state.active)?'Нет сохранения. Скачай JSON перед выходом.':message);
+}
+function getDates(){
+  return [...new Set([...Object.keys(state.weekCatalog),...Object.keys(state.weeks),...drafts])].sort();
+}
+async function publishedWeek(week){
+  if(embeddedWeeks?.[week])return normalizeWeek(embeddedWeeks[week]);
+  const info=state.weekCatalog[week];
+  if(!info || !published.has(week))throw Error('Нет опубликованной недели');
+  const response=await fetch('../'+info.file,{cache:'no-store'});
+  if(!response.ok)throw Error('Не удалось загрузить '+info.file);
+  const data=await response.json();
+  if(!validity(data)||data.weekStart!==week)throw Error('Неверные данные недели');
+  return normalizeWeek(data);
+}
+async function discardDraft(){
+  const date=state.active;
+  if(!drafts.has(date)||unsaved.has(date))return;
+  const message=published.has(date)?'Откроется исходная версия.':'Этой недели нет в опубликованном списке.';
+  if(!confirm('Удалить локальный черновик за '+yearRange(date)+'? '+message+' Чтобы оставить копию, нажми «Отмена» и скачай JSON.'))return;
+  const next=published.has(date)?date:getDates().filter(w=>w!==date).sort((a,b)=>Math.abs(Date.parse(a)-Date.now())-Math.abs(Date.parse(b)-Date.now()))[0];
+  const old=getWeek();
+  try{
+    if(!next)throw Error();
+    const snapshot=localStorage.getItem(storageKey(date));
+    if(!snapshot || JSON.stringify(normalizeWeek(JSON.parse(snapshot)))!==JSON.stringify(normalizeWeek(old))){
+      toast('Копия изменилась в другой вкладке. Открой неделю заново.');return;
+    }
+    const replacement=next===date?await publishedWeek(date):await ensureWeekLoaded(next);
+    if(state.active!==date||old!==getWeek()||snapshot!==localStorage.getItem(storageKey(date))||unsaved.has(date)){
+      toast('Черновик изменился. Удаление отменено.');return;
+    }
+    localStorage.removeItem(storageKey(date));
+    drafts.delete(date);exported.delete(date);
+    delete state.weeks[date];
+    if(!published.has(date))delete state.weekCatalog[date];
+    state.weeks[next]=replacement;
+  }catch{toast('Не удалось открыть исходную или другую неделю. Черновик оставлен.');return;}
+  switchWeek(next);
+  toast('Локальный черновик удалён');
+}
 function newEmptyWeek(start){return {schemaVersion:2,weekStart:monday(start),weekEnd:addDays(monday(start),5),academicWeek:academicWeek(monday(start)),source:{kind:'manual',description:'Создано в браузерном редакторе'},missingGroups:[...GROUPS],groups:{}}}
 function normalizeImportedWeek(w){return normalizeWeek(w)}
 function upsertWeek(w,mark=false){w=normalizeImportedWeek(w);state.weeks[w.weekStart]=w;state.weekCatalog[w.weekStart]={weekStart:w.weekStart,weekEnd:w.weekEnd,academicWeek:w.academicWeek,file:`data/weeks/${w.weekStart}.json`};if(mark){state.active=w.weekStart;markDirty()}populateWeeks()}
-function populateWeeks(){const list=[...new Set([...Object.keys(state.weekCatalog),...Object.keys(state.weeks)])].sort();$('weekSelect').innerHTML=list.map(w=>`<option value="${esc(w)}">${I18n.week(academicWeek(w))} · ${nice(w)}–${nice(addDays(w,5))}</option>`).join('');$('weekSelect').value=state.active;$('weekRange').textContent=state.active?`${yearRange(state.active)} · ${state.active.slice(0,4)}`:''}
+function populateWeeks(){
+  $('weekSelect').innerHTML=getDates().map(w=>{
+    const tag=unsaved.has(w)?' · не сохранено':drafts.has(w)?' · черновик':'';
+    return '<option value="'+esc(w)+'">'+esc(I18n.week(academicWeek(w))+' · '+nice(w)+'–'+nice(addDays(w,5))+tag)+'</option>';
+  }).join('');
+  $('weekSelect').value=state.active;
+  $('weekRange').textContent=state.active?yearRange(state.active)+' · '+state.active.slice(0,4):'';
+}
 function populateDay(){const w=getWeek();$('daySelect').innerHTML=dayNames.map((day,i)=>`<option value="${i}">${I18n.localize(day)}, ${nice(addDays(w.weekStart,i))}</option>`).join('');$('daySelect').value=String(state.day)}
 async function ensureWeekLoaded(week){
- if(state.weeks[week])return state.weeks[week];
- const info=state.weekCatalog[week];if(!info)throw new Error('Нет записи недели в манифесте: '+week);
- const resp=await fetch('../'+info.file);if(!resp.ok)throw new Error('Не удалось загрузить '+info.file);
- const data=await resp.json();if(!validity(data))throw new Error('Неверные данные недели '+week);
- state.weeks[week]=restoreDraft(data);return state.weeks[week];
+  if(state.weeks[week])return state.weeks[week];
+  const local=readDraft(week);
+  if(local)drafts.add(week);
+  state.weeks[week]=local?normalizeWeek(local):await publishedWeek(week);
+  return state.weeks[week];
 }
+let selection=0;
 async function chooseWeek(week){
- try{await ensureWeekLoaded(week);switchWeek(week);buildLists()}catch(err){console.error(err);toast('Не удалось загрузить неделю. Проверьте соединение');populateWeeks()}
+  const ticket=++selection;
+  try{
+    await ensureWeekLoaded(week);
+    if(ticket===selection)switchWeek(week);
+  }catch{
+    if(ticket!==selection)return;
+    toast('Неделя недоступна на устройстве. Проверь подключение к сети.');
+    populateWeeks();
+  }
 }
-function switchWeek(week){if(!state.weeks[week])return;state.active=week;state.dirty=false;$('dirtyBadge').textContent='Черновик готов';$('dirtyBadge').classList.remove('dirty');state.day=0;populateWeeks();populateDay();renderGrid();runChecks(false)}
+function editorEnabled(ready){
+  for(const id of ['newWeekBtn','courseSelect','daySelect','exportJsonBtn','validateBtn','addSlotBtn','viewGroups','viewTeachers']){
+    $(id).disabled=!ready;
+  }
+  for(const tab of document.querySelectorAll('.tab'))tab.disabled=!ready;
+  if(!ready)$('dirtyBadge').textContent='Выбери неделю';
+}
+function switchWeek(week){
+  if(!state.weeks[week])return;
+  state.active=week;state.day=0;
+  // Published archive weeks can be fetched again. Keep unsaved work in memory.
+  if(!embeddedWeeks)for(const date of Object.keys(state.weeks)){
+    if(date!==week && !unsaved.has(date))delete state.weeks[date];
+  }
+  setLastDraft();populateWeeks();populateDay();buildLists();
+  if(!state.initialized){setupEditorViews();state.initialized=true;editorEnabled(true);}
+  else renderGrid();
+  runChecks(false);showDraftStatus();
+}
 function renderGrid(){if(state.view==='teachers'){renderTeacherGrid();return}$('groupGridWrap').hidden=false;$('teacherGridWrap').hidden=true;const w=getWeek(),glist=weekGroups(),date=currentDay();$('gridInfo').textContent=`${I18n.localize(dayNames[state.day])}, ${nice(date)} · ${state.course}-й курс · все 5 групп`;
  const thead=$('scheduleGrid').tHead,tbody=$('scheduleGrid').tBodies[0];thead.innerHTML='<tr><th scope="col">Пара</th>'+glist.map(g=>`<th scope="col">${g}</th>`).join('')+'</tr>';
  const maxSlot=Math.max(4,...glist.flatMap(g=>(w.groups[g]?.days?.[date]?.lessons||[]).map(l=>l.number)),1);let rows='';for(let slot=1;slot<=maxSlot;slot++){
@@ -212,16 +354,16 @@ function saveLesson(ev){ev.preventDefault();const {date,id}=state.editing||{};co
  else if(prev)list.splice(list.indexOf(prev),1);
  if(groups.length>1)l.jointId=oldJoint||('joint-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,6));else delete l.jointId;
  for(const g of groups){const target=ensureDay(getWeek(),g,date);target.push({...cp(l),id:g===group?l.id:randId(g,date,number)});target.sort((a,b)=>a.number-b.number)}
- markDirty();closeLesson();buildLists();renderGrid();runChecks(false);toast('Сохранено в локальном черновике')}
-function delLesson(){const e=state.editing;if(!e||!e.id)return;if(!confirm('Удалить это занятие из черновика?'))return;const list=ensureDay(getWeek(),e.group,e.date);const i=list.findIndex(l=>l.id===e.id);if(i>=0){const item=list[i];if(item.jointId){for(const gd of Object.values(getWeek().groups||{}))for(const d of Object.values(gd.days||{}))d.lessons=(d.lessons||[]).filter(x=>x.jointId!==item.jointId)}else list.splice(i,1)}markDirty();closeLesson();renderGrid();runChecks(false);toast('Занятие удалено')}
-function createWeek(ev){ev.preventDefault();const start=monday($('newWeekDate').value);if(!start){toast('Выбери дату');return}if((state.weeks[start]||state.weekCatalog[start])&&!confirm('Такая неделя уже существует. Заменить её локальным черновиком?'))return;
+ markDirty();closeLesson();buildLists();renderGrid();runChecks(false);draftToast('Сохранено в локальном черновике')}
+function delLesson(){const e=state.editing;if(!e||!e.id)return;if(!confirm('Удалить это занятие из черновика?'))return;const list=ensureDay(getWeek(),e.group,e.date);const i=list.findIndex(l=>l.id===e.id);if(i>=0){const item=list[i];if(item.jointId){for(const gd of Object.values(getWeek().groups||{}))for(const d of Object.values(gd.days||{}))d.lessons=(d.lessons||[]).filter(x=>x.jointId!==item.jointId)}else list.splice(i,1)}markDirty();closeLesson();renderGrid();runChecks(false);draftToast('Занятие удалено')}
+function createWeek(ev){ev.preventDefault();const start=monday($('newWeekDate').value);if(!start){toast('Выбери дату');return}if((state.weeks[start]||state.weekCatalog[start]||drafts.has(start))&&!confirm('Такая неделя уже существует. Заменить её локальным черновиком?'))return;
  let nw=newEmptyWeek(start);if($('newWeekMethod').value==='copy'){const old=getWeek();for(const [g,gd] of Object.entries(old.groups)){for(const [date,day] of Object.entries(gd.days||{})){const d=Math.round((Date.parse(date)-Date.parse(old.weekStart))/86400000);if(d<0||d>5)continue;const nd=addDays(start,d);const target=ensureDay(nw,g,nd);target.push(...day.lessons.map(l=>({...cp(l),id:randId(g,nd,l.number)})))}}}
- nw=normalizeWeek(nw);state.weeks[start]=nw;state.weekCatalog[start]={weekStart:start,weekEnd:addDays(start,5),academicWeek:academicWeek(start),file:`data/weeks/${start}.json`};state.active=start;state.day=0;markDirty();populateWeeks();populateDay();buildLists();renderGrid();runChecks(false);$('newWeekDialog').close();toast('Новая неделя создана')}
+ nw=normalizeWeek(nw);state.weeks[start]=nw;state.weekCatalog[start]={weekStart:start,weekEnd:addDays(start,5),academicWeek:academicWeek(start),file:`data/weeks/${start}.json`};state.active=start;state.day=0;markDirty();switchWeek(state.active);$('newWeekDialog').close();draftToast('Новая неделя создана')}
 function exportFile(filename,content,mime='application/json;charset=utf-8'){const b=new Blob([content],{type:mime}),url=URL.createObjectURL(b),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-function exportWeek(){const w=normalizeWeek(getWeek());const checks=checkWeek(w);if(checks.some(x=>x.level==='error')&&!confirm('Проверка нашла серьёзные конфликты. Всё равно выгрузить JSON?')){setTab('checks');return}exportFile(`${w.weekStart}.json`,JSON.stringify(w,null,2));toast('JSON недели скачан. Для публикации загрузите файл на GitHub')}
-function exportManifest(){const data=[...new Set([...Object.keys(state.weekCatalog),...Object.keys(state.weeks)])].sort().map(w=>({weekStart:w,weekEnd:addDays(w,5),academicWeek:academicWeek(w),file:`data/weeks/${w}.json`}));exportFile('manifest.json',JSON.stringify(data,null,2));toast('Манифест скачан. Загрузи в data/weeks/ после JSON новой недели')}
-async function importJsonFile(file){const obj=JSON.parse(await file.text());if(!validity(obj))throw new Error('Неверная структура JSON: ожидаются weekStart и groups с days/lessons');const w=normalizeWeek(obj);if(!state.weeks[w.weekStart]&&!state.weekCatalog[w.weekStart]){state.weeks[w.weekStart]=w;state.weekCatalog[w.weekStart]={weekStart:w.weekStart,weekEnd:addDays(w.weekStart,5),academicWeek:academicWeek(w.weekStart),file:`data/weeks/${w.weekStart}.json`};state.active=w.weekStart;markDirty();populateWeeks();populateDay();buildLists();renderGrid();runChecks(false);toast('Новая неделя загружена из JSON');return}
- await ensureWeekLoaded(w.weekStart);const choice=confirm(`Неделя ${w.weekStart} уже открыта. Нажмите OK, чтобы объединить группы из JSON с текущим черновиком (одноимённые группы будут заменены). Отмена — ничего не импортировать.`);if(!choice)return;const base=state.weeks[w.weekStart];state.active=w.weekStart;for(const [g,data] of Object.entries(w.groups))ensureGroup(base,g),base.groups[g]=data;markDirty();populateWeeks();populateDay();buildLists();renderGrid();runChecks(false);toast('Группы из JSON объединены с текущей неделей')}
+function exportWeek(){const w=normalizeWeek(getWeek());const checks=checkWeek(w);if(checks.some(x=>x.level==='error')&&!confirm('Проверка нашла серьёзные конфликты. Всё равно выгрузить JSON?')){setTab('checks');return}exported.add(w.weekStart);exportFile(`${w.weekStart}.json`,JSON.stringify(w,null,2));toast('JSON недели скачан. Для публикации загрузите файл на GitHub')}
+function exportManifest(){const data=[...new Set([...published,...exported,state.active].filter(Boolean))].sort().map(w=>({weekStart:w,weekEnd:addDays(w,5),academicWeek:academicWeek(w),file:`data/weeks/${w}.json`}));exportFile('manifest.json',JSON.stringify(data,null,2));toast('Манифест скачан. Загрузи в data/weeks/ после JSON новой недели')}
+async function importJsonFile(file){const obj=JSON.parse(await file.text());if(!validity(obj))throw new Error('Неверная структура JSON: ожидаются weekStart и groups с days/lessons');const w=normalizeWeek(obj);if(!state.weeks[w.weekStart]&&!state.weekCatalog[w.weekStart]&&!drafts.has(w.weekStart)){state.weeks[w.weekStart]=w;state.weekCatalog[w.weekStart]={weekStart:w.weekStart,weekEnd:addDays(w.weekStart,5),academicWeek:academicWeek(w.weekStart),file:`data/weeks/${w.weekStart}.json`};state.active=w.weekStart;markDirty();switchWeek(state.active);draftToast('Новая неделя загружена из JSON');return}
+ await ensureWeekLoaded(w.weekStart);const choice=confirm(`Неделя ${w.weekStart} уже открыта. Нажмите OK, чтобы объединить группы из JSON с текущим черновиком (одноимённые группы будут заменены). Отмена — ничего не импортировать.`);if(!choice)return;const base=state.weeks[w.weekStart];state.active=w.weekStart;for(const [g,data] of Object.entries(w.groups))ensureGroup(base,g),base.groups[g]=data;markDirty();switchWeek(state.active);draftToast('Группы из JSON объединены с текущей неделей')}
 
 const CONFIRM_KEY='raspissanie-editor-confirmed-warnings-v1';
 function loadConfirmations(){try{state.confirmed=new Set(JSON.parse(localStorage.getItem(CONFIRM_KEY)||'[]'))}catch(_){state.confirmed=new Set()}}
@@ -354,9 +496,14 @@ function applyStage(){const selected=state.stage.filter(r=>r.selected);if(!selec
  for(const [key,rows] of bucket){const [group,date,slotText]=key.split('|'),number=Number(slotText),list=ensureDay(getWeek(),group,date);for(let i=list.length-1;i>=0;i--)if(list[i].number===number)list.splice(i,1);
  let l;if(rows.length===1){const r=rows[0];l={id:randId(group,date,number),number,kind:r.kind,subject:r.subject,room:r.room||null,teacher:r.teacher||null};if(r.kind==='split'&&r.variants)l.variants=r.variants}
  else{const variants=rows.map(r=>({subject:r.subject,teacher:r.teacher,room:r.room}));l={id:randId(group,date,number),number,kind:'split',subject:variants.map(v=>v.subject).join(' / '),teacher:variants.map(v=>v.teacher).join(' / '),room:variants.map(v=>v.room).join(' / '),variants}}
- list.push(normalizeLesson(l,group,date,number-1));list.sort((a,b)=>a.number-b.number)}markDirty();buildLists();renderGrid();const issues=runChecks(false);setImportStatus(`В черновик перенесено ${selected.length} строк (${bucket.size} слотов). Проверка: ${issues.filter(i=>i.level==='error').length} критических конфликтов, ${issues.filter(i=>i.level==='warning').length} предупреждений.`);toast('Импорт выполнен в черновик, без публикации')}
+ list.push(normalizeLesson(l,group,date,number-1));list.sort((a,b)=>a.number-b.number)}markDirty();buildLists();renderGrid();const issues=runChecks(false);setImportStatus(`В черновик перенесено ${selected.length} строк (${bucket.size} слотов). Проверка: ${issues.filter(i=>i.level==='error').length} критических конфликтов, ${issues.filter(i=>i.level==='warning').length} предупреждений.`);draftToast('Импорт выполнен в черновик, без публикации')}
 function downloadCsv(){const csv=['Дата;Группа;Пара;Предмет;Преподаватель;Класс;Тип','23.11.2026;304;1;Самоподготовка;;;self_study','23.11.2026;304;2;Воздушная навигация;Якунин;41;lesson'].join('\r\n');exportFile('obrazec-raspisaniya.csv','\uFEFF'+csv,'text/csv;charset=utf-8')}
-function setupEvents(){for(const b of document.querySelectorAll('.tab'))b.addEventListener('click',()=>setTab(b.dataset.tab));$('weekSelect').addEventListener('change',()=>chooseWeek($('weekSelect').value));$('courseSelect').addEventListener('change',()=>{state.course=Number($('courseSelect').value);renderGrid()});$('daySelect').addEventListener('change',()=>{state.day=Number($('daySelect').value);renderGrid()});$('addSlotBtn').onclick=()=>{if(state.view==='teachers'){openLesson(weekGroups()[0],1,null,currentDay());return}const grid=$('scheduleGrid'),slots=grid.tBodies[0].rows.length;openLesson(weekGroups()[0],Math.min(slots+1,8),null)};
+function setupEvents(){
+ $('discardDraft').onclick=discardDraft;
+ window.addEventListener('beforeunload',event=>{
+   if(unsaved.size){event.preventDefault();event.returnValue='';}
+ });
+ for(const b of document.querySelectorAll('.tab'))b.addEventListener('click',()=>setTab(b.dataset.tab));$('weekSelect').addEventListener('change',()=>chooseWeek($('weekSelect').value));$('courseSelect').addEventListener('change',()=>{state.course=Number($('courseSelect').value);renderGrid()});$('daySelect').addEventListener('change',()=>{state.day=Number($('daySelect').value);renderGrid()});$('addSlotBtn').onclick=()=>{if(state.view==='teachers'){openLesson(weekGroups()[0],1,null,currentDay());return}const grid=$('scheduleGrid'),slots=grid.tBodies[0].rows.length;openLesson(weekGroups()[0],Math.min(slots+1,8),null)};
  $('newWeekBtn').onclick=()=>{$('newWeekDate').value=addDays(state.active,7);$('newWeekDialog').showModal()};$('newWeekForm').onsubmit=createWeek;$('closeNewWeekBtn').onclick=$('cancelNewWeekBtn').onclick=()=>$('newWeekDialog').close();$('lessonForm').onsubmit=saveLesson;$('lessonForm').addEventListener('input',renderRoomHint);$('lessonForm').addEventListener('change',renderRoomHint);$('lessonGroup').addEventListener('change',()=>{if(state.view==='teachers'&&!state.editing?.id){const previous=state.editing?.group;const next=$('lessonGroup').value;$('jointGroups').querySelectorAll('[data-joint-group]').forEach(box=>{if(box.dataset.jointGroup===previous)box.checked=false;if(box.dataset.jointGroup===next)box.checked=true});state.editing.group=next}});$('lessonKind').onchange=adjustKind;
  $('fillSubjectSuggestion').onclick=()=>fillSuggestion($('lessonSubject'),$('lessonTeacher'),$('lessonRoom'));
  $('splitFieldRows').addEventListener('click',e=>{const btn=e.target.closest('[data-fill-v]');if(!btn)return;const i=btn.dataset.fillV,find=f=>$('splitFieldRows').querySelector(`[data-v="${i}"][data-f="${f}"]`);fillSuggestion(find('subject'),find('teacher'),find('room'))});$('closeLessonBtn').onclick=$('cancelLessonBtn').onclick=closeLesson;$('deleteLessonBtn').onclick=delLesson;
@@ -364,12 +511,56 @@ function setupEvents(){for(const b of document.querySelectorAll('.tab'))b.addEve
  $('loadJsonBtn').onclick=()=>{const chooser=document.createElement('input');chooser.type='file';chooser.accept='.json';chooser.onchange=async()=>{if(!chooser.files?.[0])return;try{await importJsonFile(chooser.files[0])}catch(err){toast('Ошибка JSON: '+err.message)}};chooser.click()};
  $('pickFileBtn').onclick=()=>{$('docFile').click()};$('docFile').onchange=()=>{const f=$('docFile').files?.[0];if(f)importDocument(f)};$('clearStageBtn').onclick=()=>{state.stage=[];state.stageWarnings=[];$('importWork').hidden=true;setImportStatus('Предыдущий импорт очищен')};$('applyStageBtn').onclick=applyStage;
  const zone=$('dropzone');zone.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('docFile').click()}};for(const evt of ['dragenter','dragover'])zone.addEventListener(evt,e=>{e.preventDefault();zone.classList.add('dragover')});for(const evt of ['dragleave','drop'])zone.addEventListener(evt,e=>{e.preventDefault();zone.classList.remove('dragover')});zone.addEventListener('drop',e=>{if(e.dataTransfer.files[0])importDocument(e.dataTransfer.files[0])})}
-async function init(){setupEvents();try{
- const emb=$('embeddedEditorData');if(emb){const data=JSON.parse(emb.textContent);state.teachers=data.teachers.teachers||[];I18n.registerTeachers(state.teachers);state.roomPatterns=data.roomPatterns||null;state.subjectDirectory=data.subjects?.subjects||[];for(const [week,w] of Object.entries(data.weeks)){state.weekCatalog[week]={weekStart:week,weekEnd:addDays(week,5),academicWeek:academicWeek(week),file:`data/weeks/${week}.json`};state.weeks[week]=restoreDraft(w)}}
- else{const [manifest,teachers,patterns,subjects]=await Promise.all([fetch('../data/weeks/manifest.json').then(r=>{if(!r.ok)throw new Error('manifest.json не найден');return r.json()}),fetch('../data/teachers.json').then(r=>r.json()),fetch('../data/room-patterns.json').then(r=>{if(!r.ok)throw new Error('room-patterns.json не найден');return r.json()}),fetch('../data/subjects.json').then(r=>{if(!r.ok)throw new Error('subjects.json не найден');return r.json()})]);state.teachers=teachers.teachers||[];I18n.registerTeachers(state.teachers);state.roomPatterns=patterns;state.subjectDirectory=subjects.subjects||[];for(const info of manifest)state.weekCatalog[info.weekStart]=info;}
- const available=[...new Set([...Object.keys(state.weekCatalog),...Object.keys(state.weeks)])].sort();const now=new Date(),cur=isoDate(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()));const preferred=monday(cur);
- state.active=available.includes(preferred)?preferred:available.reduce((best,w)=>!best||Math.abs(Date.parse(w)-Date.parse(preferred))<Math.abs(Date.parse(best)-Date.parse(preferred))?w:best,'');if(!state.active)throw new Error('Не загружено ни одной учебной недели');await ensureWeekLoaded(state.active);state.day=0;populateWeeks();populateDay();buildLists();setupEditorViews();loadConfirmations();renderGrid();runChecks(false);$('dirtyBadge').textContent='Готово к редактированию';state.initialized=true
- }catch(err){console.error(err);$('storageStatus').textContent='Ошибка загрузки недель: '+err.message+' · Открой редактор через GitHub Pages или локальный HTTP-сервер.';toast('Не удалось загрузить исходные данные')}}
+async function init(){
+ setupEvents();editorEnabled(false);
+ try{
+  const emb=$('embeddedEditorData');
+  if(emb){
+    const data=JSON.parse(emb.textContent);
+    state.teachers=data.teachers.teachers||[];
+    state.roomPatterns=data.roomPatterns||null;
+    state.subjectDirectory=data.subjects?.subjects||[];
+    embeddedWeeks=data.weeks;
+    for(const [week,w] of Object.entries(embeddedWeeks)){
+      state.weekCatalog[week]={weekStart:week,weekEnd:w.weekEnd,academicWeek:w.academicWeek,file:'data/weeks/'+week+'.json'};
+    }
+  }else{
+    const [manifest,teachers,patterns,subjects]=await Promise.all([
+      fetch('../data/weeks/manifest.json',{cache:'no-store'}).then(r=>r.json()),
+      fetch('../data/teachers.json').then(r=>r.json()),
+      fetch('../data/room-patterns.json').then(r=>r.json()),
+      fetch('../data/subjects.json').then(r=>r.json())
+    ]);
+    state.teachers=teachers.teachers||[];
+    state.roomPatterns=patterns;
+    state.subjectDirectory=subjects.subjects||[];
+    for(const info of manifest)state.weekCatalog[info.weekStart]=info;
+  }
+  I18n.registerTeachers(state.teachers);
+  Object.keys(state.weekCatalog).forEach(date=>published.add(date));
+  const last=discoverDrafts(),available=getDates();
+  const now=new Date(),preferred=monday(isoDate(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())));
+  const distance=w=>Math.abs(Date.parse(w)-Date.parse(preferred));
+  const first=last||available.sort((a,b)=>distance(a)-distance(b))[0];
+  if(!first)throw Error('Не загружено ни одной учебной недели');
+  loadConfirmations();
+  populateWeeks();
+  try{await ensureWeekLoaded(first);state.active=first;}
+  catch{
+    const fallback=available.find(w=>w!==first && drafts.has(w));
+    if(fallback){await ensureWeekLoaded(fallback);state.active=fallback;}
+    else{
+      $('storageStatus').textContent='Этой недели нет на устройстве. Выбери сохранённую неделю или подключись к сети.';
+      $('weekSelect').value='';
+      return;
+    }
+  }
+  switchWeek(state.active);
+ }catch(err){
+   console.error(err);
+   $('storageStatus').textContent='Не удалось загрузить данные. Подключись к сети или открой автономный редактор.';
+ }
+}
 window.addEventListener('raspissanie-language-change',()=>{if(!state.initialized)return;populateWeeks();populateDay();buildLists();renderGrid();runChecks(false);renderRoomHint();if(state.mode==='import'&&state.stage.length)renderStage()});
 init();
 })();

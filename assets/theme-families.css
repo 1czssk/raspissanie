@@ -218,14 +218,25 @@ html[data-theme="lsd"][data-mode="dark"] .schedule tbody tr{filter:saturate(1.15
 @media(prefers-reduced-motion:reduce){:root[data-theme="lsd"] *{animation:none!important;transition:none!important}}
 
 /* HTML theme: keep the teacher picker and footer; show the rest as literal markup. */
-:root[data-theme="html"] .top-rule,:root[data-theme="html"] .site-header,:root[data-theme="html"] .headline,:root[data-theme="html"] .week-nav,:root[data-theme="html"] .search-intro,:root[data-theme="html"] .filter-field:not(#teacherFilterField),:root[data-theme="html"] .filter-actions,:root[data-theme="html"] section[aria-label="Найденное расписание"]{display:none!important}
+:root[data-theme="html"] .top-rule,:root[data-theme="html"] .site-header,:root[data-theme="html"] .headline,:root[data-theme="html"] .week-nav,:root[data-theme="html"] .search-intro,:root[data-theme="html"] .filter-field:not(#teacherFilterField):not(#groupFilterField),:root[data-theme="html"] .filter-actions,:root[data-theme="html"] section[aria-label="Найденное расписание"]{display:none!important}
 :root[data-theme="html"] .container{max-width:100%;padding-top:24px;padding-bottom:24px}
 :root[data-theme="html"] .filter-panel{background:transparent!important;border:0!important;padding:0!important;margin:0 0 16px!important}
-:root[data-theme="html"] .filter-grid{display:block!important}
-:root[data-theme="html"] #teacherFilterField{display:block!important;max-width:760px}
+:root[data-theme="html"] .filter-grid{display:grid!important;grid-template-columns:minmax(160px,260px) minmax(240px,1fr);gap:12px;max-width:760px}
+:root[data-theme="html"] #groupFilterField,:root[data-theme="html"] #teacherFilterField{display:block!important;max-width:760px}
 :root[data-theme="html"] .teacher-select-row{max-width:760px}
 :root[data-theme="html"] #htmlCodeView:not([hidden]){display:block!important;border:1px solid var(--t-border)!important;background:var(--t-panel)!important}
 :root[data-theme="html"] .html-code-head{background:var(--t-panel2)!important;color:var(--t-title)!important;border-color:var(--t-border)!important}
 :root[data-theme="html"] .html-code-view pre{background:var(--t-panel)!important;color:var(--t-text)!important}
 :root[data-theme="html"] .footer{margin-top:18px!important}
 :root[data-theme="html"] .teacher-select-row .mini-btn{background:var(--t-panel)!important;color:var(--t-accent)!important;border-color:var(--t-border)!important}
+
+@media (max-width:650px){:root[data-theme="html"] .filter-grid{grid-template-columns:minmax(0,1fr)!important}}
+
+/* Storage status is compact and expandable on both screens. */
+.week-cache {color:var(--t-muted,#526979);font-size:12px;line-height:1.55;margin:6px 0 12px}
+.week-nav + .week-cache {margin-top:-12px}
+.week-cache summary {cursor:pointer;width:fit-content;max-width:100%;padding:4px 0;color:var(--t-accent,#1265a3);font-weight:600}
+.week-cache.cache-warning summary {color:var(--t-title,#79480c);text-decoration:underline}
+.week-cache div {max-width:70ch;border-left:2px solid var(--t-accent,#1265a3);padding:4px 12px;margin:6px 0 12px}
+.week-cache[hidden],:root[data-theme="html"] .week-nav + .week-cache {display:none!important}
+@media print{.week-cache{display:none!important}}

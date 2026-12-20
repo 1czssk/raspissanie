@@ -45,3 +45,8 @@ footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
 @media(max-width:600px){.editor-view-switch label{width:100%;margin-left:0}.editor-view-switch select{flex:1;min-width:0}}
 
 .cell-lesson.all-day{border:2px solid #d5a047;background:#fff5df;color:#71490d}.cell-lesson.all-day small{color:#8a641f}
+#discardDraft {color:var(--t-title,#963d45);font-weight:550}
+#storageStatus.storage-warning {border-left:3px solid #d38c22;padding:5px 10px;font-weight:650;color:var(--t-title,#79480c)!important}
+.workspace-status {flex-wrap:wrap}
+.workspace-buttons {flex-wrap:wrap;max-width:100%}
+.workspace-actions label,.workspace-actions select {max-width:100%}
