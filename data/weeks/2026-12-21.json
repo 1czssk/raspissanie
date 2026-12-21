@@ -6,13 +6,21 @@
   "specialty": "25.02.04",
   "source": {
     "kind": "photo",
-    "originalWeekText": "расписание промежуточной аттестации по 23 декабря 2026 года",
-    "description": "Остаток расписания промежуточной аттестации для групп 201–205. Другие группы на этом листе не указаны.",
+    "originalWeekText": "с 21 по 26 декабря 2026 года",
+    "description": "Промежуточная аттестация групп 201–205 по 23 декабря и расписание третьего курса на 21–26 декабря.",
     "photos": [
-      "2852.jpg"
+      "2852.jpg",
+      "2994.jpg",
+      "2995.jpg",
+      "2996.jpg",
+      "2997.jpg"
     ],
     "reviewNotes": [
-      "В эту неделю внесены только события 201–205, указанные на листе аттестации до 23 декабря. Данные для остальных групп отсутствуют."
+      "Группы 301–303 перенесены с 2994 и 2995, группа 304 с 2996 и 2997. Снимки одних и тех же листов не добавлены повторно.",
+      "Графа 305 пустая. Лист первого курса отсутствует.",
+      "В пятницу у 301 и 302 после третьей пары нет отметки о самоподготовке. У 303 и 304 она указана.",
+      "В субботу у групп 301–304 указан отпуск.",
+      "Название «Общий курс беспилотных транспортных систем» сохранено по листу. Для справочника используется прежний общий идентификатор курса."
     ]
   },
   "missingGroups": [
@@ -21,10 +29,6 @@
     "103",
     "104",
     "105",
-    "301",
-    "302",
-    "303",
-    "304",
     "305"
   ],
   "groups": {
@@ -149,6 +153,927 @@
               "subject": "Экзамен: Подготовка авиа/персонала в области ЧФ",
               "room": "48",
               "teacher": null
+            }
+          ]
+        }
+      }
+    },
+    "301": {
+      "course": 3,
+      "description": "Cessna-172S / Da-42",
+      "days": {
+        "2026-12-21": {
+          "lessons": [
+            {
+              "id": "301-2026-12-21-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "301-2026-12-21-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Якунин",
+              "room": "41",
+              "subject": "Воздушная навигация",
+              "subjectId": "subject-air-navigation",
+              "teacherId": "teacher-yakunin"
+            },
+            {
+              "id": "301-2026-12-21-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "301-2026-12-21-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "lessons": [
+            {
+              "id": "301-2026-12-22-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Сотников",
+              "room": "с/з",
+              "subject": "Физическая подготовка",
+              "subjectId": "subject-physical-training",
+              "teacherId": "teacher-sotnikov"
+            },
+            {
+              "id": "301-2026-12-22-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Чижов",
+              "room": "30",
+              "subject": "Общий курс беспилотных авиационных систем",
+              "subjectId": "subject-unmanned-aircraft-systems",
+              "teacherId": "teacher-chizhov",
+              "sourceSubject": "Общий курс беспилотных транспортных систем"
+            },
+            {
+              "id": "301-2026-12-22-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Правовое обеспечение профессиональной деятельности",
+              "subjectId": "subject-professional-legal-support",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "301-2026-12-22-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-23": {
+          "lessons": [
+            {
+              "id": "301-2026-12-23-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "301-2026-12-23-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Якунин",
+              "room": "41",
+              "subject": "Воздушная навигация",
+              "subjectId": "subject-air-navigation",
+              "teacherId": "teacher-yakunin"
+            },
+            {
+              "id": "301-2026-12-23-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Бражникова",
+              "room": "24",
+              "subject": "Метрология, стандартизация и сертификация",
+              "subjectId": "subject-metrology-standardization-certification",
+              "teacherId": "teacher-brazhnikova"
+            },
+            {
+              "id": "301-2026-12-23-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-24": {
+          "lessons": [
+            {
+              "id": "301-2026-12-24-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Сотников",
+              "room": "с/з",
+              "subject": "Физическая подготовка",
+              "subjectId": "subject-physical-training",
+              "teacherId": "teacher-sotnikov"
+            },
+            {
+              "id": "301-2026-12-24-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "301-2026-12-24-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "301-2026-12-24-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-25": {
+          "lessons": [
+            {
+              "id": "301-2026-12-25-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "301-2026-12-25-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Правовое обеспечение профессиональной деятельности",
+              "subjectId": "subject-professional-legal-support",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "301-2026-12-25-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Чижов",
+              "room": "30",
+              "subject": "Общий курс беспилотных авиационных систем",
+              "subjectId": "subject-unmanned-aircraft-systems",
+              "teacherId": "teacher-chizhov",
+              "sourceSubject": "Общий курс беспилотных транспортных систем"
+            }
+          ]
+        },
+        "2026-12-26": {
+          "lessons": [
+            {
+              "id": "301-2026-12-26-1",
+              "number": 1,
+              "kind": "all_day",
+              "teacher": null,
+              "room": null,
+              "subject": "Отпуск"
+            }
+          ]
+        }
+      }
+    },
+    "302": {
+      "course": 3,
+      "description": "Cessna-172S / Da-42",
+      "days": {
+        "2026-12-21": {
+          "lessons": [
+            {
+              "id": "302-2026-12-21-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Якунин",
+              "room": "41",
+              "subject": "Воздушная навигация",
+              "subjectId": "subject-air-navigation",
+              "teacherId": "teacher-yakunin"
+            },
+            {
+              "id": "302-2026-12-21-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "302-2026-12-21-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Чижов",
+              "room": "30",
+              "subject": "Общий курс беспилотных авиационных систем",
+              "subjectId": "subject-unmanned-aircraft-systems",
+              "teacherId": "teacher-chizhov",
+              "sourceSubject": "Общий курс беспилотных транспортных систем"
+            },
+            {
+              "id": "302-2026-12-21-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "lessons": [
+            {
+              "id": "302-2026-12-22-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "302-2026-12-22-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Бражникова",
+              "room": "24",
+              "subject": "Метрология, стандартизация и сертификация",
+              "subjectId": "subject-metrology-standardization-certification",
+              "teacherId": "teacher-brazhnikova"
+            },
+            {
+              "id": "302-2026-12-22-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Чижов",
+              "room": "30",
+              "subject": "Общий курс беспилотных авиационных систем",
+              "subjectId": "subject-unmanned-aircraft-systems",
+              "teacherId": "teacher-chizhov",
+              "sourceSubject": "Общий курс беспилотных транспортных систем"
+            },
+            {
+              "id": "302-2026-12-22-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-23": {
+          "lessons": [
+            {
+              "id": "302-2026-12-23-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Правовое обеспечение профессиональной деятельности",
+              "subjectId": "subject-professional-legal-support",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "302-2026-12-23-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "302-2026-12-23-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Якунин",
+              "room": "41",
+              "subject": "Воздушная навигация",
+              "subjectId": "subject-air-navigation",
+              "teacherId": "teacher-yakunin"
+            },
+            {
+              "id": "302-2026-12-23-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-24": {
+          "lessons": [
+            {
+              "id": "302-2026-12-24-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "302-2026-12-24-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Сотников",
+              "room": "с/з",
+              "subject": "Физическая подготовка",
+              "subjectId": "subject-physical-training",
+              "teacherId": "teacher-sotnikov"
+            },
+            {
+              "id": "302-2026-12-24-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "302-2026-12-24-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-25": {
+          "lessons": [
+            {
+              "id": "302-2026-12-25-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Правовое обеспечение профессиональной деятельности",
+              "subjectId": "subject-professional-legal-support",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "302-2026-12-25-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "302-2026-12-25-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Сотников",
+              "room": "с/з",
+              "subject": "Физическая подготовка",
+              "subjectId": "subject-physical-training",
+              "teacherId": "teacher-sotnikov"
+            }
+          ]
+        },
+        "2026-12-26": {
+          "lessons": [
+            {
+              "id": "302-2026-12-26-1",
+              "number": 1,
+              "kind": "all_day",
+              "teacher": null,
+              "room": null,
+              "subject": "Отпуск"
+            }
+          ]
+        }
+      }
+    },
+    "303": {
+      "course": 3,
+      "description": "Cessna-172S / Da-42",
+      "days": {
+        "2026-12-21": {
+          "lessons": [
+            {
+              "id": "303-2026-12-21-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "303-2026-12-21-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Капустян",
+              "room": "40",
+              "subject": "Приборное оборудование многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-aircraft-instruments",
+              "teacherId": "teacher-kapustyan"
+            },
+            {
+              "id": "303-2026-12-21-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Якунин",
+              "room": "41",
+              "subject": "Воздушная навигация",
+              "subjectId": "subject-air-navigation",
+              "teacherId": "teacher-yakunin"
+            },
+            {
+              "id": "303-2026-12-21-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "lessons": [
+            {
+              "id": "303-2026-12-22-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Володько",
+              "room": "42",
+              "subject": "Практическая аэродинамика многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-practical-aerodynamics",
+              "teacherId": "teacher-volodko"
+            },
+            {
+              "id": "303-2026-12-22-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "303-2026-12-22-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "303-2026-12-22-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-23": {
+          "lessons": [
+            {
+              "id": "303-2026-12-23-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Володько",
+              "room": "42",
+              "subject": "Лётная эксплуатация многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-aircraft-operation",
+              "teacherId": "teacher-volodko"
+            },
+            {
+              "id": "303-2026-12-23-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Бражникова",
+              "room": "24",
+              "subject": "Метрология, стандартизация и сертификация",
+              "subjectId": "subject-metrology-standardization-certification",
+              "teacherId": "teacher-brazhnikova"
+            },
+            {
+              "id": "303-2026-12-23-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Правовое обеспечение профессиональной деятельности",
+              "subjectId": "subject-professional-legal-support",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "303-2026-12-23-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-24": {
+          "lessons": [
+            {
+              "id": "303-2026-12-24-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "303-2026-12-24-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Володько",
+              "room": "42",
+              "subject": "Практическая аэродинамика многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-practical-aerodynamics",
+              "teacherId": "teacher-volodko"
+            },
+            {
+              "id": "303-2026-12-24-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Капустян",
+              "room": "40",
+              "subject": "Приборное оборудование многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-aircraft-instruments",
+              "teacherId": "teacher-kapustyan"
+            },
+            {
+              "id": "303-2026-12-24-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-25": {
+          "lessons": [
+            {
+              "id": "303-2026-12-25-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Чижов",
+              "room": "30",
+              "subject": "Общий курс беспилотных авиационных систем",
+              "subjectId": "subject-unmanned-aircraft-systems",
+              "teacherId": "teacher-chizhov",
+              "sourceSubject": "Общий курс беспилотных транспортных систем"
+            },
+            {
+              "id": "303-2026-12-25-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Сотников",
+              "room": "с/з",
+              "subject": "Физическая подготовка",
+              "subjectId": "subject-physical-training",
+              "teacherId": "teacher-sotnikov"
+            },
+            {
+              "id": "303-2026-12-25-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "303-2026-12-25-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-26": {
+          "lessons": [
+            {
+              "id": "303-2026-12-26-1",
+              "number": 1,
+              "kind": "all_day",
+              "teacher": null,
+              "room": null,
+              "subject": "Отпуск"
+            }
+          ]
+        }
+      }
+    },
+    "304": {
+      "course": 3,
+      "description": "Cessna-172S / Da-42",
+      "days": {
+        "2026-12-21": {
+          "lessons": [
+            {
+              "id": "304-2026-12-21-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Капустян",
+              "room": "40",
+              "subject": "Приборное оборудование многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-aircraft-instruments",
+              "teacherId": "teacher-kapustyan"
+            },
+            {
+              "id": "304-2026-12-21-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "304-2026-12-21-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "304-2026-12-21-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-22": {
+          "lessons": [
+            {
+              "id": "304-2026-12-22-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Чижов",
+              "room": "30",
+              "subject": "Общий курс беспилотных авиационных систем",
+              "subjectId": "subject-unmanned-aircraft-systems",
+              "teacherId": "teacher-chizhov",
+              "sourceSubject": "Общий курс беспилотных транспортных систем"
+            },
+            {
+              "id": "304-2026-12-22-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "304-2026-12-22-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Бражникова",
+              "room": "24",
+              "subject": "Метрология, стандартизация и сертификация",
+              "subjectId": "subject-metrology-standardization-certification",
+              "teacherId": "teacher-brazhnikova"
+            },
+            {
+              "id": "304-2026-12-22-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-23": {
+          "lessons": [
+            {
+              "id": "304-2026-12-23-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Якунин",
+              "room": "41",
+              "subject": "Воздушная навигация",
+              "subjectId": "subject-air-navigation",
+              "teacherId": "teacher-yakunin"
+            },
+            {
+              "id": "304-2026-12-23-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Правовое обеспечение профессиональной деятельности",
+              "subjectId": "subject-professional-legal-support",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "304-2026-12-23-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "304-2026-12-23-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-24": {
+          "lessons": [
+            {
+              "id": "304-2026-12-24-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Капустян",
+              "room": "40",
+              "subject": "Приборное оборудование многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-aircraft-instruments",
+              "teacherId": "teacher-kapustyan"
+            },
+            {
+              "id": "304-2026-12-24-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Ребенок",
+              "room": "32",
+              "subject": "Безопасность жизнедеятельности",
+              "subjectId": "subject-life-safety",
+              "teacherId": "teacher-rebenok"
+            },
+            {
+              "id": "304-2026-12-24-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Володько",
+              "room": "42",
+              "subject": "Практическая аэродинамика многодвигательного воздушного судна",
+              "subjectId": "subject-multiengine-practical-aerodynamics",
+              "teacherId": "teacher-volodko"
+            },
+            {
+              "id": "304-2026-12-24-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-25": {
+          "lessons": [
+            {
+              "id": "304-2026-12-25-1",
+              "number": 1,
+              "kind": "lesson",
+              "teacher": "Сотников",
+              "room": "с/з",
+              "subject": "Физическая подготовка",
+              "subjectId": "subject-physical-training",
+              "teacherId": "teacher-sotnikov"
+            },
+            {
+              "id": "304-2026-12-25-2",
+              "number": 2,
+              "kind": "lesson",
+              "teacher": "Чижов",
+              "room": "30",
+              "subject": "Общий курс беспилотных авиационных систем",
+              "subjectId": "subject-unmanned-aircraft-systems",
+              "teacherId": "teacher-chizhov",
+              "sourceSubject": "Общий курс беспилотных транспортных систем"
+            },
+            {
+              "id": "304-2026-12-25-3",
+              "number": 3,
+              "kind": "lesson",
+              "teacher": "Салтыкова",
+              "room": "31",
+              "subject": "Иностранный язык в профессиональной деятельности",
+              "subjectId": "subject-professional-foreign-language",
+              "teacherId": "teacher-saltykova"
+            },
+            {
+              "id": "304-2026-12-25-4",
+              "number": 4,
+              "kind": "self_study",
+              "teacher": null,
+              "room": null,
+              "subject": "Самоподготовка",
+              "subjectId": "activity-self-study"
+            }
+          ]
+        },
+        "2026-12-26": {
+          "lessons": [
+            {
+              "id": "304-2026-12-26-1",
+              "number": 1,
+              "kind": "all_day",
+              "teacher": null,
+              "room": null,
+              "subject": "Отпуск"
             }
           ]
         }
